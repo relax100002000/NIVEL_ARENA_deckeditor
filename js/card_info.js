@@ -10760,5 +10760,9275 @@ var cardData = [
 		"", //TW_TRIGGER
 		"【裝備條件：無】<br><br>【離場】 抽 2 張牌。", //TW_TEXT
 		"エターナルリターン NivelArenaスターターデッキST09〈トロピカル〉" //PRODUCT
+		],
+	[
+		"BT06-001", //ID
+		"img/card/BT06-001.png", //SRC
+		"ワイルドドッグ ルベンシア", //NAME
+		"リーダー", //TYPE
+		"炎", //ELEMENT
+		"", //COST
+		"L", //RARE
+		"", //POWER
+		"", //HIT
+		"パンドラシティ", //BELONG
+		"アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"－ 基本面<br><br>【誓約】自分は炎のカードのみをデッキに入れることができる。<br>【覚醒】自分のリーダーレベルが6以上の場合、このカードを裏返す。<br><br>－ 覚醒面<br><br>【アクティブ：アタック】フィールドにある【アクティブ：アタック】を持つ自分のユニットを1枚選び、そのユニットが持つ【アクティブ：アタック】効果を1つ選んで発動する。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-002", //ID
+		"img/card/BT06-002.png", //SRC
+		"白猫 ルゥ", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"1500", //POWER
+		"1", //HIT
+		"エフェクト / オルシュタインの隠れ家", //BELONG
+		"アタッカー", //KEYWORD
+		"", //JP_TRIGGER
+		"【アタッカー】この攻撃が終わるまで対向ユニットのパワー-1500。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-003", //ID
+		"img/card/BT06-003.png", //SRC
+		"白雷 ユリ", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"エフェクト / 白雷", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】自分のデッキの上からカードを3枚公開し、その中のスキルカードを1枚選んで手札に加える。残りはトラッシュする。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-004", //ID
+		"img/card/BT06-004.png", //SRC
+		"サプライズゴースト グランヒルト", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"2", //COST
+		"R", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"エフェクト / 童話の国", //BELONG
+		"アクティブ, バフ", //KEYWORD
+		"", //JP_TRIGGER
+		"【?버프1】【アクティブ：アタック】自分のスキルゾーンにあるスキルが1枚以上の場合、フィールドにある相手のユニットを1枚選び、このターンが終わるまでパワー-1500。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-005", //ID
+		"img/card/BT06-005.png", //SRC
+		"イノセント・バニー ティル", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"2", //COST
+		"R", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"エフェクト / 雪うさぎ村", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】自分のスキルゾーンからスキルを1枚選ぶことができる。その後、そのスキルはこのターンが終わるまでコスト0になり、このターンが終わるまで対向ユニットのパワー-3000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-006", //ID
+		"img/card/BT06-006.png", //SRC
+		"ワイルドドッグ ルベンシア", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"2", //COST
+		"UR", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"エフェクト / パンドラシティ", //BELONG
+		"アタッカー, チェイン", //KEYWORD
+		"【トリガー】／このカードをトラッシュする。フィールドにある相手のユニットを1枚選んでこのターンが終わるまでパワー-5000。", //JP_TRIGGER
+		"【?체인3】【アタッカー】このターン中、自分のユニットが攻撃した回数が3回以上の場合、フィールドにある相手のユニット全てはこのターンが終わるまでパワー-5000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-007", //ID
+		"img/card/BT06-007.png", //SRC
+		"鋼のエンジン ラフィーナ", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"4500", //POWER
+		"1", //HIT
+		"エフェクト / 古代兵器研究者", //BELONG
+		"アタッカー", //KEYWORD
+		"", //JP_TRIGGER
+		"【アタッカー】この攻撃が終わるまでパワー+1000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-008", //ID
+		"img/card/BT06-008.png", //SRC
+		"メイドネームC ルヴィア", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"エフェクト / M.A.I.D", //BELONG
+		"アタッカー, チェイン", //KEYWORD
+		"", //JP_TRIGGER
+		"【?체인2】【アタッカー】このターン中、自分のユニットが攻撃した回数が2回以上の場合、この攻撃が終わるまでパワー+4000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-009", //ID
+		"img/card/BT06-009.png", //SRC
+		"愛しいレディ エリーゼ", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"4000", //POWER
+		"1", //HIT
+		"エフェクト / リアシル", //BELONG
+		"アタッカー, チェイン", //KEYWORD
+		"", //JP_TRIGGER
+		"【?체인2】【アタッカー】このターン中、自分のユニットが攻撃した回数が2回以上の場合、この攻撃が終わるまで**貫通[1]**を得て、パワー+1000。<br>【アタッカー】フィールドにある他の自分のユニットを1枚選び、このターンが終わるまでパワー+2000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-010", //ID
+		"img/card/BT06-010.png", //SRC
+		"虚無の星 グランヒルト", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"6000", //POWER
+		"1", //HIT
+		"エフェクト / 六魔星", //BELONG
+		"エントリー, アタッカー, パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】このユニットが攻撃/防御した戦闘の終了時、このユニットをトラッシュする。<br>【エントリー】対向ユニットがある場合、このユニットで攻撃する。<br>【アタッカー】**デュエリスト。**", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-011", //ID
+		"img/card/BT06-011.png", //SRC
+		"シャドウ・バニー エレニール", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"3", //COST
+		"R", //RARE
+		"3500", //POWER
+		"1", //HIT
+		"エフェクト / 英雄五番勝負挑戦者", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】自分のスキルゾーンからスキルを1枚選ぶことができる。その後、そのスキルはこのターンが終わるまでコスト0になり、1枚ドローする。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-012", //ID
+		"img/card/BT06-012.png", //SRC
+		"ミルキービキニ テレーゼ", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"3", //COST
+		"SR", //RARE
+		"3500", //POWER
+		"1", //HIT
+		"エフェクト / ビキニコンテスト", //BELONG
+		"アタッカー, チェイン", //KEYWORD
+		"", //JP_TRIGGER
+		"【?체인2】【アタッカー】このターン中、自分のユニットが攻撃した回数が2回以上の場合、フィールドにある相手のユニット全てはこのターンが終わるまでパワー-2000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-013", //ID
+		"img/card/BT06-013.png", //SRC
+		"ネオン・ストーカー リアトリス", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"4", //COST
+		"C", //RARE
+		"5000", //POWER
+		"2", //HIT
+		"エフェクト / アクライト", //BELONG
+		"アタッカー, チェイン", //KEYWORD
+		"", //JP_TRIGGER
+		"【?체인2】【アタッカー】このターン中、自分のユニットが攻撃した回数が2回以上の場合、この攻撃が終わるまで**潜入[1]**を得て、パワー+1000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-014", //ID
+		"img/card/BT06-014.png", //SRC
+		"取り戻せし運命 神聖ユースティア", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"4", //COST
+		"C", //RARE
+		"5000", //POWER
+		"2", //HIT
+		"エフェクト / ヴァルキリー", //BELONG
+		"アタッカー, チェイン", //KEYWORD
+		"", //JP_TRIGGER
+		"【?체인2】【アタッカー】このターン中、自分のユニットが攻撃した回数が2回以上の場合、この攻撃が終わるまでパワー+4000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-015", //ID
+		"img/card/BT06-015.png", //SRC
+		"温泉管理人 リベルタ", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"4", //COST
+		"C", //RARE
+		"4000", //POWER
+		"2", //HIT
+		"エフェクト / 温泉管理人", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】フィールドにある【?체인】を持つ自分のユニット全てのパワー+1500。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-016", //ID
+		"img/card/BT06-016.png", //SRC
+		"温泉修行人 ヴェンタナ", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"4", //COST
+		"C", //RARE
+		"3500", //POWER
+		"2", //HIT
+		"エフェクト / ブラウン第二高校", //BELONG
+		"エントリー, アタッカー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】このターンが終わるまで対向ユニットのパワー-2000。<br>【アタッカー】フィールドにある他の自分のユニット全てはこのターンが終わるまでパワー+2000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-017", //ID
+		"img/card/BT06-017.png", //SRC
+		"ユルいライフガード ネブリス", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"4", //COST
+		"R", //RARE
+		"4500", //POWER
+		"2", //HIT
+		"エフェクト / プールパーティ", //BELONG
+		"アクティブ, バフ", //KEYWORD
+		"", //JP_TRIGGER
+		"【?버프1】【アクティブ：アタック】自分のスキルゾーンにあるスキルが1枚以上の場合、フィールドにある相手のユニットを1枚選び、このターンが終わるまでパワー-2500。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-018", //ID
+		"img/card/BT06-018.png", //SRC
+		"貫く魔弓 エレニール", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"5", //COST
+		"C", //RARE
+		"5000", //POWER
+		"2", //HIT
+		"エフェクト / アカデミー", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】フィールドにある自分のユニットを1枚選び、このターンが終わるまでパワー+4000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-019", //ID
+		"img/card/BT06-019.png", //SRC
+		"契約奪取者 ルベンシア", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"5", //COST
+		"C", //RARE
+		"6000", //POWER
+		"2", //HIT
+		"エフェクト / ゲナール・インダストリー", //BELONG
+		"アタッカー, チェイン", //KEYWORD
+		"", //JP_TRIGGER
+		"【?체인3】【アタッカー】このターン中、自分のユニットが攻撃した回数が3回以上の場合、この攻撃が終わるまで**略奪[2]**を得る。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-020", //ID
+		"img/card/BT06-020.png", //SRC
+		"真夏の夢 ユースティア", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"5", //COST
+		"R", //RARE
+		"4500", //POWER
+		"2", //HIT
+		"エフェクト / ミス・アニヴァイス大会", //BELONG
+		"アタッカー, チェイン", //KEYWORD
+		"", //JP_TRIGGER
+		"【?체인2】【アタッカー】このターン中、自分のユニットが攻撃した回数が2回以上の場合、このターンが終わるまで対向ユニットのパワー-3000。この効果でそのユニットをトラッシュしたなら、1枚ドローする。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-021", //ID
+		"img/card/BT06-021.png", //SRC
+		"温泉剣客 ブレイド", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"5", //COST
+		"UR", //RARE
+		"4000", //POWER
+		"2", //HIT
+		"エフェクト / ブラウン第二高校", //BELONG
+		"アクティブ, バフ", //KEYWORD
+		"【トリガー】／このカードをトラッシュする。フィールドにある相手のユニットを1枚選んでこのターンが終わるまでパワー-5000。", //JP_TRIGGER
+		"【?버프1】【アクティブ：アタック】自分のスキルゾーンにあるスキルが1枚以上の場合、フィールドにある相手のユニットを1枚選び、このターンが終わるまでパワー-4000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-022", //ID
+		"img/card/BT06-022.png", //SRC
+		"ビキニエージェント シルヴィア", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"6", //COST
+		"SR", //RARE
+		"6000", //POWER
+		"2", //HIT
+		"エフェクト / 諜報機関SBI", //BELONG
+		"エントリー, アクティブ, バフ", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】フィールドにある相手のユニット全てはこのターンが終わるまでパワー-2000。この効果でトラッシュしたユニットの枚数分ドローする。<br>【?버프1】【アクティブ：アタック】自分のスキルゾーンにあるスキルが1枚以上の場合、自分のトラッシュゾーンからコスト2以下のスキルカードを1枚選んで手札に加える。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-023", //ID
+		"img/card/BT06-023.png", //SRC
+		"フローズン・クイーン ウィルヘルミナ", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"6", //COST
+		"SR", //RARE
+		"7500", //POWER
+		"2", //HIT
+		"エフェクト / 氷の城", //BELONG
+		"エントリー, アクティブ, バフ", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】自分の手札を全てトラッシュできる。その後、手札が3枚になるまでドローする。<br>【?버프1】【アクティブ：アタック】自分のスキルゾーンにあるスキルが1枚以上の場合、フィールドにあるコスト3以下の相手のユニットを1枚選んでトラッシュする。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-024", //ID
+		"img/card/BT06-024.png", //SRC
+		"ストレンジャー・バニー ジェニス", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"7", //COST
+		"SR", //RARE
+		"8000", //POWER
+		"3", //HIT
+		"エフェクト / 名誉雪うさぎ英雄", //BELONG
+		"アクティブ, バフ", //KEYWORD
+		"【トリガー】／このカードを自分の手札に加える。", //JP_TRIGGER
+		"【?버프2】【アクティブ：アタック】自分のスキルゾーンにあるスキルが2枚以上の場合、フィールドにある相手のユニット全てはこのターンが終わるまでパワー-3000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-025", //ID
+		"img/card/BT06-025.png", //SRC
+		"ビタースウィート・バニー ダリアン", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"7", //COST
+		"UR", //RARE
+		"8000", //POWER
+		"3", //HIT
+		"エフェクト / 雪うさぎ村", //BELONG
+		"アクティブ, バフ", //KEYWORD
+		"【トリガー】／このカードを自分の手札に加える。", //JP_TRIGGER
+		"【?버프2】【アクティブ：アタック】自分のスキルゾーンにあるスキルが2枚以上の場合、フィールドにある相手のユニットを1枚選び、このターンが終わるまでパワー-7000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-026", //ID
+		"img/card/BT06-026.png", //SRC
+		"フードファイター", //NAME
+		"スキル", //TYPE
+		"炎", //ELEMENT
+		"0", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"フィールドにある相手のユニットを1枚選び、このターンが終わるまでパワー-1000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-027", //ID
+		"img/card/BT06-027.png", //SRC
+		"シークレット・サービス", //NAME
+		"スキル", //TYPE
+		"炎", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"自分のデッキの上からカードを2枚公開し、その中のユニットカードを1枚選んで手札に加える。残りはトラッシュする。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-028", //ID
+		"img/card/BT06-028.png", //SRC
+		"女神の守護", //NAME
+		"スキル", //TYPE
+		"炎", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"フィールドにある相手のユニットを1枚選び、このターンが終わるまでパワー-2000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-029", //ID
+		"img/card/BT06-029.png", //SRC
+		"雪の華", //NAME
+		"スキル", //TYPE
+		"炎", //ELEMENT
+		"1", //COST
+		"SR", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"【トリガー】／このカードをトラッシュする。自分のトラッシュゾーンから自分のリーダーレベル以下のコストを持つスキルカードを1枚選んで自分の手札に加える。", //JP_TRIGGER
+		"自分の手札を2枚まで選んで残りはトラッシュする。手札が3枚になるまでドローする。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-030", //ID
+		"img/card/BT06-030.png", //SRC
+		"鬼さんのご加護ですよ～", //NAME
+		"スキル", //TYPE
+		"炎", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"フィールドにある自分のユニット全てはこのターンが終わるまでパワー+2000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-031", //ID
+		"img/card/BT06-031.png", //SRC
+		"温泉って最っ高！", //NAME
+		"スキル", //TYPE
+		"炎", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"自分のトラッシュゾーンから【トリガー】を持たず、パワーが5000以下のユニットカードを1枚選んで手札に加える。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-032", //ID
+		"img/card/BT06-032.png", //SRC
+		"デス・エンド・ラブ", //NAME
+		"スキル", //TYPE
+		"炎", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"フィールドにある自分のユニットを1枚選ぶ。そのユニットはこのターンが終わるまで【アタッカー】**デュエリスト**を得る。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-033", //ID
+		"img/card/BT06-033.png", //SRC
+		"ビキニ・ブラスター", //NAME
+		"スキル", //TYPE
+		"炎", //ELEMENT
+		"2", //COST
+		"R", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"フィールドにある相手のユニットを1枚選び、このターンが終わるまでパワー-2000。この効果でそのユニットをトラッシュしたなら、1枚ドローする。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-034", //ID
+		"img/card/BT06-034.png", //SRC
+		"信心の剣", //NAME
+		"スキル", //TYPE
+		"炎", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"フィールドにあるコスト3以下の自分のユニットを1枚選ぶ。そのユニットが対向ユニットを持つ場合、そのユニットで攻撃する。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-035", //ID
+		"img/card/BT06-035.png", //SRC
+		"フィニッシュブラスター", //NAME
+		"スキル", //TYPE
+		"炎", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"フィールドにある相手のユニットを1枚選ぶ。自分と相手の手札の枚数が違う場合、このターンが終わるまでその差1枚につき、そのユニットのパワー-2000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-036", //ID
+		"img/card/BT06-036.png", //SRC
+		"落月一閃", //NAME
+		"スキル", //TYPE
+		"炎", //ELEMENT
+		"3", //COST
+		"R", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"このターンが終わるまで相手は【エグジット】を発動できない。フィールドにある相手のユニットを1枚選び、このターンが終わるまでパワー-2000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-037", //ID
+		"img/card/BT06-037.png", //SRC
+		"凍てついた意志", //NAME
+		"スキル", //TYPE
+		"炎", //ELEMENT
+		"3", //COST
+		"R", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"フィールドにあるコスト3以下の自分のユニットを1枚選ぶ。そのユニットはこのターンのアタックフェイズ中にもう１度攻撃できる。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-038", //ID
+		"img/card/BT06-038.png", //SRC
+		"ただじゃおかないからなっ！", //NAME
+		"スキル", //TYPE
+		"炎", //ELEMENT
+		"4", //COST
+		"R", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"フィールドにある相手のユニットを2枚まで選び、このターンが終わるまでパワー-3000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-039", //ID
+		"img/card/BT06-039.png", //SRC
+		"灰色の嵐", //NAME
+		"スキル", //TYPE
+		"炎", //ELEMENT
+		"4", //COST
+		"R", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"フィールドにある相手のユニットを1枚選ぶ。自分の手札を好きな枚数選んでトラッシュする。このターンが終わるまでトラッシュしたカード1枚につき、そのユニットのパワー-3000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-040", //ID
+		"img/card/BT06-040.png", //SRC
+		"も、もぉ~っ…!", //NAME
+		"スキル", //TYPE
+		"炎", //ELEMENT
+		"5", //COST
+		"R", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"フィールドにある相手のユニットを1枚選び、このターンが終わるまでパワー-6000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-041", //ID
+		"img/card/BT06-041.png", //SRC
+		"雷槌", //NAME
+		"アイテム", //TYPE
+		"炎", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"アタッカー", //KEYWORD
+		"", //JP_TRIGGER
+		"【装備条件：なし】<br><br>【アタッカー】この攻撃が終わるまで対向ユニットのパワー-1000。この効果でそのユニットをトラッシュしたなら、このユニットが装備している〈雷槌〉を1枚選んでトラッシュできる。その後、2枚ドローする。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-042", //ID
+		"img/card/BT06-042.png", //SRC
+		"反逆の決意", //NAME
+		"アイテム", //TYPE
+		"炎", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"エグジット", //KEYWORD
+		"", //JP_TRIGGER
+		"【装備条件：なし】<br><br>【エグジット】自分のトラッシュゾーンから〈反逆の決意〉以外のコスト2以下のカードを1枚選んで手札に加える。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-043", //ID
+		"img/card/BT06-043.png", //SRC
+		"夢の中の花嫁 エクリプス", //NAME
+		"リーダー", //TYPE
+		"波濤", //ELEMENT
+		"", //COST
+		"L", //RARE
+		"", //POWER
+		"", //HIT
+		"シュタイン", //BELONG
+		"アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"－ 基本面<br><br>【誓約】自分は波濤のカードのみをデッキに入れることができる。<br>【覚醒】自分のリーダーレベルが5以上の場合、このカードを裏返す。<br><br>－ 覚醒面<br><br>【アクティブ：メイン】自分のデッキの上からカードを1枚トラッシュする。この効果でトラッシュしたカードの中からスキルカードを1枚選んで効果を発動できる。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-044", //ID
+		"img/card/BT06-044.png", //SRC
+		"水遊びの妖精 レピテア", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"1000", //POWER
+		"1", //HIT
+		"エフェクト / ウォーターパーク", //BELONG
+		"アクティブ, バフ", //KEYWORD
+		"", //JP_TRIGGER
+		"【?버프1】【アクティブ：メイン】自分のスキルゾーンにあるスキルが1枚以上の場合、1枚ドローする。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-045", //ID
+		"img/card/BT06-045.png", //SRC
+		"学校のクイーン エマ", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"エフェクト / ブラウン第二高校", //BELONG
+		"ディフェンダー, パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】フィールドにある**バーサーカー**を持つ相手のユニット全てのパワー-500。<br>【ディフェンダー】この防御が終わるまでパワー+1000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-046", //ID
+		"img/card/BT06-046.png", //SRC
+		"未知の探求者 ディアナ", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"R", //RARE
+		"1500", //POWER
+		"1", //HIT
+		"エフェクト / レオンハルト", //BELONG
+		"アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【アクティブ：メイン】フィールドにある自分のユニットを1枚選ぶ。そのユニットは相手のターンが終わるまで「【ディフェンダー】この防御が終わるまでパワー+2000」を得る。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-047", //ID
+		"img/card/BT06-047.png", //SRC
+		"ネオン・セイヴァー アンジェリカ", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"エフェクト / アクライト", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】自分のデッキの上からカードを3枚公開し、その中のスキルカードを1枚選んで手札に加える。残りはトラッシュする。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-048", //ID
+		"img/card/BT06-048.png", //SRC
+		"新入社員 セイル", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"4000", //POWER
+		"1", //HIT
+		"エフェクト / ゲナール・インダストリー", //BELONG
+		"ディフェンダー, パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】このユニットは攻撃できない。<br>【ディフェンダー】この防御が終わるまでパワー+2000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-049", //ID
+		"img/card/BT06-049.png", //SRC
+		"浄化の巫女 グラナデ", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"エフェクト / 霊山", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】自分のトラッシュゾーンからコスト3以下のスキルカードを1枚選んで手札に加える。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-050", //ID
+		"img/card/BT06-050.png", //SRC
+		"風紀委員会 グレイシア", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"3500", //POWER
+		"1", //HIT
+		"エフェクト / ブラウン第二高校", //BELONG
+		"ディフェンダー", //KEYWORD
+		"", //JP_TRIGGER
+		"【ディフェンダー】この防御が終わるまでパワー+2000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-051", //ID
+		"img/card/BT06-051.png", //SRC
+		"かぼちゃ売りの少女 ソーニャ", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"エフェクト / かぼちゃ農家", //BELONG
+		"エントリー, ディフェンダー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】対向ユニットは相手のターンが終わるまで攻撃できない。<br>【ディフェンダー】この防御が終わるまでパワー+2000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-052", //ID
+		"img/card/BT06-052.png", //SRC
+		"B級アイドル ヘレナ", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"エフェクト / A.twist", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】フィールドにある【?버프】を持つ自分のユニット全てのパワー+1500。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-053", //ID
+		"img/card/BT06-053.png", //SRC
+		"大魔女の末裔 セリア", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"3", //COST
+		"R", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"エフェクト / シュタインの塔", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】自分のスキルゾーンからコスト3以下のスキルを1枚選ぶことができる。その後、そのスキルはこのターンが終わるまでコスト0になる。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-054", //ID
+		"img/card/BT06-054.png", //SRC
+		"プールパーティ シェラザード", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"3", //COST
+		"R", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"エフェクト / ミス・アニヴァイス大会", //BELONG
+		"エントリー, パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】自分と相手のターンに1回ずつ、相手が【トリガー】以外の効果でドローした場合、1枚ドローする。<br>【エントリー】自分のデッキの上からカードを3枚トラッシュできる。その後、この効果でトラッシュしたカードの中からスキルカードを1枚選んで効果を発動できる。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-055", //ID
+		"img/card/BT06-055.png", //SRC
+		"DJ ベナカ", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"3", //COST
+		"R", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"エフェクト / フリーランスDJ", //BELONG
+		"エントリー, ディフェンダー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】自分のデッキの上からカードを3枚トラッシュできる。その後、この効果でトラッシュしたカードの中からスキルカードを1枚選んで効果を発動できる。<br>【ディフェンダー】この防御が終わるまでパワー+2000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-056", //ID
+		"img/card/BT06-056.png", //SRC
+		"堕ちた翼 オリビエ", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"4", //COST
+		"R", //RARE
+		"4000", //POWER
+		"2", //HIT
+		"エフェクト / ヴァルキリー", //BELONG
+		"ディフェンダー, アクティブ, バフ", //KEYWORD
+		"", //JP_TRIGGER
+		"【?버프1】【アクティブ：メイン】自分のスキルゾーンにあるスキルが1枚以上の場合、フィールドにある【ディフェンダー】を持つ自分のユニットを2枚選ぶ。その後、相手に1ダメージを与える。選んだ2枚はこのターンが終わるまで攻撃できない。<br>【ディフェンダー】この防御が終わるまでパワー+2000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-057", //ID
+		"img/card/BT06-057.png", //SRC
+		"サマーバカンス キュウビ", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"4", //COST
+		"SR", //RARE
+		"3500", //POWER
+		"2", //HIT
+		"エフェクト / ミス・アニヴァイス大会", //BELONG
+		"エントリー, ディフェンダー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】相手のターンが終わるまで「【パッシブ】対向ユニットは**バーサーカー**を得る」を得る。<br>【ディフェンダー】この防御が終わるまでパワー+3000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-058", //ID
+		"img/card/BT06-058.png", //SRC
+		"オーバーヒート レヴィア", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"4", //COST
+		"SR", //RARE
+		"3000", //POWER
+		"2", //HIT
+		"エフェクト / パンドラシティ", //BELONG
+		"アクティブ, バフ", //KEYWORD
+		"", //JP_TRIGGER
+		"【?버프2】【アクティブ：アタック】自分のスキルゾーンにあるスキルが2枚以上で対向ユニットがコスト4以上の場合、対向ユニットと装備しているアイテム全てを持ち主の手札に戻す。このユニットのヒットはこのターンが終わるまで1になる。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-059", //ID
+		"img/card/BT06-059.png", //SRC
+		"嫉妬の夜 レヴィア", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"5", //COST
+		"C", //RARE
+		"6000", //POWER
+		"2", //HIT
+		"エフェクト / ゲナール", //BELONG
+		"ディフェンダー", //KEYWORD
+		"", //JP_TRIGGER
+		"【ディフェンダー】1枚ドローする。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-060", //ID
+		"img/card/BT06-060.png", //SRC
+		"信心の翼 オリビエ", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"5", //COST
+		"SR", //RARE
+		"4000", //POWER
+		"2", //HIT
+		"エフェクト / ヴァルキリー", //BELONG
+		"アクティブ, バフ", //KEYWORD
+		"", //JP_TRIGGER
+		"【?버프1】【アクティブ：アタック】自分のスキルゾーンにあるスキルが1枚以上の場合、自分のトラッシュゾーンから【トリガー】を持たず、コスト3以上のスキルカードを1枚選んでデッキの下に置く。その後、相手に1ダメージを与える。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-061", //ID
+		"img/card/BT06-061.png", //SRC
+		"浜辺の正義 ミカエラ", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"5", //COST
+		"SR", //RARE
+		"5500", //POWER
+		"2", //HIT
+		"エフェクト / 露出救済教", //BELONG
+		"エントリー, ディフェンダー, アクティブ, バフ", //KEYWORD
+		"【トリガー】／このカードを自分の手札に加える。", //JP_TRIGGER
+		"【エントリー】相手のターンが終わるまで相手は手札からコスト4以上のユニットをこのユニットがあるレーンに配置できない。<br>【?버프1】【アクティブ：メイン】自分のスキルゾーンにあるスキルが1枚以上の場合、相手のターンが終わるまで「【パッシブ】対向ユニットは**バーサーカー**を得る」を得る。<br>【ディフェンダー】この防御が終わるまでパワー+3000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-062", //ID
+		"img/card/BT06-062.png", //SRC
+		"デイドリーム・バニー モルフェア", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"6", //COST
+		"UR", //RARE
+		"5500", //POWER
+		"2", //HIT
+		"エフェクト / ヴォーパルラビット", //BELONG
+		"エントリー, アクティブ, バフ", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】フィールドにあるヒットが1以下の相手のユニットを1枚選ぶ。そのユニットは相手のターンが終わるまで攻撃できない。<br>【?버프2】【アクティブ：メイン】自分のスキルゾーンにあるスキルが2枚以上の場合、自分のトラッシュゾーンから【トリガー】を持たず、カード名が異なるスキルカードを3枚選んで好きな順番でデッキの下に置く。その後、相手に2ダメージを与える。このユニットはこのターンが終わるまで攻撃できない。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-063", //ID
+		"img/card/BT06-063.png", //SRC
+		"夢の中の花嫁 エクリプス", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"7", //COST
+		"UR", //RARE
+		"5500", //POWER
+		"3", //HIT
+		"エフェクト / シュタイン", //BELONG
+		"エントリー", //KEYWORD
+		"【トリガー】／このカードを自分の手札に加える。", //JP_TRIGGER
+		"【エントリー】自分のデッキの上からカードを5枚トラッシュできる。その後、この効果でトラッシュしたカードの中からスキルカードを1枚選んで効果を発動できる。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-064", //ID
+		"img/card/BT06-064.png", //SRC
+		"セレブリティ・バニー ロエン", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"8", //COST
+		"UR", //RARE
+		"8000", //POWER
+		"3", //HIT
+		"エフェクト / ヴォーパルラビット", //BELONG
+		"ディフェンダー, アクティブ, ガーディアン, バフ", //KEYWORD
+		"【トリガー】／このカードを自分の手札に加える。", //JP_TRIGGER
+		"【?버프2】【アクティブ：メイン】自分のスキルゾーンにあるスキルが2枚以上の場合、相手のターンが終わるまで「【パッシブ】対向ユニットは**バーサーカー**を得る」を得る。<br>【ガーディアン】** 防壁[3]。**<br>【ディフェンダー】この防御が終わるまでパワー+2000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-065", //ID
+		"img/card/BT06-065.png", //SRC
+		"水鉄砲バトルの時間！", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"1枚ドローする。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-066", //ID
+		"img/card/BT06-066.png", //SRC
+		"スタンダップ、ミュージック・オン！", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"自分のデッキの上からカードを1枚トラッシュする。この効果でトラッシュしたカードの中からスキルカードを1枚選んで効果を発動できる。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-067", //ID
+		"img/card/BT06-067.png", //SRC
+		"エレメンタルリバース", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"フィールドにある自分のユニットを1枚選び、相手のターンが終わるまでパワー+2000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-068", //ID
+		"img/card/BT06-068.png", //SRC
+		"ヨルムン・リバースモード", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"自分の手札を1枚選んでトラッシュできる。その後、2枚ドローする。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-069", //ID
+		"img/card/BT06-069.png", //SRC
+		"タルタロスの門", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"フィールドにある自分のユニットを1枚選ぶ。そのユニットは相手のターンが終わるまで「【パッシブ】対向ユニットは**バーサーカー**を得る」を得る。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-070", //ID
+		"img/card/BT06-070.png", //SRC
+		"ビースト・オーバードライブ", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"R", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"フィールドにある相手のユニットを2枚まで選ぶ。選んだユニット全ては相手のターンが終わるまで「【アタッカー】相手は1枚ドローする」を得る。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-071", //ID
+		"img/card/BT06-071.png", //SRC
+		"応援します！", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"自分のトラッシュゾーンから【トリガー】を持たず、パワーが4000以上のユニットカードを1枚選んで手札に加える。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-072", //ID
+		"img/card/BT06-072.png", //SRC
+		"古代の呪い", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"フィールドにある自分のユニットを1枚選ぶ。そのユニットは相手のターンが終わるまで「【パッシブ】このユニットがあるレーンに相手のユニットが配置された場合、そのユニットのヒットは1になる」を得る。そのユニットの対向ユニットのヒットは相手のターンが終わるまで1になる。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-073", //ID
+		"img/card/BT06-073.png", //SRC
+		"浄化の祝福", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"3枚ドローする。その後、相手は1枚ドローする。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-074", //ID
+		"img/card/BT06-074.png", //SRC
+		"くすくす、ターニャのお出ましだよっ！", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"フィールドにある相手のユニットを1枚選ぶ。そのユニットは相手のターンが終わるまで攻撃できない。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-075", //ID
+		"img/card/BT06-075.png", //SRC
+		"真夏のシューター", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"フィールドにある【エントリー】を持つ自分のユニットを1枚選ぶ。そのユニットが持つ【エントリー】効果を1つ選んで発動する。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-076", //ID
+		"img/card/BT06-076.png", //SRC
+		"露出こそ正義です", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"3", //COST
+		"R", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"フィールドにある相手のユニット全ては相手のターンが終わるまで**バーサーカー**を得る。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-077", //ID
+		"img/card/BT06-077.png", //SRC
+		"滅悪の閃光", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"3", //COST
+		"R", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"フィールドにある【ディフェンダー】を持つ自分のユニットの枚数分ドローする。相手のターンが終わるまで相手は【アタッカー】効果を発動できない。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-078", //ID
+		"img/card/BT06-078.png", //SRC
+		"真実の閃光", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"4", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"自分の手札からスキルカードを1枚選んでトラッシュする。その後、相手に1ダメージを与える。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-079", //ID
+		"img/card/BT06-079.png", //SRC
+		"デイドリーム・コール", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"4", //COST
+		"R", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"自分のトラッシュゾーンから〈デイドリーム・コール〉以外の【トリガー】を持たず、カード名が異なるスキルカードを3枚選んで好きな順番でデッキの下に置く。その後、相手に1ダメージを与える。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-080", //ID
+		"img/card/BT06-080.png", //SRC
+		"妖力の嵐", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"5", //COST
+		"R", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"自分の手札を全てトラッシュする。手札が5枚になるまでドローする。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-081", //ID
+		"img/card/BT06-081.png", //SRC
+		"ハネムーンパッケージ", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"7", //COST
+		"R", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"フィールドにある相手のユニット全ては相手のターンが終わるまでパワー-5000。相手は1枚ドローする。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-082", //ID
+		"img/card/BT06-082.png", //SRC
+		"EMPフラッシュ", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"8", //COST
+		"SR", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"【トリガー】／このカードをトラッシュする。自分のトラッシュゾーンから自分のリーダーレベル以下のコストを持つユニットカードを1枚選んで自分の手札に加える。", //JP_TRIGGER
+		"相手に2ダメージを与える。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-083", //ID
+		"img/card/BT06-083.png", //SRC
+		"魔手の加護", //NAME
+		"アイテム", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"ディフェンダー", //KEYWORD
+		"", //JP_TRIGGER
+		"【装備条件：なし】<br><br>【ディフェンダー】この防御が終わるまでパワー+2000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"BT06-084", //ID
+		"img/card/BT06-084.png", //SRC
+		"死神の寿衣", //NAME
+		"アイテム", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"ガーディアン", //KEYWORD
+		"", //JP_TRIGGER
+		"【装備条件：コスト6以下のユニット】<br><br>【ガーディアン】**相殺〈死神の寿衣〉**(隣のレーンの相手のユニットが攻撃する場合、このユニットが装備している〈死神の寿衣〉を1枚選んでトラッシュしたなら、このユニットでその攻撃を防御する)。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaブースターパックBT06〈ゴールデン・タマゴ〉" //PRODUCT
+		],
+	[
+		"ST10-001", //ID
+		"img/card/ST10-001.png", //SRC
+		"鋼の君主 ウィルヘルミナ", //NAME
+		"リーダー", //TYPE
+		"炎", //ELEMENT
+		"", //COST
+		"L", //RARE
+		"", //POWER
+		"", //HIT
+		"ベイルーン", //BELONG
+		"アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"－ 基本面<br><br>【誓約】自分は炎のカードのみをデッキに入れることができる。<br>【覚醒】自分のリーダーレベルが5以上の場合、このカードを裏返す。<br><br>－ 覚醒面<br><br>【アクティブ：アタック】自分の手札を1枚選んでトラッシュする。その後、フィールドにあるコスト3以下の自分のユニットを1枚選ぶ。そのユニットはこのターンのアタックフェイズ中にもう１度攻撃できる。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST10〈ベイルーン〉" //PRODUCT
+		],
+	[
+		"ST10-002", //ID
+		"img/card/ST10-002.png", //SRC
+		"ロビンフッド ジェニス", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"エフェクト / 百発百中の狩人", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】自分の手札を1枚選んでトラッシュできる。その後、1枚ドローする。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST10〈ベイルーン〉" //PRODUCT
+		],
+	[
+		"ST10-003", //ID
+		"img/card/ST10-003.png", //SRC
+		"砂漠の華 シルヴィア", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"4000", //POWER
+		"1", //HIT
+		"エフェクト / アルデバラン傭兵団", //BELONG
+		"エントリー, アタッカー, パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】このユニットが攻撃/防御した戦闘の終了時、このユニットをトラッシュする。<br>【エントリー】対向ユニットがある場合、このユニットで攻撃する。<br>【アタッカー】**デュエリスト**(対向ユニットは防御可能な状態であれば必ず防御しなければならない)。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST10〈ベイルーン〉" //PRODUCT
+		],
+	[
+		"ST10-004", //ID
+		"img/card/ST10-004.png", //SRC
+		"暗黒聖女 リベルタ", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"1000", //POWER
+		"1", //HIT
+		"エフェクト / アクライト教団", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】自分のデッキの上からカードを3枚公開し、その中の【?체인】を持つユニットカードを1枚選んで手札に加える。残りはトラッシュする。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST10〈ベイルーン〉" //PRODUCT
+		],
+	[
+		"ST10-005", //ID
+		"img/card/ST10-005.png", //SRC
+		"想像の金床 レイラ", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"エフェクト / 放浪の鍛冶屋", //BELONG
+		"アタッカー", //KEYWORD
+		"", //JP_TRIGGER
+		"【アタッカー】この攻撃が終わるまでパワー+2000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST10〈ベイルーン〉" //PRODUCT
+		],
+	[
+		"ST10-006", //ID
+		"img/card/ST10-006.png", //SRC
+		"使徒 ブレイド", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"エフェクト / コキュートス", //BELONG
+		"アタッカー, チェイン", //KEYWORD
+		"", //JP_TRIGGER
+		"【?체인2】【アタッカー】このターン中、自分のユニットが攻撃した回数が2回以上の場合、この攻撃が終わるまで**略奪[1]**(このユニットが攻撃した戦闘で相手のユニットをトラッシュしたなら1枚ドローする)を得る。<br>【アタッカー】フィールドにある他の自分のユニットを1枚選び、このターンが終わるまでパワー+2000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST10〈ベイルーン〉" //PRODUCT
+		],
+	[
+		"ST10-007", //ID
+		"img/card/ST10-007.png", //SRC
+		"砂漠の棘 ルヴィア", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"3500", //POWER
+		"1", //HIT
+		"エフェクト / アルデバラン傭兵団", //BELONG
+		"アクティブ, バフ", //KEYWORD
+		"", //JP_TRIGGER
+		"【?버프1】【アクティブ：メイン】自分のスキルゾーンにあるスキルが1枚以上の場合、相手のターンが終わるまで「【アタッカー】この攻撃が終わるまでパワー+2000」を得る。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST10〈ベイルーン〉" //PRODUCT
+		],
+	[
+		"ST10-008", //ID
+		"img/card/ST10-008.png", //SRC
+		"白い死神 ユースティア", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"2", //COST
+		"R", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"エフェクト / 正体不明の旅人", //BELONG
+		"アタッカー, チェイン", //KEYWORD
+		"", //JP_TRIGGER
+		"【?체인2】【アタッカー】このターン中、自分のユニットが攻撃した回数が2回以上の場合、このターンが終わるまで対向ユニットのパワー-3000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST10〈ベイルーン〉" //PRODUCT
+		],
+	[
+		"ST10-009", //ID
+		"img/card/ST10-009.png", //SRC
+		"ロデブの星 リアトリス", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"3500", //POWER
+		"1", //HIT
+		"エフェクト / ロデブ盗賊ギルド", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】フィールドにある自分のユニット全てはこのターンが終わるまで「【アタッカー】この攻撃が終わるまでパワー+1000」を得る。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST10〈ベイルーン〉" //PRODUCT
+		],
+	[
+		"ST10-010", //ID
+		"img/card/ST10-010.png", //SRC
+		"ビーチの天使 テレーゼ", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"3", //COST
+		"SR", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"エフェクト / 私立ラルカル幼稚園", //BELONG
+		"アタッカー, チェイン", //KEYWORD
+		"", //JP_TRIGGER
+		"【?체인2】【アタッカー】このターン中、自分のユニットが攻撃した回数が2回以上の場合、この攻撃が終わるまでヒット+1。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST10〈ベイルーン〉" //PRODUCT
+		],
+	[
+		"ST10-011", //ID
+		"img/card/ST10-011.png", //SRC
+		"鋼の君主 ウィルヘルミナ", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"4", //COST
+		"SR", //RARE
+		"5000", //POWER
+		"2", //HIT
+		"エフェクト / ベイルーン", //BELONG
+		"アタッカー, チェイン", //KEYWORD
+		"【トリガー】／このカードを自分の手札に加える。", //JP_TRIGGER
+		"【?체인3】【アタッカー】このターン中、自分のユニットが攻撃した回数が3回以上の場合、この攻撃が終わるまで**突破**(相手のユニットはこのユニットの攻撃を防御できない)を得る。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST10〈ベイルーン〉" //PRODUCT
+		],
+	[
+		"ST10-012", //ID
+		"img/card/ST10-012.png", //SRC
+		"迷宮の門番 ネブリス", //NAME
+		"ユニット /", //TYPE
+		"", //ELEMENT
+		"6", //COST
+		"C", //RARE
+		"7000", //POWER
+		"2", //HIT
+		"エフェクト / 悪魔城", //BELONG
+		"アタッカー", //KEYWORD
+		"", //JP_TRIGGER
+		"【アタッカー】**デュエリスト**(対向ユニットは防御可能な状態であれば必ず防御しなければならない)。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST10〈ベイルーン〉" //PRODUCT
+		],
+	[
+		"ST10-013", //ID
+		"img/card/ST10-013.png", //SRC
+		"我こそがベイルーンである", //NAME
+		"スキル", //TYPE
+		"炎", //ELEMENT
+		"0", //COST
+		"R", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"【トリガー】／このカードを自分の手札に加える。", //JP_TRIGGER
+		"フィールドにある相手のユニットを1枚選び、このターンが終わるまでパワー-1000。フィールドにある自分のユニットを1枚選んでトラッシュできる。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST10〈ベイルーン〉" //PRODUCT
+		],
+	[
+		"ST10-014", //ID
+		"img/card/ST10-014.png", //SRC
+		"ど、堂々と肌を露わに！", //NAME
+		"スキル", //TYPE
+		"炎", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"【トリガー】／このカードをトラッシュする。自分のトラッシュゾーンから自分のリーダーレベル以下のコストを持つスキルカードを1枚選んで自分の手札に加える。", //JP_TRIGGER
+		"コストの合計が自分の手札の枚数以下になるように、自分のトラッシュゾーンから〈ど、堂々と肌を露わに！〉以外のカードを2枚まで選んで手札に加える。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST10〈ベイルーン〉" //PRODUCT
+		],
+	[
+		"ST10-015", //ID
+		"img/card/ST10-015.png", //SRC
+		"深淵の凝視", //NAME
+		"スキル", //TYPE
+		"炎", //ELEMENT
+		"4", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"自分のトラッシュゾーンからユニットカードを1枚選んで手札に加える。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST10〈ベイルーン〉" //PRODUCT
+		],
+	[
+		"ST10-016", //ID
+		"img/card/ST10-016.png", //SRC
+		"鮮血の騎士", //NAME
+		"スキル", //TYPE
+		"炎", //ELEMENT
+		"5", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"【トリガー】／このカードを自分の手札に加える。", //JP_TRIGGER
+		"自分はこのターンが終わるまで〈鮮血の騎士〉を発動できない。フィールドにある自分のユニットを1枚選ぶ。そのユニットはこのターンが終わるまで「【アタッカー】対向ユニットをトラッシュする」を得る。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST10〈ベイルーン〉" //PRODUCT
+		],
+	[
+		"ST10-017", //ID
+		"img/card/ST10-017.png", //SRC
+		"邪龍の魔剣", //NAME
+		"アイテム", //TYPE
+		"炎", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【装備条件：なし】<br><br>【パッシブ】このユニットの効果で自分のユニットが攻撃した回数を数える時、攻撃を１回多く行ったものとして扱う。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST10〈ベイルーン〉" //PRODUCT
+		],
+	[
+		"ST11-001", //ID
+		"img/card/ST11-001.png", //SRC
+		"使徒 モルフェア", //NAME
+		"リーダー", //TYPE
+		"波濤", //ELEMENT
+		"", //COST
+		"L", //RARE
+		"", //POWER
+		"", //HIT
+		"コキュートス", //BELONG
+		"アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"－ 基本面<br><br>【誓約】自分は波濤のカードのみをデッキに入れることができる。<br>【覚醒】自分のリーダーレベルが5以上の場合、このカードを裏返す。<br><br>－ 覚醒面<br><br>【アクティブ：メイン】自分のスキルゾーンにあるスキルが1枚以上の場合、自分のトラッシュゾーンから自分のスキルゾーンにあるスキルの枚数より低いコストを持つスキルカードを1枚選んで手札に加える。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST11〈コキュートス〉" //PRODUCT
+		],
+	[
+		"ST11-002", //ID
+		"img/card/ST11-002.png", //SRC
+		"呪いの星 セリア", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"4000", //POWER
+		"1", //HIT
+		"エフェクト / 六魔星", //BELONG
+		"ディフェンダー, パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】このユニットは攻撃できない。<br>【ディフェンダー】この防御が終わるまでパワー+1000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST11〈コキュートス〉" //PRODUCT
+		],
+	[
+		"ST11-003", //ID
+		"img/card/ST11-003.png", //SRC
+		"貪欲の星 レピテア", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"エフェクト / 六魔星", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】1枚ドローする。その後、自分の手札を1枚選んでトラッシュする。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST11〈コキュートス〉" //PRODUCT
+		],
+	[
+		"ST11-004", //ID
+		"img/card/ST11-004.png", //SRC
+		"トップアイドル ヘレナ", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"1000", //POWER
+		"1", //HIT
+		"エフェクト / アイドル", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】自分のデッキの上からカードを3枚公開し、その中の【?버프】を持つユニットカードを1枚選んで手札に加える。残りはトラッシュする。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST11〈コキュートス〉" //PRODUCT
+		],
+	[
+		"ST11-005", //ID
+		"img/card/ST11-005.png", //SRC
+		"堕落の星 アンジェリカ", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"エフェクト / 六魔星", //BELONG
+		"ディフェンダー", //KEYWORD
+		"", //JP_TRIGGER
+		"【ディフェンダー】この防御が終わるまでパワー+3000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST11〈コキュートス〉" //PRODUCT
+		],
+	[
+		"ST11-006", //ID
+		"img/card/ST11-006.png", //SRC
+		"蒼の魔女 シェラザード", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"エフェクト / スベルン", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】1枚ドローする。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST11〈コキュートス〉" //PRODUCT
+		],
+	[
+		"ST11-007", //ID
+		"img/card/ST11-007.png", //SRC
+		"最後の希望 ロエン", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"エフェクト / 終末の求道者対敵部隊", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】フィールドにある【ディフェンダー】を持つ自分のユニット全てのパワー+1500。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST11〈コキュートス〉" //PRODUCT
+		],
+	[
+		"ST11-008", //ID
+		"img/card/ST11-008.png", //SRC
+		"悪魔の娘 セイル", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"4000", //POWER
+		"1", //HIT
+		"エフェクト / ゲナール", //BELONG
+		"ガーディアン", //KEYWORD
+		"", //JP_TRIGGER
+		"【ガーディアン】**防壁[1]**(隣のレーンの相手のユニットが攻撃する場合、自分の手札を1枚選んでトラッシュしたなら、このユニットでその攻撃を防御する)。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST11〈コキュートス〉" //PRODUCT
+		],
+	[
+		"ST11-009", //ID
+		"img/card/ST11-009.png", //SRC
+		"明月 キュウビ", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"3", //COST
+		"R", //RARE
+		"3500", //POWER
+		"1", //HIT
+		"エフェクト / 西風閣", //BELONG
+		"アクティブ, ガーディアン, バフ", //KEYWORD
+		"【トリガー】／このカードを自分の手札に加える。", //JP_TRIGGER
+		"【?버프1】【アクティブ：メイン】自分のスキルゾーンにあるスキルが1枚以上の場合、フィールドにある自分のユニット全ては相手のターンが終わるまで「【ディフェンダー】この防御が終わるまでパワー+2000」を得る。<br>【ガーディアン】**防壁[1]**(隣のレーンの相手のユニットが攻撃する場合、自分の手札を1枚選んでトラッシュしたなら、このユニットでその攻撃を防御する)。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST11〈コキュートス〉" //PRODUCT
+		],
+	[
+		"ST11-010", //ID
+		"img/card/ST11-010.png", //SRC
+		"大主教代行 ミカエラ", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"4", //COST
+		"C", //RARE
+		"3500", //POWER
+		"2", //HIT
+		"エフェクト / アクライト教団", //BELONG
+		"ディフェンダー, アクティブ, バフ", //KEYWORD
+		"", //JP_TRIGGER
+		"【?버프1】【アクティブ：メイン】自分のスキルゾーンにあるスキルが1枚以上の場合、フィールドにあるヒットが1以下の相手のユニットを1枚選ぶ。そのユニットは相手のターンが終わるまで攻撃できない。<br>【ディフェンダー】この防御が終わるまでパワー+2000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST11〈コキュートス〉" //PRODUCT
+		],
+	[
+		"ST11-011", //ID
+		"img/card/ST11-011.png", //SRC
+		"空間の魔女 エクリプス", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"5", //COST
+		"SR", //RARE
+		"6000", //POWER
+		"2", //HIT
+		"エフェクト / シュタインの塔", //BELONG
+		"アクティブ, ガーディアン, バフ", //KEYWORD
+		"", //JP_TRIGGER
+		"【?버프1】【アクティブ：メイン】自分のスキルゾーンにあるスキルが1枚以上の場合、フィールドにある自分のユニット全ては相手のターンが終わるまでパワー+2000。<br>【ガーディアン】**防壁[2]**(隣のレーンの相手のユニットが攻撃する場合、自分の手札を2枚選んでトラッシュしたなら、このユニットでその攻撃を防御する)。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST11〈コキュートス〉" //PRODUCT
+		],
+	[
+		"ST11-012", //ID
+		"img/card/ST11-012.png", //SRC
+		"使徒 モルフェア", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"5", //COST
+		"SR", //RARE
+		"3000", //POWER
+		"2", //HIT
+		"エフェクト / コキュートス", //BELONG
+		"アタッカー, アクティブ, バフ", //KEYWORD
+		"【トリガー】／このカードをトラッシュする。フィールドにある一番低いコストを持つ相手のユニットを1枚選んで、そのユニットと装備しているアイテム全てを持ち主の手札に戻す。", //JP_TRIGGER
+		"【?버프1】【アクティブ：メイン】自分のスキルゾーンにあるスキルが1枚以上の場合、相手のターンが終わるまで【アタッカー】**突破[コスト4以下](**コスト4以下の相手のユニットはこのユニットの攻撃を防御できない)を得る。<br>【アタッカー】**潜入[1]**(このユニットの攻撃を相手のユニットに防御されなかった場合、1枚ドローする)。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST11〈コキュートス〉" //PRODUCT
+		],
+	[
+		"ST11-013", //ID
+		"img/card/ST11-013.png", //SRC
+		"テラドレイン", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"0", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"フィールドにある自分のユニットを1枚選び、相手のターンが終わるまでパワー+1000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST11〈コキュートス〉" //PRODUCT
+		],
+	[
+		"ST11-014", //ID
+		"img/card/ST11-014.png", //SRC
+		"アクアブレイク", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"2枚ドローする。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST11〈コキュートス〉" //PRODUCT
+		],
+	[
+		"ST11-015", //ID
+		"img/card/ST11-015.png", //SRC
+		"月夜狐談", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"4", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"自分のトラッシュゾーンからユニットカードを1枚選んで手札に加える。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST11〈コキュートス〉" //PRODUCT
+		],
+	[
+		"ST11-016", //ID
+		"img/card/ST11-016.png", //SRC
+		"ブラック・オーダー", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"4", //COST
+		"R", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"【トリガー】／このカードをトラッシュする。自分のトラッシュゾーンから自分のリーダーレベル以下のコストを持つユニットカードを1枚選んで自分の手札に加える。", //JP_TRIGGER
+		"フィールドにある相手のユニットを1枚選ぶ。そのユニットはこのターンが終わるまで攻撃を防御できない。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST11〈コキュートス〉" //PRODUCT
+		],
+	[
+		"ST11-017", //ID
+		"img/card/ST11-017.png", //SRC
+		"毒蛇の手", //NAME
+		"アイテム", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"アクティブ", //KEYWORD
+		"【トリガー】／このカードをトラッシュする。フィールドにある一番低いコストを持つ相手のユニットを1枚選んで、そのユニットと装備しているアイテム全てを持ち主の手札に戻す。", //JP_TRIGGER
+		"【装備条件：なし】<br><br>【アクティブ：メイン】1枚ドローする。その後、相手は1枚ドローする。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"ブラウンダスト2 NivelArenaスターターデッキST11〈コキュートス〉" //PRODUCT
+		],
+	[
+		"PR01-001", //ID
+		"img/card/PR01-001.png", //SRC
+		"養護教諭 ユルハ", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"2", //COST
+		"P", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"エフェクト / ナタロン学園", //BELONG
+		"エントリー, アクティブ", //KEYWORD
+		"【トリガー】／このカードをトラッシュする。自分のトラッシュゾーンから《ナタロン学園》を持つユニットカードを1枚選んで手札に加える。", //JP_TRIGGER
+		"【エントリー】フィールドにある他の自分のユニットを1枚選び、このターンが終わるまでパワー+3000。そのユニットが持つ【アクティブ：メイン】効果を1つ選んで発動できる。<br>【アクティブ：メイン】このユニットのパワーによって以下の効果の内1つを選ぶ。<br>・6000以上: フィールドにある相手のユニットを1枚選び、このターンが終わるまでパワー-3000。<br>・9000以上: フィールドにある他の自分のユニットを1枚選んでトラッシュする。その後、自分のトラッシュゾーンからそのユニットとカード名が異なる〈養護教諭 ユルハ〉以外の《ナタロン学園》を持つユニットカードを1枚選んで空いている自分のユニットゾーンにサイズを無視して配置する。そのユニットはこのターンが終わるまでパワー+3000、ヒット+1。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"エピックセブン NivelArenaプロモーションパック 2026 PR01" //PRODUCT
+		],
+	[
+		"PR01-002", //ID
+		"img/card/PR01-002.png", //SRC
+		"夏休みのシャルロッテ", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"2", //COST
+		"P", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"エフェクト / サマースペシャル", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】1枚ドローし、自分の手札を1枚選んでトラッシュできる。この効果で《サマースペシャル》を持つカードをトラッシュした場合、相手のターンが終わるまで自分の効果でダメージゾーンにあるカードを数える時、自分のダメージゾーンにそのカードのコスト分カードが多くあるものとして扱う。自分のダメージゾーンにあるカードの枚数によって以下の効果を全て選ぶ。<br>・8枚以上: 1枚ドローする。<br>・10枚以上: このターンが終わるまでパワー+3000、ヒット+1。<br>・12枚以上: 自分のリーダーの【覚醒】効果を発動する。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"エピックセブン NivelArenaプロモーションパック 2026 PR01" //PRODUCT
+		],
+	[
+		"PR01-003", //ID
+		"img/card/PR01-003.png", //SRC
+		"快速の旗手 セクレット", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"3", //COST
+		"P", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"エフェクト / ナタロン学園", //BELONG
+		"エントリー, アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】フィールドにある他の自分のユニットを1枚選び、このターンが終わるまでパワー+3000。そのユニットが持つ【アクティブ：メイン】効果を1つ選んで発動できる。<br>【アクティブ：メイン】このユニットのパワーによって以下の効果の内1つを選ぶ。<br>・5000以上: フィールドにある《ナタロン学園》を持つ他の自分のユニットを1枚選ぶ。そのユニットはこのターンが終わるまで「【アタッカー】このユニットのヒットが対向ユニットより高い場合、この攻撃終了後に続けて更に1度攻撃できる」を得る。<br>・8000以上: フィールドにある《ナタロン学園》を持つ自分のユニットを2枚まで選び、このターンが終わるまで【アタッカー】**貫通[1]**を得てパワー+3000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"エピックセブン NivelArenaプロモーションパック 2026 PR01" //PRODUCT
+		],
+	[
+		"PR01-004", //ID
+		"img/card/PR01-004.png", //SRC
+		"海辺のヴェローナ", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"4", //COST
+		"P", //RARE
+		"4000", //POWER
+		"2", //HIT
+		"エフェクト / サマースペシャル", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】フィールドにある自分のユニット全ては自分のダメージゾーンにあるカードの枚数によって以下の効果を全て得る。<br>・4枚以上:【アタッカー】**略奪[1]。**<br>・8枚以上:【アタッカー】**貫通[1]。**<br>・12枚以上: パワー+3000、ヒット+1。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"エピックセブン NivelArenaプロモーションパック 2026 PR01" //PRODUCT
+		],
+	[
+		"PR01-005", //ID
+		"img/card/PR01-005.png", //SRC
+		"アキ", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"5", //COST
+		"P", //RARE
+		"5000", //POWER
+		"2", //HIT
+		"エフェクト / 継承者", //BELONG
+		"エントリー, パッシブ", //KEYWORD
+		"【トリガー】／このカードをトラッシュする。自分のトラッシュゾーンから《継承者》を持つユニットカードを1枚選んで手札に加える。", //JP_TRIGGER
+		"【パッシブ】自分のスキルゾーンにある《聖約》を持つスキルより低いコストと《継承者》を持つ自分のユニット全てのパワー+2000、ヒット+1。<br>【エントリー】自分の手札を1枚選んでトラッシュする。その後、フィールドにある《継承者》を持つ他の自分のユニットを1枚選ぶ。そのユニットはこのターンが終わるまで以下の効果の内1つを選んで得る。そのユニットがコスト0の場合、全てを選ぶことができる。<br>・【アタッカー】**デュエリスト。**<br>・【アタッカー】相手のユニットがこのユニットの攻撃を防御した場合、相手に1ダメージを与える。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"エピックセブン NivelArenaプロモーションパック 2026 PR01" //PRODUCT
+		],
+	[
+		"PR01-006", //ID
+		"img/card/PR01-006.png", //SRC
+		"封炎の儀式", //NAME
+		"スキル", //TYPE
+		"炎", //ELEMENT
+		"2", //COST
+		"P", //RARE
+		"", //POWER
+		"", //HIT
+		"聖約", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"自分はこのターンが終わるまで《聖約》を持つスキルを発動できない。フィールドにある自分のユニットを1枚選ぶ。そのユニットはこのターンが終わるまで【アタッカー】**貫通[1]**と「【アタッカー】1枚ドローする」を得る。フィールドにある《継承者》を持つ自分のユニットを1枚選ぶ。そのユニットはこのターンが終わるまでコストが0になる。その後、1枚ドローする。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"エピックセブン NivelArenaプロモーションパック 2026 PR01" //PRODUCT
+		],
+	[
+		"PR01-007", //ID
+		"img/card/PR01-007.png", //SRC
+		"バッドキャット アーミン", //NAME
+		"ユニット", //TYPE
+		"嵐", //ELEMENT
+		"2", //COST
+		"P", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"エフェクト / ランウェイファイター", //BELONG
+		"エグジット, パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】フィールドにある他の自分のユニットがトラッシュされた場合、1枚ドローする。<br>【エグジット】フィールドにある相手のユニットを1枚選び、このターンが終わるまでパワー-2000。このユニットが自分の効果でトラッシュされ、自分のターンなら、この効果をこのターン中にフィールドから効果でトラッシュされた他の自分のユニットの枚数分、更に処理する。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"エピックセブン NivelArenaプロモーションパック 2026 PR01" //PRODUCT
+		],
+	[
+		"PR01-008", //ID
+		"img/card/PR01-008.png", //SRC
+		"ユピネ：春色のつぼみ", //NAME
+		"ユニット", //TYPE
+		"嵐", //ELEMENT
+		"2", //COST
+		"P", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"エフェクト / 龍の谷", //BELONG
+		"エントリー, パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】自分のダメージゾーンに《龍の谷》を持つカードが5枚以上あるなら、自分のトラッシュゾーンからカードを1枚選んで手札に加える。8枚以上あるなら、代わりに自分のダメージゾーンからカードを1枚選んで手札に加えることができる。<br>【パッシブ】自分のターンの間、自分のダメージゾーンにある《龍の谷》を持つカード1枚につき、パワー+1000。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"エピックセブン NivelArenaプロモーションパック 2026 PR01" //PRODUCT
+		],
+	[
+		"PR01-009", //ID
+		"img/card/PR01-009.png", //SRC
+		"悲嘆のロゼ", //NAME
+		"ユニット", //TYPE
+		"嵐", //ELEMENT
+		"4", //COST
+		"P", //RARE
+		"5000", //POWER
+		"2", //HIT
+		"エフェクト / 酷寒の日々", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】自分のデッキの上からカードを3枚公開する。その中のカードを1枚選んでダメージゾーンに置き、残りはトラッシュする。その後、このターンの終了時、ダメージゾーンから他のカードを1枚選んでトラッシュできる。この効果でダメージゾーンに置いたカードが《龍の谷》を持つ場合、更にダメージゾーンから他のカードを1枚選んでトラッシュできる。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"エピックセブン NivelArenaプロモーションパック 2026 PR01" //PRODUCT
+		],
+	[
+		"PR01-010", //ID
+		"img/card/PR01-010.png", //SRC
+		"ヘカテ", //NAME
+		"ユニット", //TYPE
+		"嵐", //ELEMENT
+		"4", //COST
+		"P", //RARE
+		"5000", //POWER
+		"2", //HIT
+		"エフェクト / 外部の地", //BELONG
+		"エグジット", //KEYWORD
+		"", //JP_TRIGGER
+		"【エグジット】効果でトラッシュされた場合、自分のトラッシュゾーンからコスト3以下のユニットカードを1枚選んで空いている自分のユニットゾーンにサイズを無視して配置できる。自分のターンなら、更に手札を2枚選んでトラッシュできる。その後、この効果をもう1度だけ処理する。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"エピックセブン NivelArenaプロモーションパック 2026 PR01" //PRODUCT
+		],
+	[
+		"PR01-011", //ID
+		"img/card/PR01-011.png", //SRC
+		"生命のゆりかご", //NAME
+		"スキル", //TYPE
+		"嵐", //ELEMENT
+		"3", //COST
+		"P", //RARE
+		"", //POWER
+		"", //HIT
+		"ホムンクルス", //BELONG
+		"", //KEYWORD
+		"【トリガー】／このカードをトラッシュする。自分のトラッシュゾーンから《ホムンクルス》を持つスキルカードを1枚選んで手札に加える。", //JP_TRIGGER
+		"自分のデッキの上からカードを4枚公開する。その中の《ホムンクルス》を持ち、カード名が異なるユニットカードを3枚選んで空いている自分のユニットゾーンにサイズを無視して配置し、残りはトラッシュする。この効果で配置したユニット全てはこのターンが終わるまで「【パッシブ】このユニットのヒット1につき、パワー+1000。このターンの終了時、このユニットをトラッシュする」を得る。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"エピックセブン NivelArenaプロモーションパック 2026 PR01" //PRODUCT
+		],
+	[
+		"PR01-012", //ID
+		"img/card/PR01-012.png", //SRC
+		"アラバストロン", //NAME
+		"スキル", //TYPE
+		"嵐", //ELEMENT
+		"3", //COST
+		"P", //RARE
+		"", //POWER
+		"", //HIT
+		"ホムンクルス", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"自分のトラッシュゾーンから【アタッカー】を持つユニットカードを1枚選んで空いている自分のユニットゾーンにサイズを無視して配置し、このターンが終わるまでパワー+2000。このターンの終了時、そのユニットをトラッシュする。その後、1枚ドローする。", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"エピックセブン NivelArenaプロモーションパック 2026 PR01" //PRODUCT
+		],
+	[
+		"BT07-001", //ID
+		"img/card/BT07-001.png", //SRC
+		"레이븐", //NAME
+		"リーダー", //TYPE
+		"大地", //ELEMENT
+		"", //COST
+		"L", //RARE
+		"", //POWER
+		"", //HIT
+		"콜로니", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"－ 기본면<br><br>【誓約】자신의 덱에大地카드만 넣을 수 있다.<br>【覚醒】자신의 리더 레벨이 6 이상이라면 이 카드를 뒤집는다.<br><br>－ 각성면<br><br>【パッシブ】필드에 있는 자신 유닛이 이동하면 이 턴이 끝날 때까지 그 유닛의 파워+2000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-002", //ID
+		"img/card/BT07-002.png", //SRC
+		"브루트", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"1500", //POWER
+		"1", //HIT
+		"이펙트 / 네이티브", //BELONG
+		"エグジット", //KEYWORD
+		"", //JP_TRIGGER
+		"【エグジット】자신의 리더 레벨+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-003", //ID
+		"img/card/BT07-003.png", //SRC
+		"아바돈", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"이펙트 / 네이티브", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】필드에 있는 자신 유닛을 1장 골라, 이 턴이 끝날 때까지 파워+3000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-004", //ID
+		"img/card/BT07-004.png", //SRC
+		"정체불명의 네이티브", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"이펙트 / 네이티브", //BELONG
+		"エグジット", //KEYWORD
+		"", //JP_TRIGGER
+		"【エグジット】필드에 있는 자신 유닛을 1장 골라 인접한 자신의 유닛 존으로 이동할 수 있다. 그러면 자신의 턴이 끝날 때까지 그 유닛의 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-005", //ID
+		"img/card/BT07-005.png", //SRC
+		"엘더 네이티브", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"1", //COST
+		"R", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"이펙트 / 네이티브", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】이 유닛이 이동하면 이 턴이 끝날 때까지 자신의 사이즈+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-006", //ID
+		"img/card/BT07-006.png", //SRC
+		"벨리알", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"4000", //POWER
+		"1", //HIT
+		"이펙트 / 네이티브", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】자신의 턴마다 1번씩, 이 유닛이 이동하면 이 턴이 끝날 때까지 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-007", //ID
+		"img/card/BT07-007.png", //SRC
+		"레이븐-미드서머 앨리스", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"이펙트 / 콜로니", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】자신과 상대의 턴마다 1번씩, 이 유닛이 이동하면 자신의 리더 레벨+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-008", //ID
+		"img/card/BT07-008.png", //SRC
+		"스토커", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"이펙트 / 네이티브", //BELONG
+		"エントリー, 포지션", //KEYWORD
+		"", //JP_TRIGGER
+		"【?포지션: 센터】【エントリー】센터 유닛 존에 있다면 자신의 리더 레벨+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-009", //ID
+		"img/card/BT07-009.png", //SRC
+		"엘더 네이티브", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"이펙트 / 네이티브", //BELONG
+		"エグジット", //KEYWORD
+		"", //JP_TRIGGER
+		"【エグジット】자신 유닛의 효과로 트래시됐다면 이 유닛을 트래시한 유닛의 히트+1. 그러면 자신의 패에서 4코스트 이하인 유닛 카드를 1장 골라 비어 있는 자신의 유닛 존에 사이즈를 무시하고 배치할 수 있다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-010", //ID
+		"img/card/BT07-010.png", //SRC
+		"저거너트", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"이펙트 / 네이티브", //BELONG
+		"エグジット", //KEYWORD
+		"", //JP_TRIGGER
+		"【エグジット】자신의 덱 맨 위에서 카드를 2장 공개하고, 그중 유닛 카드를 1장 골라 패에 넣는다. 나머지는 모두 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-011", //ID
+		"img/card/BT07-011.png", //SRC
+		"타키", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"4000", //POWER
+		"1", //HIT
+		"이펙트 / 콜로니", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】인접한 자신의 유닛 존으로 이동할 수 있다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-012", //ID
+		"img/card/BT07-012.png", //SRC
+		"기가스", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"3500", //POWER
+		"1", //HIT
+		"이펙트 / 네이티브", //BELONG
+		"エグジット", //KEYWORD
+		"", //JP_TRIGGER
+		"【エグジット】필드에 있는 자신 유닛을 1장 고른다. 그 유닛은 자신의 턴이 끝날 때까지【アタッカー】**관통[1]**(이 유닛이 공격하여 상대 유닛을 전투로 트래시했다면 상대에게 1대미지를 준다)을 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-013", //ID
+		"img/card/BT07-013.png", //SRC
+		"벨리알", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"이펙트 / 네이티브", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】자신의 리더 레벨+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-014", //ID
+		"img/card/BT07-014.png", //SRC
+		"아바돈", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"이펙트 / 네이티브", //BELONG
+		"エグジット", //KEYWORD
+		"", //JP_TRIGGER
+		"【エグジット】자신 유닛의 효과로 트래시됐다면 이 유닛을 트래시한 유닛의 히트+1. 그러면 자신의 패에서 5코스트 이하인 유닛 카드를 1장 골라 비어 있는 자신의 유닛 존에 사이즈를 무시하고 배치할 수 있다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-015", //ID
+		"img/card/BT07-015.png", //SRC
+		"레이븐", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"3", //COST
+		"R", //RARE
+		"5000", //POWER
+		"1", //HIT
+		"이펙트 / 콜로니", //BELONG
+		"エントリー, パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】인접한 자신의 유닛 존으로 이동할 수 있다.<br>【パッシブ】자신과 상대의 턴마다 1번씩, 이 유닛이 이동하면 상대의 턴이 끝날 때까지「【パッシブ】상대는 패에서 3코스트 이하인 유닛을 이 유닛이 있는 레인에 배치할 수 없다」를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-016", //ID
+		"img/card/BT07-016.png", //SRC
+		"타키", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"3", //COST
+		"R", //RARE
+		"4000", //POWER
+		"1", //HIT
+		"이펙트 / 콜로니", //BELONG
+		"エントリー, パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】인접한 자신의 유닛 존으로 이동할 수 있다.<br>【パッシブ】자신과 상대의 턴마다 1번씩, 이 유닛이 이동하면 이 턴이 끝날 때까지 파워+2000, 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-017", //ID
+		"img/card/BT07-017.png", //SRC
+		"데모고르곤", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"4", //COST
+		"C", //RARE
+		"6500", //POWER
+		"2", //HIT
+		"이펙트 / 네이티브", //BELONG
+		"エントリー, 레벨링크", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】이 유닛은 이 턴이 끝날 때까지 공격할 수 없다.<br>【レベルリンク：5】자신의 리더 레벨이 5 이상이라면 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-018", //ID
+		"img/card/BT07-018.png", //SRC
+		"브루트", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"4", //COST
+		"C", //RARE
+		"5000", //POWER
+		"2", //HIT
+		"이펙트 / 네이티브", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】자신의 턴 동안 이 유닛이 이동하면 상대의 턴이 끝날 때까지 파워+2000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-019", //ID
+		"img/card/BT07-019.png", //SRC
+		"정체불명의 네이티브", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"4", //COST
+		"C", //RARE
+		"4000", //POWER
+		"2", //HIT
+		"이펙트 / 네이티브", //BELONG
+		"エグジット", //KEYWORD
+		"", //JP_TRIGGER
+		"【エグジット】자신 유닛의 효과로 트래시됐다면 이 유닛을 트래시한 유닛의 히트+1. 그러면 자신의 패에서 6코스트 이하인 유닛 카드를 1장 골라 비어 있는 자신의 유닛 존에 사이즈를 무시하고 배치할 수 있다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-020", //ID
+		"img/card/BT07-020.png", //SRC
+		"레이븐-미드서머 앨리스", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"4", //COST
+		"R", //RARE
+		"5500", //POWER
+		"2", //HIT
+		"이펙트 / 콜로니", //BELONG
+		"エントリー, アクティブ, 포지션", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】인접한 자신의 유닛 존으로 이동할 수 있다.<br>【?포지션: 센터】【アクティブ：メイン】센터 유닛 존에 있다면 이 턴이 끝날 때까지【アタッカー】**관통[1]**(이 유닛이 공격하여 상대 유닛을 전투로 트래시했다면 상대에게 1대미지를 준다)을 얻는다. 이 턴 동안 이 유닛이 이동했다면 추가로 파워+2000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-021", //ID
+		"img/card/BT07-021.png", //SRC
+		"레이븐-사이버 트릭스터", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"4", //COST
+		"R", //RARE
+		"4000", //POWER
+		"2", //HIT
+		"이펙트 / 콜로니", //BELONG
+		"アタッカー, アクティブ", //KEYWORD
+		"【トリガー】／이 카드를 트래시한다. 필드에 있는 자신 유닛을 1장 골라, 이 턴이 끝날 때까지 파워+2000. 그 유닛을 인접한 자신의 유닛 존으로 이동할 수 있다.", //JP_TRIGGER
+		"【アクティブ：メイン】인접한 레인에 있는 〈레이븐-사이버 트릭스터〉 이외의 자신 유닛을 1장 골라 트래시하고 그 유닛이 있던 유닛 존으로 이동한다.<br>【アタッカー】이 턴 동안 이 유닛이 〈레이븐-사이버 트릭스터〉의 효과로 이동했고 이 유닛의 파워가 조우 유닛의 파워 이상이라면 조우 유닛을 트래시할 수 있다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-022", //ID
+		"img/card/BT07-022.png", //SRC
+		"타키", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"4", //COST
+		"R", //RARE
+		"4000", //POWER
+		"2", //HIT
+		"이펙트 / 콜로니", //BELONG
+		"アタッカー, アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【アクティブ：メイン】인접한 자신의 유닛 존으로 이동한다.<br>【アタッカー】이 턴 동안 이 유닛이 이동한 횟수가 조우 유닛의 코스트 이상이라면 조우 유닛을 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-023", //ID
+		"img/card/BT07-023.png", //SRC
+		"레이븐-미드서머 레드후드", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"4", //COST
+		"SR", //RARE
+		"6000", //POWER
+		"2", //HIT
+		"이펙트 / 콜로니", //BELONG
+		"エントリー, パッシブ", //KEYWORD
+		"【トリガー】／이 카드를 트래시한다. 자신의 리더 레벨+1.", //JP_TRIGGER
+		"【エントリー】인접한 자신의 유닛 존으로 이동할 수 있다.<br>【パッシブ】자신과 상대의 턴마다 1번씩, 이 유닛이 이동할 때마다 자신의 패가 5장 이하라면 자신의 덱 맨 위에서 카드를 3장 공개하고, 그중 1장을 골라 패에 넣을 수 있다. 나머지는 모두 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-024", //ID
+		"img/card/BT07-024.png", //SRC
+		"레이븐-수국", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"4", //COST
+		"SR", //RARE
+		"4500", //POWER
+		"2", //HIT
+		"이펙트 / 콜로니", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】자신과 상대의 어택 페이즈가 시작할 때 인접한 자신의 유닛 존으로 이동할 수 있다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-025", //ID
+		"img/card/BT07-025.png", //SRC
+		"레이븐-실버 쿠노이치", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"4", //COST
+		"SR", //RARE
+		"6000", //POWER
+		"2", //HIT
+		"이펙트 / 콜로니", //BELONG
+		"アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【アクティブ：メイン】인접한 레인에 있는 〈레이븐-실버 쿠노이치〉 이외의 자신 유닛을 1장 골라 트래시하고 그 유닛이 있던 유닛 존으로 이동한다. 그러면 카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-026", //ID
+		"img/card/BT07-026.png", //SRC
+		"레이븐", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"5", //COST
+		"C", //RARE
+		"5000", //POWER
+		"2", //HIT
+		"이펙트 / 콜로니", //BELONG
+		"エントリー, 레벨링크", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】인접한 자신의 유닛 존으로 이동할 수 있다.<br>【レベルリンク：7】자신의 리더 레벨이 7 이상이라면 파워+3000.<br>【レベルリンク：9】자신의 리더 레벨이 9 이상이라면 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-027", //ID
+		"img/card/BT07-027.png", //SRC
+		"레이븐-플래닛 다이브 슈트", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"5", //COST
+		"R", //RARE
+		"6000", //POWER
+		"2", //HIT
+		"이펙트 / 콜로니", //BELONG
+		"パッシブ, 레벨링크", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】자신의 턴 동안 이 유닛이 이동하면 상대의 턴이 끝날 때까지 파워+2000.<br>【レベルリンク：7】자신의 리더 레벨이 7 이상이라면 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-028", //ID
+		"img/card/BT07-028.png", //SRC
+		"타키", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"5", //COST
+		"SR", //RARE
+		"5000", //POWER
+		"2", //HIT
+		"이펙트 / 콜로니", //BELONG
+		"アタッカー, パッシブ, 레벨링크", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】자신의 리더 레벨 1마다 파워+500.<br>【レベルリンク：9】【アタッカー】자신의 리더 레벨이 9 이상이라면 **관통[1]**(이 유닛이 공격하여 상대 유닛을 전투로 트래시했다면 상대에게 1대미지를 준다)을 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-029", //ID
+		"img/card/BT07-029.png", //SRC
+		"기가스", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"6", //COST
+		"C", //RARE
+		"8500", //POWER
+		"2", //HIT
+		"이펙트 / 네이티브", //BELONG
+		"エントリー, 레벨링크", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】이 유닛은 이 턴이 끝날 때까지 공격할 수 없다.<br>【レベルリンク：5】자신의 리더 레벨이 5 이상이라면 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-030", //ID
+		"img/card/BT07-030.png", //SRC
+		"타키", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"6", //COST
+		"R", //RARE
+		"5000", //POWER
+		"2", //HIT
+		"이펙트 / 콜로니", //BELONG
+		"アタッカー, 포지션", //KEYWORD
+		"", //JP_TRIGGER
+		"【?포지션: 센터】【アタッカー】센터 유닛 존에 있고 조우 유닛보다 파워가 3000 이상 높다면 **관통[1]**(이 유닛이 공격하여 상대 유닛을 전투로 트래시했다면 상대에게 1대미지를 준다)을 얻는다.<br>【?포지션: 사이드】【アタッカー】사이드 유닛 존에 있고 조우 유닛보다 파워가 3000 이상 높다면 자신의 리더 레벨+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-031", //ID
+		"img/card/BT07-031.png", //SRC
+		"레이븐-워 드레스", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"6", //COST
+		"UR", //RARE
+		"5000", //POWER
+		"2", //HIT
+		"이펙트 / 콜로니", //BELONG
+		"アクティブ", //KEYWORD
+		"【トリガー】／이 카드를 트래시한다. 필드에 있는 자신 유닛을 1장 골라, 이 턴이 끝날 때까지 파워+2000. 그 유닛을 인접한 자신의 유닛 존으로 이동할 수 있다.", //JP_TRIGGER
+		"【アクティブ：アタック】인접한 자신의 유닛 존으로 이동한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-032", //ID
+		"img/card/BT07-032.png", //SRC
+		"레이븐", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"7", //COST
+		"R", //RARE
+		"3000", //POWER
+		"3", //HIT
+		"이펙트 / 콜로니", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】자신의 리더 레벨 1마다 파워+1000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-033", //ID
+		"img/card/BT07-033.png", //SRC
+		"레이븐-화이트 몬순", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"7", //COST
+		"SR", //RARE
+		"4000", //POWER
+		"3", //HIT
+		"이펙트 / 콜로니", //BELONG
+		"포지션", //KEYWORD
+		"", //JP_TRIGGER
+		"【?포지션: 센터】센터 유닛 존에 있다면 파워+5000.<br>【?포지션: 사이드】사이드 유닛 존에 있다면 상대는 3코스트 이하인 유닛을 이 유닛이 있는 레인에 배치할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-034", //ID
+		"img/card/BT07-034.png", //SRC
+		"레이븐-적우", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"7", //COST
+		"UR", //RARE
+		"9000", //POWER
+		"3", //HIT
+		"이펙트 / 콜로니", //BELONG
+		"アクティブ", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【アクティブ：メイン】인접한 레인에 있는 자신 유닛을 1장 골라 트래시하고 그 유닛이 있던 유닛 존으로 이동한다. 그 유닛의 히트에 따라 아래 효과를 모두 고른다.<br>・1 이상: 카드를 1장 드로우한다. 이 턴이 끝날 때까지 자신의 사이즈+3.<br>・2 이상: 자신의 트래시 존에서 이 효과로 트래시한 유닛보다 코스트가 낮은 〈레이븐-적우〉 이외의 유닛 카드를 1장 골라 비어 있는 자신의 유닛 존에 사이즈를 무시하고 배치한다.<br>・3 이상: 필드에 있는 상대 유닛을 1장 골라 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-035", //ID
+		"img/card/BT07-035.png", //SRC
+		"레이븐-로얄 가드 슈트", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"8", //COST
+		"UR", //RARE
+		"8000", //POWER
+		"3", //HIT
+		"이펙트 / 콜로니", //BELONG
+		"アタッカー, アクティブ, 포지션", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【アクティブ：メイン】인접한 자신의 유닛 존으로 이동한다.【?포지션: 센터】【アタッカー】센터 유닛 존에 있다면 자신의 패를 1장 골라 트래시할 수 있다. 그러면 이 유닛의 파워 이하인 조우 유닛을 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-036", //ID
+		"img/card/BT07-036.png", //SRC
+		"템페스트", //NAME
+		"スキル", //TYPE
+		"大地", //ELEMENT
+		"0", //COST
+		"R", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는 자신 유닛을 1장 골라 인접한 자신의 유닛 존으로 이동한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-037", //ID
+		"img/card/BT07-037.png", //SRC
+		"공격 감지", //NAME
+		"スキル", //TYPE
+		"大地", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는 자신 유닛을 1장 골라, 이 턴이 끝날 때까지 파워+3000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-038", //ID
+		"img/card/BT07-038.png", //SRC
+		"쇼크웨이브", //NAME
+		"スキル", //TYPE
+		"大地", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는 자신 유닛을 1장 골라 인접한 자신의 유닛 존으로 이동할 수 있다. 자신의 리더 레벨+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-039", //ID
+		"img/card/BT07-039.png", //SRC
+		"나는 들었다", //NAME
+		"スキル", //TYPE
+		"大地", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는 이 턴 동안 이동한 자신 유닛의 수만큼 카드를 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-040", //ID
+		"img/card/BT07-040.png", //SRC
+		"자이온 지하에 잠든 진실", //NAME
+		"スキル", //TYPE
+		"大地", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는 모든 자신 유닛은 상대의 턴이 끝날 때까지 파워+500.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-041", //ID
+		"img/card/BT07-041.png", //SRC
+		"나는 보았다", //NAME
+		"スキル", //TYPE
+		"大地", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는 자신 유닛을 1장 골라 인접한 자신의 유닛 존으로 이동할 수 있다. 이 턴이 끝날 때까지 그 유닛의 파워+3000, 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-042", //ID
+		"img/card/BT07-042.png", //SRC
+		"푸른 칼날", //NAME
+		"スキル", //TYPE
+		"大地", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"【トリガー】／이 카드를 트래시한다. 자신의 리더 레벨+1.", //JP_TRIGGER
+		"이 턴 동안 이동했고 조우 유닛을 가진 자신 유닛이 있는 레인을 하나 골라 그 레인에서 파워가 가장 낮은 유닛을 트래시한다. 같다면 모두 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-043", //ID
+		"img/card/BT07-043.png", //SRC
+		"그녀가 왔다", //NAME
+		"スキル", //TYPE
+		"大地", //ELEMENT
+		"3", //COST
+		"R", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"자신은 이 턴이 끝날 때까지 〈그녀가 왔다〉를 발동할 수 없다. 이 턴이 끝날 때까지 자신의 사이즈+5.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-044", //ID
+		"img/card/BT07-044.png", //SRC
+		"절망한 자의 애원", //NAME
+		"スキル", //TYPE
+		"大地", //ELEMENT
+		"4", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는 자신 유닛을 1장 고른다. 그 유닛보다 파워가 낮은 상대 유닛을 필드에서 1장 골라 트래시한다. 고른 자신 유닛을 자신의 덱 맨 아래에 놓는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-045", //ID
+		"img/card/BT07-045.png", //SRC
+		"이브", //NAME
+		"リーダー", //TYPE
+		"稲妻", //ELEMENT
+		"", //COST
+		"L", //RARE
+		"", //POWER
+		"", //HIT
+		"자이온", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"－ 기본면<br><br>【誓約】자신의 덱에稲妻카드만 넣을 수 있다.<br>【覚醒】자신의 리더 레벨이 4 이상이라면 이 카드를 뒤집는다.<br>【パッシブ】자신의 필드에 〈이브〉가 있다면 자신은 다른 유닛 존에 〈이브〉를 배치할 수 없다.<br><br>－ 각성면<br><br>【パッシブ】자신의 필드에 〈이브〉가 있다면 자신은 다른 유닛 존에 〈이브〉를 배치할 수 없다. 자신은 필드에 있는 〈이브〉를 코스트가 그 유닛의 코스트 이하인 〈이브〉로 업그레이드할 수 있다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-046", //ID
+		"img/card/BT07-046.png", //SRC
+		"엔야", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"이펙트 / 자이온", //BELONG
+		"エントリー, 포지션", //KEYWORD
+		"", //JP_TRIGGER
+		"【?포지션: 사이드】【エントリー】사이드 유닛 존에 있다면 자신의 덱 맨 위에서 카드를 3장 트래시한다. 자신의 트래시 존에서 〈이브〉를 1장 골라 패에 넣는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-047", //ID
+		"img/card/BT07-047.png", //SRC
+		"이브-키홀 드레스", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"6000", //POWER
+		"1", //HIT
+		"이펙트 / 자이온", //BELONG
+		"스위치", //KEYWORD
+		"", //JP_TRIGGER
+		"【?룰 효과】이 카드의 카드명은 〈이브〉로도 취급한다.<br>【?스위치】**〈이브〉** 이 유닛이 〈이브〉에서 업그레이드됐다면 자신의 트래시 존에서 아이템 카드를 2장까지 골라 패에 넣는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-048", //ID
+		"img/card/BT07-048.png", //SRC
+		"카야", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"이펙트 / 자이온", //BELONG
+		"アクティブ, 포지션", //KEYWORD
+		"", //JP_TRIGGER
+		"【?포지션: 사이드】【アクティブ：メイン】사이드 유닛 존에 있고 이 턴 동안 자신이 〈이브〉를 배치했다면 카드를 2장 드로우한다. 그러면 자신의 패를 2장 골라 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-049", //ID
+		"img/card/BT07-049.png", //SRC
+		"카야", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"이펙트 / 자이온", //BELONG
+		"エントリー, 포지션", //KEYWORD
+		"", //JP_TRIGGER
+		"【?포지션: 사이드】【エントリー】사이드 유닛 존에 있다면 카드를 1장 드로우한다. 그러면 자신의 패를 1장 골라 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-050", //ID
+		"img/card/BT07-050.png", //SRC
+		"이브-뉴로링크 슈트", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"1", //COST
+		"R", //RARE
+		"6000", //POWER
+		"1", //HIT
+		"이펙트 / 자이온", //BELONG
+		"エントリー, 스위치", //KEYWORD
+		"【トリガー】／비어 있는 자신의 유닛 존에 사이즈를 무시하고 이 카드를 배치하거나 자신의 유닛 존에 있는 〈이브〉를 사이즈와 코스트를 무시하고 이 카드로 업그레이드할 수 있다. 배치하지 않았다면 이 카드를 트래시한다.", //JP_TRIGGER
+		"【?룰 효과】이 카드의 카드명은 〈이브〉로도 취급한다.<br>【エントリー】조우 유닛이 2코스트 이상이라면 카드를 1장 드로우한다.<br>【?스위치】**〈이브〉** 이 유닛이 〈이브〉에서 업그레이드됐다면 자신의 트래시 존에서 아이템 카드를 2장까지 골라 패에 넣는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-051", //ID
+		"img/card/BT07-051.png", //SRC
+		"릴리", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"3500", //POWER
+		"1", //HIT
+		"이펙트 / 자이온", //BELONG
+		"エントリー, 포지션", //KEYWORD
+		"", //JP_TRIGGER
+		"【?포지션: 사이드】【エントリー】사이드 유닛 존에 있다면 자신의 덱 맨 위에서 카드를 3장 트래시한다. 이 효과로 트래시된 아이템 카드가 1장 이상이라면 카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-052", //ID
+		"img/card/BT07-052.png", //SRC
+		"아담", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"이펙트 / 자이온", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】자신의 덱 맨 위에서 카드를 3장 공개한다. 그중 3장까지 골라 트래시하고 나머지는 모두 다시 덱에 넣고 섞는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-053", //ID
+		"img/card/BT07-053.png", //SRC
+		"엔야", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"이펙트 / 자이온", //BELONG
+		"エントリー, 포지션", //KEYWORD
+		"", //JP_TRIGGER
+		"【?포지션: 사이드】【エントリー】사이드 유닛 존에 있다면 자신의 필드에 있는 〈이브〉를 1장 고른다. 이 턴이 끝날 때까지 이 유닛의 파워가 고른 유닛의 파워만큼 증가한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-054", //ID
+		"img/card/BT07-054.png", //SRC
+		"릴리-사이버네틱 본디지", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"R", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"이펙트 / 자이온", //BELONG
+		"アクティブ, 포지션", //KEYWORD
+		"", //JP_TRIGGER
+		"【?포지션: 사이드】【アクティブ：メイン】사이드 유닛 존에 있다면 자신의 트래시 존에서【トリガー】를 가지지 않은 카드를 5장 골라 덱 맨 아래에 원하는 순서대로 놓을 수 있다. 그러면 자신의 트래시 존에서 〈이브〉를 1장 골라 자신의 유닛 존에 있는 〈이브〉를 사이즈와 코스트를 무시하고 그 카드로 업그레이드한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-055", //ID
+		"img/card/BT07-055.png", //SRC
+		"릴리", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"R", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"이펙트 / 자이온", //BELONG
+		"パッシブ, 포지션", //KEYWORD
+		"", //JP_TRIGGER
+		"【?포지션: 사이드】【パッシブ】사이드 유닛 존에 있다면 자신의 필드에 있는 〈이브〉가 트래시되면 이 유닛을 트래시할 수 있다. 그러면 자신의 패에서 〈이브〉를 1장 골라 비어 있는 자신의 유닛 존에 사이즈를 무시하고 배치한다. 그 유닛은 〈이브〉에서 업그레이드된 것으로 취급한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-056", //ID
+		"img/card/BT07-056.png", //SRC
+		"이브", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"R", //RARE
+		"6500", //POWER
+		"1", //HIT
+		"이펙트 / 자이온", //BELONG
+		"스위치", //KEYWORD
+		"【トリガー】／비어 있는 자신의 유닛 존에 사이즈를 무시하고 이 카드를 배치하거나 자신의 유닛 존에 있는 〈이브〉를 사이즈와 코스트를 무시하고 이 카드로 업그레이드할 수 있다. 배치하지 않았다면 이 카드를 트래시한다.", //JP_TRIGGER
+		"【?스위치】**〈이브〉** 이 유닛이 〈이브〉에서 업그레이드됐다면 자신의 트래시 존에서 아이템 카드를 2장까지 골라 패에 넣는다. 자신의 트래시 존에서 코스트가 자신의 리더 레벨 이하이고【?포지션: 사이드】를 가진 유닛 카드를 1장 골라 비어 있는 자신의 유닛 존에 사이즈를 무시하고 배치할 수 있다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-057", //ID
+		"img/card/BT07-057.png", //SRC
+		"타키", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"R", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"이펙트 / 콜로니", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】자신의 필드에 있는 〈이브〉를 1장 고를 수 있다. 그러면 그 유닛이 있는 유닛 존으로 이동하고, 이 턴이 끝날 때까지 이 효과로 이동한 모든 유닛의 파워+2000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-058", //ID
+		"img/card/BT07-058.png", //SRC
+		"릴리-센세이트 스킨", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"SR", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"이펙트 / 자이온", //BELONG
+		"アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【アクティブ：メイン】자신의 필드에 〈이브〉가 있다면 자신의 덱 맨 위에서 카드를 5장 공개하고, 그중 아이템 카드를 모두 패에 넣는다. 나머지는 모두 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-059", //ID
+		"img/card/BT07-059.png", //SRC
+		"이브-작약", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"SR", //RARE
+		"6500", //POWER
+		"1", //HIT
+		"이펙트 / 자이온", //BELONG
+		"エントリー, 스위치", //KEYWORD
+		"", //JP_TRIGGER
+		"【?룰 효과】이 카드의 카드명은 〈이브〉로도 취급한다.<br>【エントリー】조우 유닛이 3코스트 이상이라면 자신의 트래시 존에서 4코스트 이상인 〈이브〉를 1장 골라 패에 넣는다.<br>【?스위치】**〈이브〉** 이 유닛이 〈이브〉에서 업그레이드됐다면 자신의 트래시 존에서 아이템 카드를 2장까지 골라 패에 넣는다. 자신의 턴이 끝날 때까지【アタッカー】**돌파**(상대 유닛은 이 유닛의 공격을 방어할 수 없다)를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-060", //ID
+		"img/card/BT07-060.png", //SRC
+		"아담", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"이펙트 / 자이온", //BELONG
+		"포지션", //KEYWORD
+		"", //JP_TRIGGER
+		"【?포지션: 사이드】사이드 유닛 존에 있다면 자신의 필드에 있는 〈이브〉가 장착한 아이템 1장마다 파워+2000. 자신의 필드에 있는 〈이브〉가 장착한 아이템이 3장 이상이라면 추가로 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-061", //ID
+		"img/card/BT07-061.png", //SRC
+		"이브", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"3", //COST
+		"R", //RARE
+		"7000", //POWER
+		"1", //HIT
+		"이펙트 / 자이온", //BELONG
+		"エントリー, 스위치", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】조우 유닛이 4코스트 이상이라면 자신의 패를 1장 골라 트래시할 수 있다. 그러면 이 유닛에서 업그레이드된 〈이브〉는 이 턴이 끝날 때까지「【エントリー】이 유닛의 코스트가 자신의 리더 레벨 이하라면 이 턴의 어택 페이즈 중 1번 더 공격할 수 있다」를 얻는다.<br>【?스위치】**〈이브〉** 이 유닛이 〈이브〉에서 업그레이드됐다면 자신의 트래시 존에서 〈이브〉 1장과 아이템 카드 2장까지를 골라 패에 넣는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-062", //ID
+		"img/card/BT07-062.png", //SRC
+		"이브-블랙 펄", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"3", //COST
+		"UR", //RARE
+		"7000", //POWER
+		"1", //HIT
+		"이펙트 / 자이온", //BELONG
+		"스위치", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【?룰 효과】이 카드의 카드명은 〈이브〉로도 취급한다.<br>【?스위치】**〈이브〉** 이 유닛이 〈이브〉에서 업그레이드됐다면 자신의 트래시 존에서 아이템 카드를 2장까지 골라 패에 넣는다. 코스트 합이 자신의 리더 레벨 이하가 되도록 자신의 트래시 존에서【?포지션: 사이드】를 가진 유닛 카드를 2장까지 골라 패에 넣는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-063", //ID
+		"img/card/BT07-063.png", //SRC
+		"이브", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"4", //COST
+		"C", //RARE
+		"7500", //POWER
+		"2", //HIT
+		"이펙트 / 자이온", //BELONG
+		"스위치", //KEYWORD
+		"", //JP_TRIGGER
+		"【?스위치】**〈이브〉** 이 유닛이 〈이브〉에서 업그레이드됐다면 자신의 트래시 존에서 아이템 카드를 2장까지 골라 패에 넣는다.「【パッシブ】필드에 있는【?포지션: 사이드】를 가진 자신 유닛 1장마다 필드에 있는 다른 모든 자신 유닛의 파워+2000」을 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-064", //ID
+		"img/card/BT07-064.png", //SRC
+		"이브-뉴로서킷 본디지", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"4", //COST
+		"UR", //RARE
+		"7500", //POWER
+		"2", //HIT
+		"이펙트 / 자이온", //BELONG
+		"스위치", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【?룰 효과】이 카드의 카드명은 〈이브〉로도 취급한다.<br>【?스위치】**〈이브〉** 이 유닛이 〈이브〉에서 업그레이드됐다면 자신의 트래시 존에서 아이템 카드를 2장까지 골라 패에 넣는다. 조우 유닛의 히트만큼 패에서 〈이브〉를 골라 트래시할 수 있다. 그러면 조우 유닛을 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-065", //ID
+		"img/card/BT07-065.png", //SRC
+		"이브-스킨 슈트", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"5", //COST
+		"C", //RARE
+		"8000", //POWER
+		"2", //HIT
+		"이펙트 / 자이온", //BELONG
+		"스위치", //KEYWORD
+		"", //JP_TRIGGER
+		"【?룰 효과】이 카드의 카드명은 〈이브〉로도 취급한다.<br>【?스위치】**〈이브〉 **이 유닛이 〈이브〉에서 업그레이드됐다면 자신의 트래시 존에서 아이템 카드를 2장까지 골라 패에 넣는다. 카드를 1장 드로우한다. 자신의 리더 레벨이 5 이상이라면 추가로 카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-066", //ID
+		"img/card/BT07-066.png", //SRC
+		"타키-화이트 펄", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"5", //COST
+		"R", //RARE
+		"2500", //POWER
+		"2", //HIT
+		"이펙트 / 콜로니", //BELONG
+		"エントリー, 포지션", //KEYWORD
+		"", //JP_TRIGGER
+		"【?포지션: 사이드】【エントリー】사이드 유닛 존에 있고 코스트가 자신의 리더 레벨 이하인 〈이브〉가 자신의 필드에 있다면 필드에 있는 모든 자신 유닛은 이 턴이 끝날 때까지【アタッカー】** 관통[1]**(이 유닛이 공격하여 상대 유닛을 전투로 트래시했다면 상대에게 1대미지를 준다)을 얻는다.<br>【?포지션: 사이드】사이드 유닛 존에 있다면 자신의 필드에 있는 〈이브〉가 장착한 아이템 1장마다 파워+2500.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-067", //ID
+		"img/card/BT07-067.png", //SRC
+		"이브-웨이브 오블리크 모노키니", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"5", //COST
+		"SR", //RARE
+		"8000", //POWER
+		"2", //HIT
+		"이펙트 / 자이온", //BELONG
+		"アクティブ, 스위치, 포지션", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【?룰 효과】이 카드의 카드명은 〈이브〉로도 취급한다.<br>【?스위치】**〈이브〉 **이 유닛이 〈이브〉에서 업그레이드됐다면 자신의 트래시 존에서 아이템 카드를 2장까지 골라 패에 넣는다.<br>【?포지션: 센터】【アクティブ：メイン】센터 유닛 존에 있다면 자신의 패에서 4코스트 이하인 〈이브〉를 1장 골라 이 유닛을 그 카드로 업그레이드한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-068", //ID
+		"img/card/BT07-068.png", //SRC
+		"이브-뉴로링크 슈트", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"6", //COST
+		"C", //RARE
+		"8500", //POWER
+		"2", //HIT
+		"이펙트 / 자이온", //BELONG
+		"스위치", //KEYWORD
+		"", //JP_TRIGGER
+		"【?룰 효과】이 카드의 카드명은 〈이브〉로도 취급한다.<br>【?스위치】**〈이브〉** 이 유닛이 〈이브〉에서 업그레이드됐다면 자신의 트래시 존에서 아이템 카드를 2장까지 골라 패에 넣는다. 이 턴이 끝날 때까지 파워+1500, 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-069", //ID
+		"img/card/BT07-069.png", //SRC
+		"이브-스킨 슈트", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"6", //COST
+		"R", //RARE
+		"8500", //POWER
+		"2", //HIT
+		"이펙트 / 자이온", //BELONG
+		"エントリー, 스위치", //KEYWORD
+		"【トリガー】／이 카드를 트래시한다. 카드를 2장 드로우한다. 그러면 자신의 패를 2장 골라 트래시한다.", //JP_TRIGGER
+		"【?룰 효과】이 카드의 카드명은 〈이브〉로도 취급한다.<br>【エントリー】자신은 이 턴이 끝날 때까지 〈이브〉를 배치할 수 없다.<br>【?스위치】**〈이브〉** 이 유닛이 〈이브〉에서 업그레이드됐다면 자신의 트래시 존에서 아이템 카드를 2장까지 골라 패에 넣는다. 자신의 덱에서 1코스트 이하인 아이템 카드를 1장 골라 패에 넣을 수 있다. 그러면 덱을 섞는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-070", //ID
+		"img/card/BT07-070.png", //SRC
+		"이브-익스트림 버니", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"7", //COST
+		"SR", //RARE
+		"9000", //POWER
+		"3", //HIT
+		"이펙트 / 자이온", //BELONG
+		"エントリー, 스위치", //KEYWORD
+		"", //JP_TRIGGER
+		"【?룰 효과】이 카드의 카드명은 〈이브〉로도 취급한다.<br>【エントリー】자신은 이 턴이 끝날 때까지 〈이브〉를 배치할 수 없다.<br>【?스위치】**〈이브〉** 이 유닛이 〈이브〉에서 업그레이드됐다면 자신의 트래시 존에서 아이템 카드를 2장까지 골라 패에 넣는다. 상대에게 1대미지를 준다. 자신의 리더 레벨이 7 이상이라면 추가로 1대미지를 준다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-071", //ID
+		"img/card/BT07-071.png", //SRC
+		"타키-타이달 메이드", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"7", //COST
+		"SR", //RARE
+		"10000", //POWER
+		"3", //HIT
+		"이펙트 / 콜로니", //BELONG
+		"アタッカー, パッシブ, 포지션", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】자신의 필드에 〈이브〉가 없거나 자신의 리더 레벨이 4 이하라면 이 유닛은 공격할 수 없다.<br>【?포지션: 사이드】【アタッカー】사이드 유닛 존에 있다면 **관통[X: 자신의 필드에 있는 〈이브〉가 장착한 아이템의 수]**(이 유닛이 공격하여 상대 유닛을 전투로 트래시했다면 상대에게 X대미지를 준다)를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-072", //ID
+		"img/card/BT07-072.png", //SRC
+		"이브-오션 스트링", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"8", //COST
+		"UR", //RARE
+		"9500", //POWER
+		"3", //HIT
+		"이펙트 / 자이온", //BELONG
+		"스위치", //KEYWORD
+		"【トリガー】／이 카드를 트래시한다. 카드를 2장 드로우한다. 그러면 자신의 패를 2장 골라 트래시한다.", //JP_TRIGGER
+		"【?룰 효과】이 카드의 카드명은 〈이브〉로도 취급한다.<br>【?스위치】**〈이브〉** 이 유닛이 〈이브〉에서 업그레이드됐다면 자신의 트래시 존에서 아이템 카드를 2장까지 골라 패에 넣는다. 이 턴이 끝날 때까지「【アタッカー】필드에 있는 상대 유닛을 1장 골라, 이 턴이 끝날 때까지 파워-2500. 이 효과는 이 유닛이 장착한 아이템의 수만큼 추가로 처리한다」를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-073", //ID
+		"img/card/BT07-073.png", //SRC
+		"이브-키홀 드레스", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"9", //COST
+		"R", //RARE
+		"10000", //POWER
+		"3", //HIT
+		"이펙트 / 자이온", //BELONG
+		"스위치", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【?룰 효과】이 카드의 카드명은 〈이브〉로도 취급한다.<br>【?스위치】**〈이브〉 **이 유닛이 〈이브〉에서 업그레이드됐다면 자신의 트래시 존에서 아이템 카드를 2장까지 골라 패에 넣는다. 필드에 있는 4코스트 이하인 상대 유닛을 1장 골라 트래시할 수 있다. 그러면 자신의 트래시 존에서 이 효과로 트래시한 유닛보다 코스트가 낮은 카드를 1장 골라 패에 넣는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-074", //ID
+		"img/card/BT07-074.png", //SRC
+		"카운터 체인", //NAME
+		"スキル", //TYPE
+		"稲妻", //ELEMENT
+		"0", //COST
+		"R", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"자신은 이 턴이 끝날 때까지 〈카운터 체인〉을 발동할 수 없다. 자신의 패에서 코스트가 자신의 리더 레벨 이하인 〈이브〉를 1장 골라 자신의 유닛 존에 있는 〈이브〉를 사이즈를 무시하고 그 카드로 업그레이드한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-075", //ID
+		"img/card/BT07-075.png", //SRC
+		"지금! 몰아붙이자!", //NAME
+		"スキル", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"자신의 트래시 존에서 〈이브〉를 1장 골라 패에 넣는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-076", //ID
+		"img/card/BT07-076.png", //SRC
+		"천국으로의 티켓", //NAME
+		"スキル", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"자신의 패를 원하는 수만큼 골라 트래시한다. 그러면 이 효과로 트래시한 카드의 수만큼 자신의 트래시 존에서 〈이브〉를 골라 패에 넣는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-077", //ID
+		"img/card/BT07-077.png", //SRC
+		"요람의 진실", //NAME
+		"スキル", //TYPE
+		"稲妻", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"자신의 패를 1장 골라 트래시한다. 그러면 자신의 필드에 있는 〈이브〉를 1장 고른다. 그 유닛은 이 턴이 끝날 때까지「【アタッカー】코스트가 이 유닛이 장착한 아이템의 수 이하인 상대 유닛을 필드에서 1장 골라 트래시한다」를 얻고 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-078", //ID
+		"img/card/BT07-078.png", //SRC
+		"침묵의 거리", //NAME
+		"スキル", //TYPE
+		"稲妻", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"자신의 패에서 〈이브〉를 1장 골라 트래시한다. 그러면 자신의 필드에 있는 〈이브〉를 1장 고른다. 이 턴이 끝날 때까지 고른 유닛의 조우 유닛의 파워가 이 효과로 트래시한 유닛 카드의 파워만큼 감소한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-079", //ID
+		"img/card/BT07-079.png", //SRC
+		"임팩트-타입 엑소스파인", //NAME
+		"スキル", //TYPE
+		"稲妻", //ELEMENT
+		"4", //COST
+		"R", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"자신은 이 턴이 끝날 때까지 〈임팩트-타입 엑소스파인〉을 발동할 수 없다. 자신의 필드에 있는 〈이브〉를 1장 골라 그 유닛이 장착한 아이템의 종류만큼 자신의 덱 맨 위에서 카드를 트래시한다. 그러면 이 턴이 끝날 때까지 그 유닛이 장착한 아이템 1종류마다 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-080", //ID
+		"img/card/BT07-080.png", //SRC
+		"크라이오 오리지널", //NAME
+		"アイテム", //TYPE
+		"稲妻", //ELEMENT
+		"0", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"포지션", //KEYWORD
+		"", //JP_TRIGGER
+		"【装備条件：이브】<br><br>【?포지션: 센터】센터 유닛 존에 있다면 파워+500.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-081", //ID
+		"img/card/BT07-081.png", //SRC
+		"베히모스 레드", //NAME
+		"アイテム", //TYPE
+		"稲妻", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"【装備条件：이브】<br><br>파워+2000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-082", //ID
+		"img/card/BT07-082.png", //SRC
+		"스마트 마인", //NAME
+		"アイテム", //TYPE
+		"稲妻", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"ガーディアン", //KEYWORD
+		"", //JP_TRIGGER
+		"【装備条件：이브】<br><br>【ガーディアン】**상쇄〈스마트 마인〉**(인접한 레인에 있는 상대 유닛이 공격할 때 이 유닛이 장착한 〈스마트 마인〉을 1장 골라 트래시하면 그 유닛의 공격을 방어한다).", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-083", //ID
+		"img/card/BT07-083.png", //SRC
+		"지속형 회복제", //NAME
+		"アイテム", //TYPE
+		"稲妻", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【装備条件：이브】<br><br>【パッシブ】상대의 효과로 트래시될 때 이 유닛이 장착한 〈지속형 회복제〉를 1장 골라 트래시할 수 있다. 그러면 이 유닛은 트래시되지 않는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-084", //ID
+		"img/card/BT07-084.png", //SRC
+		"픽시", //NAME
+		"アイテム", //TYPE
+		"稲妻", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【装備条件：이브】<br><br>【パッシブ】이 유닛이 장착한 아이템 1장마다 파워+1000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-085", //ID
+		"img/card/BT07-085.png", //SRC
+		"산탄", //NAME
+		"アイテム", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【装備条件：이브】<br><br>【アクティブ：アタック】자신의 패에서 아이템 카드를 1장 골라 트래시한다. 그러면 상대 유닛이 있는 인접한 레인을 하나 골라 공격한다. 상대는 그 유닛으로만 이 유닛의 공격을 방어할 수 있다. 이 효과로 공격했다면 이 유닛은 이 턴이 끝날 때까지 공격할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-086", //ID
+		"img/card/BT07-086.png", //SRC
+		"스팅어 미사일", //NAME
+		"アイテム", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"アタッカー", //KEYWORD
+		"", //JP_TRIGGER
+		"【装備条件：이브】<br><br>【アタッカー】**듀얼리스트**(이 유닛의 조우 유닛은 가능하다면 반드시 방어해야 한다).", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-087", //ID
+		"img/card/BT07-087.png", //SRC
+		"음파 수류탄", //NAME
+		"アイテム", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【装備条件：이브】<br><br>【アクティブ：アタック】자신의 트래시 존에서【トリガー】를 가지지 않은 카드를 4장 골라 덱 맨 아래에 원하는 순서대로 놓을 수 있다. 그러면 카드를 2장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT07-088", //ID
+		"img/card/BT07-088.png", //SRC
+		"작렬탄", //NAME
+		"アイテム", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"アタッカー", //KEYWORD
+		"", //JP_TRIGGER
+		"【装備条件：이브】<br><br>【アタッカー】카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"스텔라 블레이드 니벨아레나 부스터 팩 BT07" //PRODUCT
+		],
+	[
+		"BT08-001", //ID
+		"img/card/BT08-001.png", //SRC
+		"아니스 : 스타 - 스타라이트", //NAME
+		"リーダー", //TYPE
+		"炎", //ELEMENT
+		"", //COST
+		"L", //RARE
+		"", //POWER
+		"", //HIT
+		"테트라", //BELONG
+		"パッシブ, アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"－ 기본면<br><br>【誓約】자신의 덱에炎카드만 넣을 수 있다.<br>【覚醒】자신의 리더 레벨이 5 이상이라면 이 카드를 뒤집는다.<br>【パッシブ】자신은【アタッカー】를 가진 유닛을 배치할 수 없다.<br><br>－ 각성면<br><br>【パッシブ】자신은【アタッカー】를 가진 유닛을 배치할 수 없다.<br>【アクティブ：メイン】이 턴 동안 자신이 다음에 패에서 배치하는 **광전사**를 가진 유닛 1장은 이 턴이 끝날 때까지「【アクティブ：メイン】조우 유닛이 있다면 자신의 패에서 2코스트 이하인 카드를 1장 골라 트래시한다. 그러면 이 유닛으로 공격한다」를 얻고 파워+2000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-002", //ID
+		"img/card/BT08-002.png", //SRC
+		"홍련 : 흑영 - 연화", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"4000", //POWER
+		"1", //HIT
+		"이펙트 / 필그림", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"**광전사**(이 유닛은 가능하다면 반드시 공격해야 한다).", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-003", //ID
+		"img/card/BT08-003.png", //SRC
+		"민트", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"1", //COST
+		"R", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"이펙트 / 테트라", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】자신의 필드에 **광전사**를 가진 유닛이 있다면 카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-004", //ID
+		"img/card/BT08-004.png", //SRC
+		"누아르 - 흑묘", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"4000", //POWER
+		"1", //HIT
+		"이펙트 / 테트라", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"**광전사**(이 유닛은 가능하다면 반드시 공격해야 한다).<br>【パッシブ】필드에 있는 **광전사**를 가진 다른 자신 유닛 1장마다 파워+1000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-005", //ID
+		"img/card/BT08-005.png", //SRC
+		"루주 - 언럭키 래빗", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"5000", //POWER
+		"1", //HIT
+		"이펙트 / 테트라", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"**광전사**(이 유닛은 가능하다면 반드시 공격해야 한다).", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-006", //ID
+		"img/card/BT08-006.png", //SRC
+		"프리카", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"2", //COST
+		"R", //RARE
+		"4000", //POWER
+		"1", //HIT
+		"이펙트 / 테트라", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"**광전사**(이 유닛은 가능하다면 반드시 공격해야 한다).<br>【パッシブ】필드에 있는 **광전사**를 가진 자신 유닛이 3장 이상이라면 자신의 턴마다 1번씩, 필드에 있는 상대 유닛이 트래시될 때 카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-007", //ID
+		"img/card/BT08-007.png", //SRC
+		"라피 : 레드 후드 - 샤인 라이트", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"2", //COST
+		"SR", //RARE
+		"5000", //POWER
+		"1", //HIT
+		"이펙트 / 엘리시온", //BELONG
+		"アクティブ", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"**광전사**(이 유닛은 가능하다면 반드시 공격해야 한다).<br>【アクティブ：メイン】자신의 패에서 2코스트 이하인 카드를 1장 골라 트래시한다. 그러면 필드에 있는 히트가 1이고 **광전사**를 가진 다른 자신 유닛을 1장 고른다. 조우 유닛이 있다면 고른 유닛으로 공격한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-008", //ID
+		"img/card/BT08-008.png", //SRC
+		"바이퍼 - 톡신 래빗", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"5500", //POWER
+		"1", //HIT
+		"이펙트 / 테트라", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"**광전사**(이 유닛은 가능하다면 반드시 공격해야 한다).<br>【パッシブ】필드에 있는 **광전사**를 가진 다른 자신 유닛 1장마다 파워+1000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-009", //ID
+		"img/card/BT08-009.png", //SRC
+		"네온 : 비전 아이", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"4", //COST
+		"R", //RARE
+		"1000", //POWER
+		"2", //HIT
+		"이펙트 / 미실리스", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"**광전사**(이 유닛은 가능하다면 반드시 공격해야 한다).<br>【パッシブ】필드에 있는 **광전사**를 가진 자신 유닛이 공격할 때마다 이 턴이 끝날 때까지 파워+2000.<br>【パッシブ】이 턴 동안 **광전사**를 가진 자신 유닛이 공격한 횟수가 4번 이상이라면 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-010", //ID
+		"img/card/BT08-010.png", //SRC
+		"스노우 화이트 : 헤비암즈", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"4", //COST
+		"SR", //RARE
+		"4000", //POWER
+		"2", //HIT
+		"이펙트 / 필그림", //BELONG
+		"パッシブ, アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】자신의 턴 동안 필드에 있는【アタッカー】**관통**을 가진 모든 자신 유닛의 파워+2000.<br>【アクティブ：メイン】자신의 패를 1장 골라 트래시한다. 그러면 이 턴이 끝날 때까지【アタッカー】**관통[1]**(이 유닛이 공격하여 상대 유닛을 전투로 트래시했다면 상대에게 1대미지를 준다)을 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-011", //ID
+		"img/card/BT08-011.png", //SRC
+		"아니스 : 스타 - 스타라이트", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"5", //COST
+		"UR", //RARE
+		"5500", //POWER
+		"2", //HIT
+		"이펙트 / 테트라", //BELONG
+		"アクティブ", //KEYWORD
+		"【トリガー】／이 카드를 트래시한다. 자신의 트래시 존에서 2코스트 이하인 유닛 카드를 1장 골라 패에 넣는다.", //JP_TRIGGER
+		"**광전사**(이 유닛은 가능하다면 반드시 공격해야 한다).<br>【アクティブ：メイン】필드에 있는 **광전사**를 가진 자신 유닛을 2장 고른다. 그러면 그중 1장을 골라, 이 턴이 끝날 때까지【アタッカー】**관통[1]**(이 유닛이 공격하여 상대 유닛을 전투로 트래시했다면 상대에게 1대미지를 준다)을 얻고 파워+2000. 다른 1장은 이 턴이 끝날 때까지【アタッカー】**약탈[1]**(이 유닛이 공격하여 상대 유닛을 전투로 트래시했다면 카드를 1장 드로우한다)을 얻고 파워+2000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-012", //ID
+		"img/card/BT08-012.png", //SRC
+		"초화력", //NAME
+		"スキル", //TYPE
+		"炎", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는 조우 유닛을 가지고 **광전사**를 가진 자신 유닛을 1장 골라, 이 턴이 끝날 때까지 파워+2000. 필드에 있는 **광전사**를 가진 자신 유닛이 3장 이상이라면 추가로 그 유닛은 이 턴이 끝날 때까지【アタッカー】**관통[1]**(이 유닛이 공격하여 상대 유닛을 전투로 트래시했다면 상대에게 1대미지를 준다)을 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-013", //ID
+		"img/card/BT08-013.png", //SRC
+		"스타 아니스", //NAME
+		"スキル", //TYPE
+		"炎", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"코스트가 필드에 있는** 광전사**를 가진 자신 유닛의 수 이하이고 **광전사**를 가진 유닛 카드를 자신의 트래시 존에서 1장 골라 패에 넣는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-014", //ID
+		"img/card/BT08-014.png", //SRC
+		"세븐스 드워프 풀 액티브", //NAME
+		"スキル", //TYPE
+		"炎", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는 모든 자신 유닛은 이 턴이 끝날 때까지「【アタッカー】이 유닛이【アタッカー】**관통**을 가지고 있다면 카드를 1장 드로우한다」를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-015", //ID
+		"img/card/BT08-015.png", //SRC
+		"TRACING THE STARS", //NAME
+		"スキル", //TYPE
+		"炎", //ELEMENT
+		"2", //COST
+		"R", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는 자신 유닛을 1장 고른다. 그 유닛이【アタッカー】**관통**을 가지고 있다면 이 턴이 끝날 때까지【アタッカー】**관통[2]**(이 유닛이 공격하여 상대 유닛을 전투로 트래시했다면 상대에게 2대미지를 준다)를 얻는다. 아니라면 대신【アタッカー】**관통[1]**(이 유닛이 공격하여 상대 유닛을 전투로 트래시했다면 상대에게 1대미지를 준다)을 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-016", //ID
+		"img/card/BT08-016.png", //SRC
+		"노른 코드 슈즈", //NAME
+		"アイテム", //TYPE
+		"炎", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"エグジット", //KEYWORD
+		"", //JP_TRIGGER
+		"【?광전사를 가진 유닛】<br>【エグジット】자신의 트래시 존에서 이 유닛 카드보다 코스트가 낮은 유닛 카드를 1장 골라 패에 넣는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-017", //ID
+		"img/card/BT08-017.png", //SRC
+		"티탄 매터 암가드", //NAME
+		"アイテム", //TYPE
+		"炎", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"アタッカー", //KEYWORD
+		"", //JP_TRIGGER
+		"【?어태커 관통을 가진 유닛】<br>【アタッカー】**관통[2]**(이 유닛이 공격하여 상대 유닛을 전투로 트래시했다면 상대에게 2대미지를 준다).", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-018", //ID
+		"img/card/BT08-018.png", //SRC
+		"마르차나 : 마린 스터디", //NAME
+		"リーダー", //TYPE
+		"大地", //ELEMENT
+		"", //COST
+		"L", //RARE
+		"", //POWER
+		"", //HIT
+		"엘리시온", //BELONG
+		"パッシブ, アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"－ 기본면<br><br>【誓約】자신의 덱에大地카드만 넣을 수 있다.<br>【覚醒】자신의 리더 레벨이 5 이상이라면 이 카드를 뒤집는다.<br>【パッシブ】자신은【?레벨링크】를 가진 유닛을 배치할 수 없다.<br><br>－ 각성면<br><br>【パッシブ】자신은【?레벨링크】를 가진 유닛을 배치할 수 없다.<br>【アクティブ：メイン】필드에 있는 히트가 1 이하인 자신 유닛을 1장 골라 주인의 패로 되돌린다. 자신은 이 턴이 끝날 때까지 이 효과로 패로 되돌린 유닛의 원래 코스트와 같은 코스트이고 카드명이 같은 유닛을 배치할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-019", //ID
+		"img/card/BT08-019.png", //SRC
+		"플로라", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"이펙트 / 미실리스", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】필드에 있는 자신 유닛을 1장 골라 주인의 패로 되돌릴 수 있다. 그러면 필드에 있는 자신 유닛을 1장 골라, 상대의 턴이 끝날 때까지 파워+2000. 자신은 이 턴이 끝날 때까지 이 효과로 패로 되돌린 유닛의 원래 코스트와 같은 코스트이고 카드명이 같은 유닛을 배치할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-020", //ID
+		"img/card/BT08-020.png", //SRC
+		"루피 - 럭셔리 래빗", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"이펙트 / 테트라", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】필드에 있는 자신 유닛을 1장 골라 주인의 패로 되돌릴 수 있다. 그러면 필드에 있는 자신 유닛을 1장 골라, 상대의 턴이 끝날 때까지 파워+3000. 자신은 이 턴이 끝날 때까지 이 효과로 패로 되돌린 유닛의 원래 코스트와 같은 코스트이고 카드명이 같은 유닛을 배치할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-021", //ID
+		"img/card/BT08-021.png", //SRC
+		"퀀시 : 이스케이프 퀸", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"4500", //POWER
+		"1", //HIT
+		"베이스 / 미실리스", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"-", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-022", //ID
+		"img/card/BT08-022.png", //SRC
+		"길티 - 디스빌리프 웨이브", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"4000", //POWER
+		"1", //HIT
+		"이펙트 / 미실리스", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】필드에 있는 자신 유닛을 1장 골라 주인의 패로 되돌릴 수 있다. 그러면 이 턴이 끝날 때까지 히트+1. 자신은 이 턴이 끝날 때까지 이 효과로 패로 되돌린 유닛의 원래 코스트와 같은 코스트이고 카드명이 같은 유닛을 배치할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-023", //ID
+		"img/card/BT08-023.png", //SRC
+		"트리나", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"4500", //POWER
+		"1", //HIT
+		"이펙트 / 미실리스", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】자신의 턴마다 1번씩, 필드에 있는 다른 자신 유닛이 주인의 패로 되돌아가면 자신의 리더 레벨+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-024", //ID
+		"img/card/BT08-024.png", //SRC
+		"브리드 : 사일런트 트랙", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"3", //COST
+		"R", //RARE
+		"4500", //POWER
+		"1", //HIT
+		"이펙트 / 엘리시온", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】필드에 있는 《베이스》를 가진 자신 유닛의 수만큼 카드를 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-025", //ID
+		"img/card/BT08-025.png", //SRC
+		"소라 - 스프링 플라이트", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"3", //COST
+		"R", //RARE
+		"4000", //POWER
+		"1", //HIT
+		"이펙트 / 엘리시온", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】필드에 있는 다른 자신 유닛이 주인의 패로 되돌아가면 자신의 덱 맨 위에서 카드를 3장 공개하고, 그중 1장을 골라 패에 넣는다. 나머지는 모두 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-026", //ID
+		"img/card/BT08-026.png", //SRC
+		"티아 - 씨 리지", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"4", //COST
+		"R", //RARE
+		"5500", //POWER
+		"2", //HIT
+		"이펙트 / 미실리스", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】필드에 있는 다른 자신 유닛이 주인의 패로 되돌아가면 필드에 있는 자신 유닛을 1장 골라, 이 턴이 끝날 때까지 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-027", //ID
+		"img/card/BT08-027.png", //SRC
+		"마르차나 : 마린 스터디", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"4", //COST
+		"UR", //RARE
+		"6000", //POWER
+		"2", //HIT
+		"이펙트 / 엘리시온", //BELONG
+		"エントリー, パッシブ", //KEYWORD
+		"【トリガー】／이 카드를 트래시한다. 자신의 리더 레벨+1.", //JP_TRIGGER
+		"【パッシブ】자신의 턴마다 1번씩, 필드에 있는 다른 자신 유닛이 주인의 패로 되돌아가면 이 턴이 끝날 때까지【アタッカー】**관통[1]**(이 유닛이 공격하여 상대 유닛을 전투로 트래시했다면 상대에게 1대미지를 준다)을 얻는다.<br>【エントリー】필드에 있는 자신 유닛을 1장 골라 주인의 패로 되돌릴 수 있다. 그러면 상대의 턴이 끝날 때까지 파워+2000, 히트+1. 자신은 이 턴이 끝날 때까지 이 효과로 패로 되돌린 유닛의 원래 코스트와 같은 코스트이고 카드명이 같은 유닛을 배치할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-028", //ID
+		"img/card/BT08-028.png", //SRC
+		"나가 - 링 앙상블", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"5", //COST
+		"SR", //RARE
+		"7500", //POWER
+		"2", //HIT
+		"이펙트 / 미실리스", //BELONG
+		"パッシブ", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【パッシブ】필드에 있는 다른 자신 유닛이 주인의 패로 되돌아가면 자신의 패를 1장 골라 트래시할 수 있다. 그러면 필드에 있는 이 유닛보다 파워가 낮은 상대 유닛을 1장 골라 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-029", //ID
+		"img/card/BT08-029.png", //SRC
+		"나유타 - 무위", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"7", //COST
+		"SR", //RARE
+		"8500", //POWER
+		"3", //HIT
+		"이펙트 / 필그림", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】자신과 상대의 턴마다 1번씩, 필드에 있는 다른 자신 유닛이 주인의 패로 되돌아가면 필드에 있는 3코스트 이하인 상대 유닛을 1장 고를 수 있다. 그러면 그 유닛은 자신의 턴이 끝날 때까지 공격을 방어할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-030", //ID
+		"img/card/BT08-030.png", //SRC
+		"고행", //NAME
+		"スキル", //TYPE
+		"大地", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는 자신 유닛을 1장 골라 주인의 패로 되돌린다. 그러면 자신의 패에서 그 유닛보다 코스트가 낮은 유닛 카드를 1장 골라 비어 있는 자신의 유닛 존에 사이즈를 무시하고 배치할 수 있다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-031", //ID
+		"img/card/BT08-031.png", //SRC
+		"졸업 여행", //NAME
+		"スキル", //TYPE
+		"大地", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는 《베이스》를 가진 자신 유닛을 1장 고른다. 상대의 턴이 끝날 때까지 그 유닛의 히트 1마다 파워+1000. 그 유닛의 히트만큼 카드를 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-032", //ID
+		"img/card/BT08-032.png", //SRC
+		"펭군 스파이럴", //NAME
+		"スキル", //TYPE
+		"大地", //ELEMENT
+		"3", //COST
+		"R", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는 코스트가 자신의 리더 레벨 이하이고 《베이스》를 가진 자신 유닛을 1장 고른다. 그 유닛의 파워가 조우 유닛의 파워보다 높다면 조우 유닛을 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-033", //ID
+		"img/card/BT08-033.png", //SRC
+		"레어 메탈 프로텍터", //NAME
+		"アイテム", //TYPE
+		"大地", //ELEMENT
+		"0", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【装備条件：なし】<br><br>【パッシブ】필드에 있는 다른 자신 유닛이 주인의 패로 되돌아가면 상대의 턴이 끝날 때까지 파워+2000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-034", //ID
+		"img/card/BT08-034.png", //SRC
+		"아틀라스 패턴 게이터", //NAME
+		"アイテム", //TYPE
+		"大地", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"アタッカー", //KEYWORD
+		"", //JP_TRIGGER
+		"【装備条件：베이스を持つユニット】<br><br>【アタッカー】자신의 패를 2장까지 골라 트래시할 수 있다. 그러면 트래시한 패 장수+1만큼 아래 효과 중 1종류씩을 골라 이 공격이 끝날 때까지 얻는다.<br>・**관통[1]**(이 유닛이 공격하여 상대 유닛을 전투로 트래시했다면 상대에게 1대미지를 준다).<br>・**듀얼리스트**(이 유닛의 조우 유닛은 가능하다면 반드시 방어해야 한다).<br>・히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-035", //ID
+		"img/card/BT08-035.png", //SRC
+		"리버렐리오 - 드리밍 레이크", //NAME
+		"リーダー", //TYPE
+		"嵐", //ELEMENT
+		"", //COST
+		"L", //RARE
+		"", //POWER
+		"", //HIT
+		"필그림", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"－ 기본면<br><br>【誓約】자신의 덱에嵐카드만 넣을 수 있다.<br>【覚醒】자신의 리더 레벨이 4 이상이라면 이 카드를 뒤집는다.<br>【パッシブ】자신은【エントリー】를 가진 유닛을 배치할 수 없다.<br><br>－ 각성면<br><br>【パッシブ】자신은【エントリー】를 가진 유닛을 배치할 수 없다. 자신과 상대의 턴마다 1번씩, 필드에 있는 자신 유닛이 효과로 트래시되면 자신의 패에서 코스트가 그 유닛의 코스트 이하이고【ディフェンダー】**종결**을 가진 유닛 카드를 1장 골라 비어 있는 자신의 유닛 존에 사이즈를 무시하고 배치할 수 있다. 그러면 카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-036", //ID
+		"img/card/BT08-036.png", //SRC
+		"아르카나 : 포츈 메이트", //NAME
+		"ユニット", //TYPE
+		"嵐", //ELEMENT
+		"1", //COST
+		"R", //RARE
+		"4500", //POWER
+		"1", //HIT
+		"이펙트 / 엘리시온", //BELONG
+		"ディフェンダー, パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】필드에【ディフェンダー】**종결**을 가진 다른 자신 유닛이 없다면 이 유닛은 공격할 수 없다.<br>【ディフェンダー】**종결**(방어 선언 즉시 상대의 이번 공격을 종료하고 이 유닛을 트래시한다).", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-037", //ID
+		"img/card/BT08-037.png", //SRC
+		"D : 킬러 와이프", //NAME
+		"ユニット", //TYPE
+		"嵐", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"4500", //POWER
+		"1", //HIT
+		"이펙트 / 엘리시온", //BELONG
+		"ディフェンダー", //KEYWORD
+		"", //JP_TRIGGER
+		"【ディフェンダー】**종결**(방어 선언 즉시 상대의 이번 공격을 종료하고 이 유닛을 트래시한다).", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-038", //ID
+		"img/card/BT08-038.png", //SRC
+		"사쿠라 : 블룸 인 서머", //NAME
+		"ユニット", //TYPE
+		"嵐", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"5500", //POWER
+		"1", //HIT
+		"이펙트 / 테트라", //BELONG
+		"ディフェンダー", //KEYWORD
+		"", //JP_TRIGGER
+		"【ディフェンダー】**종결**(방어 선언 즉시 상대의 이번 공격을 종료하고 이 유닛을 트래시한다).", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-039", //ID
+		"img/card/BT08-039.png", //SRC
+		"목단 - 화중지왕", //NAME
+		"ユニット", //TYPE
+		"嵐", //ELEMENT
+		"3", //COST
+		"R", //RARE
+		"4500", //POWER
+		"1", //HIT
+		"이펙트 / 테트라", //BELONG
+		"ディフェンダー, パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】필드에 있는【ディフェンダー】**종결**을 가진 다른 모든 자신 유닛의 파워+2000.<br>【ディフェンダー】**종결**(방어 선언 즉시 상대의 이번 공격을 종료하고 이 유닛을 트래시한다).", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-040", //ID
+		"img/card/BT08-040.png", //SRC
+		"리틀 머메이드 - 쉘 프린세스", //NAME
+		"ユニット", //TYPE
+		"嵐", //ELEMENT
+		"3", //COST
+		"SR", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"이펙트 / 필그림", //BELONG
+		"エグジット, パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】자신의 턴마다 1번씩, 자신의 효과로 상대가 패를 트래시하면 카드를 1장 드로우할 수 있다.<br>【エグジット】자신의 트래시 존에서 6코스트인 유닛 카드를 1장 골라 패에 넣는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-041", //ID
+		"img/card/BT08-041.png", //SRC
+		"메이든 : 아이스 로즈", //NAME
+		"ユニット", //TYPE
+		"嵐", //ELEMENT
+		"4", //COST
+		"C", //RARE
+		"6500", //POWER
+		"2", //HIT
+		"이펙트 / 엘리시온", //BELONG
+		"ディフェンダー", //KEYWORD
+		"", //JP_TRIGGER
+		"【ディフェンダー】**종결**(방어 선언 즉시 상대의 이번 공격을 종료하고 이 유닛을 트래시한다).", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-042", //ID
+		"img/card/BT08-042.png", //SRC
+		"리버렐리오 - 드리밍 레이크", //NAME
+		"ユニット", //TYPE
+		"嵐", //ELEMENT
+		"4", //COST
+		"UR", //RARE
+		"5000", //POWER
+		"2", //HIT
+		"이펙트 / 필그림", //BELONG
+		"アクティブ", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【アクティブ：メイン】필드에 있는【ディフェンダー】**종결**을 가진 자신 유닛을 1장 골라 트래시한다. 그러면 그 유닛보다 파워가 낮은 상대 유닛을 필드에서 1장 골라 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-043", //ID
+		"img/card/BT08-043.png", //SRC
+		"모더니아 - 퍼스트 어펙션", //NAME
+		"ユニット", //TYPE
+		"嵐", //ELEMENT
+		"5", //COST
+		"C", //RARE
+		"6000", //POWER
+		"2", //HIT
+		"이펙트 / 필그림", //BELONG
+		"エグジット", //KEYWORD
+		"", //JP_TRIGGER
+		"【エグジット】**공멸**(이 유닛을 전투로 트래시한 상대 유닛의 코스트가 이 유닛 카드의 코스트 이하라면 그 유닛을 트래시한다).", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-044", //ID
+		"img/card/BT08-044.png", //SRC
+		"프리바티 - 샤프 레슨", //NAME
+		"ユニット", //TYPE
+		"嵐", //ELEMENT
+		"5", //COST
+		"R", //RARE
+		"7000", //POWER
+		"2", //HIT
+		"이펙트 / 엘리시온", //BELONG
+		"ディフェンダー, ガーディアン", //KEYWORD
+		"", //JP_TRIGGER
+		"【ガーディアン】**희생[1]**(인접한 레인에 있는 상대 유닛이 공격할 때 필드에 있는 다른 자신 유닛을 1장 골라 트래시하면 그 유닛의 공격을 방어한다).<br>【ディフェンダー】**종결**(방어 선언 즉시 상대의 이번 공격을 종료하고 이 유닛을 트래시한다).", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-045", //ID
+		"img/card/BT08-045.png", //SRC
+		"신데렐라 : 크리스탈 웨이브", //NAME
+		"ユニット", //TYPE
+		"嵐", //ELEMENT
+		"7", //COST
+		"SR", //RARE
+		"9500", //POWER
+		"3", //HIT
+		"이펙트 / 필그림", //BELONG
+		"ディフェンダー, エグジット", //KEYWORD
+		"【トリガー】／이 카드를 트래시한다. 상대의 패가 3장 이상이라면 상대는 패를 1장 골라 트래시한다.", //JP_TRIGGER
+		"【ディフェンダー】**종결**(방어 선언 즉시 상대의 이번 공격을 종료하고 이 유닛을 트래시한다).<br>【エグジット】자신의 트래시 존에서【ディフェンダー】**종결**을 가진 6코스트 이하인 유닛 카드를 1장 골라 패에 넣는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-046", //ID
+		"img/card/BT08-046.png", //SRC
+		"뷰티-풀", //NAME
+		"スキル", //TYPE
+		"嵐", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"이 턴이 끝날 때까지 자신의 효과로 상대가 패를 트래시하면 카드를 1장 드로우한다. 자신은 이 턴이 끝날 때까지 〈뷰티-풀〉을 발동할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-047", //ID
+		"img/card/BT08-047.png", //SRC
+		"특별 수업", //NAME
+		"スキル", //TYPE
+		"嵐", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는【ディフェンダー】**종결**을 가진 자신 유닛을 2장까지 골라, 이 턴이 끝날 때까지 파워+3000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-048", //ID
+		"img/card/BT08-048.png", //SRC
+		"유리 구두 풀 컨텍트 W", //NAME
+		"スキル", //TYPE
+		"嵐", //ELEMENT
+		"2", //COST
+		"R", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"상대는 패를 1장 골라 트래시한다. 자신은 이 턴이 끝날 때까지 〈유리 구두 풀 컨텍트 W〉를 발동할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-049", //ID
+		"img/card/BT08-049.png", //SRC
+		"칠흑여제", //NAME
+		"スキル", //TYPE
+		"嵐", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"자신의 트래시 존에서【ディフェンダー】** 종결**을 가지고 코스트가 다른 유닛 카드를 2장까지 골라 패에 넣는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-050", //ID
+		"img/card/BT08-050.png", //SRC
+		"레어 메탈 바이저", //NAME
+		"アイテム", //TYPE
+		"嵐", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"エグジット", //KEYWORD
+		"", //JP_TRIGGER
+		"【装備条件：なし】<br><br>【エグジット】상대의 패가 3장 이상이라면 상대는 패를 1장 골라 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-051", //ID
+		"img/card/BT08-051.png", //SRC
+		"매터 타입 : α 베스트", //NAME
+		"アイテム", //TYPE
+		"嵐", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【?디펜더 종결을 가진 유닛】<br>【パッシブ】조우 유닛은【ディフェンダー】**종결**(방어 선언 즉시 상대의 이번 공격을 종료하고 이 유닛을 트래시한다)을 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-052", //ID
+		"img/card/BT08-052.png", //SRC
+		"앨리스 - 메르헨 드림", //NAME
+		"リーダー", //TYPE
+		"波濤", //ELEMENT
+		"", //COST
+		"L", //RARE
+		"", //POWER
+		"", //HIT
+		"테트라", //BELONG
+		"パッシブ, アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"－ 기본면<br><br>【誓約】자신의 덱에波濤카드만 넣을 수 있다.<br>【覚醒】자신의 리더 레벨이 4 이상이라면 이 카드를 뒤집는다.<br>【パッシブ】자신은【ディフェンダー】를 가진 유닛을 배치할 수 없다.<br><br>－ 각성면<br><br>【パッシブ】자신은【ディフェンダー】를 가진 유닛을 배치할 수 없다.<br>【アクティブ：メイン】자신의 패를 1장 골라 트래시한다. 그러면 필드에 있는 상대 유닛을 1장 골라, 이 턴이 끝날 때까지 코스트+3.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-053", //ID
+		"img/card/BT08-053.png", //SRC
+		"앵커 : 이노센트 메이드", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"이펙트 / 엘리시온", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】필드에 있는【アタッカー】를 가진 모든 자신 유닛은【アタッカー】**침투[1]**(상대 유닛이 이 유닛의 공격을 방어하지 않았다면 카드를 1장 드로우한다)을 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-054", //ID
+		"img/card/BT08-054.png", //SRC
+		"폴크방 - 모이스트 래빗", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"이펙트 / 테트라", //BELONG
+		"アタッカー", //KEYWORD
+		"", //JP_TRIGGER
+		"【アタッカー】자신의 패를 1장 골라 트래시할 수 있다. 그러면 이 공격이 끝날 때까지 **돌파[3코스트 이상]**(3코스트 이상인 상대 유닛은 이 유닛의 공격을 방어할 수 없다)을 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-055", //ID
+		"img/card/BT08-055.png", //SRC
+		"아크레인저 블랙", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"R", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"이펙트 / 테트라", //BELONG
+		"アタッカー", //KEYWORD
+		"", //JP_TRIGGER
+		"【アタッカー】조우 유닛이 2코스트 이하라면 자신의 패를 1장 골라 트래시할 수 있다. 그러면 조우 유닛과 그 유닛이 장착한 아이템을 모두 주인의 패로 되돌린다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-056", //ID
+		"img/card/BT08-056.png", //SRC
+		"폴리 - 치얼 업 폴리스", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"R", //RARE
+		"1000", //POWER
+		"1", //HIT
+		"이펙트 / 엘리시온", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】자신의 메인 페이즈가 시작할 때 필드에【ガーディアン】을 가진 자신 유닛이 있다면 카드를 1장 드로우한다.<br>【パッシブ】자신의 턴이 끝날 때 필드에【ガーディアン】을 가진 자신 유닛이 있다면 카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-057", //ID
+		"img/card/BT08-057.png", //SRC
+		"이사벨 - 허니문 파티", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"이펙트 / 필그림", //BELONG
+		"アタッカー", //KEYWORD
+		"", //JP_TRIGGER
+		"【アタッカー】자신의 패가 5장 이상이라면 이 공격이 끝날 때까지 **돌파**(상대 유닛은 이 유닛의 공격을 방어할 수 없다)를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-058", //ID
+		"img/card/BT08-058.png", //SRC
+		"백학", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"3", //COST
+		"R", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"이펙트 / 미실리스", //BELONG
+		"パッシブ, ガーディアン", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】자신과 상대의 턴마다 1번씩, 필드에 있는【ガーディアン】을 가진 다른 자신 유닛이 효과로 트래시될 때 이 유닛을 트래시할 수 있다. 그러면 그 유닛은 트래시되지 않는다.<br>【ガーディアン】**방벽[1]**(인접한 레인에 있는 상대 유닛이 공격할 때 자신의 패를 1장 트래시하면 그 유닛의 공격을 방어한다).", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-059", //ID
+		"img/card/BT08-059.png", //SRC
+		"메어리 : 베이 갓데스", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"4", //COST
+		"C", //RARE
+		"2500", //POWER
+		"2", //HIT
+		"이펙트 / 테트라", //BELONG
+		"アタッカー", //KEYWORD
+		"", //JP_TRIGGER
+		"【アタッカー】조우 유닛이 5코스트 이상이라면 조우 유닛과 그 유닛이 장착한 아이템을 모두 주인의 패로 되돌린다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-060", //ID
+		"img/card/BT08-060.png", //SRC
+		"메카미 시프티", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"4", //COST
+		"SR", //RARE
+		"2500", //POWER
+		"2", //HIT
+		"이펙트 / 엘리시온", //BELONG
+		"アタッカー", //KEYWORD
+		"", //JP_TRIGGER
+		"【アタッカー】자신의 패를 1장 골라 트래시할 수 있다. 그러면 이 공격이 끝날 때까지 **돌파[5코스트 이상]**(5코스트 이상인 상대 유닛은 이 유닛의 공격을 방어할 수 없다)을 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-061", //ID
+		"img/card/BT08-061.png", //SRC
+		"마스트 : 로망틱 메이드 - 티 서비스", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"5", //COST
+		"SR", //RARE
+		"4000", //POWER
+		"2", //HIT
+		"이펙트 / 엘리시온", //BELONG
+		"パッシブ, ガーディアン", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【パッシブ】자신의 패 1장마다 파워+1000. 패가 8장 이상이라면 추가로 히트+1.<br>【ガーディアン】**방벽[2]**(인접한 레인에 있는 상대 유닛이 공격할 때 자신의 패를 2장 트래시하면 그 유닛의 공격을 방어한다).", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-062", //ID
+		"img/card/BT08-062.png", //SRC
+		"앨리스 - 메르헨 드림", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"5", //COST
+		"UR", //RARE
+		"4000", //POWER
+		"2", //HIT
+		"이펙트 / 테트라", //BELONG
+		"アタッカー", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【アタッカー】조우 유닛이 6코스트 이상이라면 조우 유닛을 주인의 패로 되돌린다.<br>【アタッカー】**침투[2]**(상대 유닛이 이 유닛의 공격을 방어하지 않았다면 카드를 2장 드로우한다).", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-063", //ID
+		"img/card/BT08-063.png", //SRC
+		"궁극! 아크 블랙 메테오!", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"0", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는【アタッカー】를 가진 자신 유닛의 조우 유닛을 1장 골라, 이 턴이 끝날 때까지 코스트+2.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-064", //ID
+		"img/card/BT08-064.png", //SRC
+		"메뉴 준비됐수다!", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는【ガーディアン】을 가진 자신 유닛을 1장 고른다. 그 유닛은 상대의 턴이 끝날 때까지「【パッシブ】조우 유닛은 **광전사**(이 유닛은 가능하다면 반드시 공격해야 한다)를 얻는다」를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-065", //ID
+		"img/card/BT08-065.png", //SRC
+		"특약 효력", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는【アタッカー】를 가진 자신 유닛의 조우 유닛을 1장 골라, 이 턴이 끝날 때까지 코스트+1. 그 유닛의 원래 코스트가 3 이상이라면 추가로 필드에 있는【アタッカー】를 가진 모든 자신 유닛은 이 턴이 끝날 때까지【アタッカー】**침투[1]**(상대 유닛이 이 유닛의 공격을 방어하지 않았다면 카드를 1장 드로우한다)을 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-066", //ID
+		"img/card/BT08-066.png", //SRC
+		"아크레인저", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"R", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는【アタッカー】를 가진 자신 유닛의 조우 유닛을 1장 골라, 이 턴이 끝날 때까지 코스트+3. 그 유닛이 6코스트 이상이라면 카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-067", //ID
+		"img/card/BT08-067.png", //SRC
+		"갓데시움 슈즈", //NAME
+		"アイテム", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"アタッカー", //KEYWORD
+		"", //JP_TRIGGER
+		"【装備条件：アタッカーを持つユニット】<br><br>【アタッカー】이 공격이 끝날 때까지 조우 유닛의 코스트+2. 이 유닛이 장착한 〈갓데시움 슈즈〉를 1장 골라 트래시할 수 있다. 그러면 이 공격이 끝날 때까지 **침투[1]**(상대 유닛이 이 유닛의 공격을 방어하지 않았다면 카드를 1장 드로우한다)을 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-068", //ID
+		"img/card/BT08-068.png", //SRC
+		"노른 코드 자켓", //NAME
+		"アイテム", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"ガーディアン", //KEYWORD
+		"", //JP_TRIGGER
+		"【?디펜더나 가디언을 가진 유닛】<br>【ガーディアン】**상쇄〈노른 코드 자켓〉**(인접한 레인에 있는 상대 유닛이 공격할 때 이 유닛이 장착한 〈노른 코드 자켓〉을 1장 골라 트래시하면 그 유닛의 공격을 방어한다).", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-069", //ID
+		"img/card/BT08-069.png", //SRC
+		"지즈", //NAME
+		"リーダー", //TYPE
+		"稲妻", //ELEMENT
+		"", //COST
+		"L", //RARE
+		"", //POWER
+		"", //HIT
+		"필그림", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"－ 기본면<br><br>【誓約】자신의 덱에稲妻카드만 넣을 수 있다.<br>【覚醒】자신의 리더 레벨이 5 이상이라면 이 카드를 뒤집는다.<br>【パッシブ】자신은【アームド】를 가진 유닛을 배치할 수 없다.<br><br>－ 각성면<br><br>【パッシブ】자신은【アームド】를 가진 유닛을 배치할 수 없다. 자신의 메인 페이즈가 끝날 때 자신의 트래시 존에서 0코스트인 아이템 카드를 1장 골라 패에 넣을 수 있다. 그러면 필드에 있는 그 카드와 카드명이 같은 아이템을 장착한 자신 유닛을 1장 골라, 이 턴이 끝날 때까지 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-070", //ID
+		"img/card/BT08-070.png", //SRC
+		"네로", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"이펙트 / 테트라", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】자신의 트래시 존에서 0코스트인 아이템 카드를 1장 골라 패에 넣는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-071", //ID
+		"img/card/BT08-071.png", //SRC
+		"에이드 : 에이전트 바니", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"이펙트 / 테트라", //BELONG
+		"アタッカー", //KEYWORD
+		"", //JP_TRIGGER
+		"【アタッカー】자신의 덱 맨 위에서 카드를 1장 공개하고 패에 넣는다. 그 카드가 0코스트인 아이템 카드가 아니라면 패를 1장 골라 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-072", //ID
+		"img/card/BT08-072.png", //SRC
+		"일레그 : 붐 앤 쇼크", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"이펙트 / 미실리스", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】자신의 트래시 존에서 1코스트 이하인 아이템 카드를 1장 골라 필드에 있는 다른 자신 유닛에 사이즈를 무시하고 장착할 수 있다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-073", //ID
+		"img/card/BT08-073.png", //SRC
+		"에이드 - 메이드 인 스프링", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"R", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"이펙트 / 테트라", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】필드에 아이템을 장착한 다른 자신 유닛이 있다면 자신의 트래시 존에서 3코스트인 스킬 카드를 1장 골라 패에 넣는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-074", //ID
+		"img/card/BT08-074.png", //SRC
+		"차임", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"R", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"이펙트 / 필그림", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】자신과 상대의 턴마다 1번씩, 필드에 있는 자신 유닛이 0코스트인 아이템을 장착하면 카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-075", //ID
+		"img/card/BT08-075.png", //SRC
+		"크라운 - 영화", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"R", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"이펙트 / 필그림", //BELONG
+		"アタッカー", //KEYWORD
+		"", //JP_TRIGGER
+		"【アタッカー】이 유닛이 장착한 0코스트인 아이템을 원하는 수만큼 골라 트래시한다. 그러면 이 턴이 끝날 때까지 이 효과로 트래시한 카드 1장마다 조우 유닛의 파워-2000. 이 효과로 조우 유닛을 트래시하면 카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-076", //ID
+		"img/card/BT08-076.png", //SRC
+		"벨벳 - 센슈얼 래빗", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"3", //COST
+		"SR", //RARE
+		"4000", //POWER
+		"1", //HIT
+		"이펙트 / 테트라", //BELONG
+		"エグジット", //KEYWORD
+		"", //JP_TRIGGER
+		"【エグジット】이 유닛이 장착한 아이템의 수만큼 카드를 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-077", //ID
+		"img/card/BT08-077.png", //SRC
+		"지즈", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"4", //COST
+		"UR", //RARE
+		"5000", //POWER
+		"2", //HIT
+		"이펙트 / 필그림", //BELONG
+		"アクティブ", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【アクティブ：アタック】필드에 있는 상대 유닛을 1장 고른다. 그 유닛의 히트만큼 이 유닛이 장착한 0코스트인 아이템을 골라 트래시한다. 그러면 그 유닛을 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-078", //ID
+		"img/card/BT08-078.png", //SRC
+		"바하무트", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"5", //COST
+		"SR", //RARE
+		"6000", //POWER
+		"2", //HIT
+		"이펙트 / 필그림", //BELONG
+		"アクティブ", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【アクティブ：メイン】자신의 패에서 3코스트인 스킬 카드를 1장 골라 트래시한다. 그러면 카드를 1장 드로우한다. 필드에 아이템을 장착한 자신 유닛이 있다면 이 효과로 트래시한 스킬 카드의 효과를 발동한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-079", //ID
+		"img/card/BT08-079.png", //SRC
+		"깔끔한 마무리", //NAME
+		"スキル", //TYPE
+		"稲妻", //ELEMENT
+		"0", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는 자신 유닛을 1장 고른다. 그 유닛이 장착한 0코스트인 아이템을 원하는 수만큼 골라 필드에 있는 다른 자신 유닛 1장에 장착한다. 이 효과로 장착한 아이템이 2장 이상이라면 카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-080", //ID
+		"img/card/BT08-080.png", //SRC
+		"네이키드 리틀 킹", //NAME
+		"スキル", //TYPE
+		"稲妻", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는 0코스트 아이템을 장착한 자신 유닛을 1장 골라, 이 턴이 끝날 때까지 히트+1. 그 유닛이 장착한 아이템이 2장 이상이라면 자신의 트래시 존에서 0코스트 아이템 카드를 1장 골라 패에 넣는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-081", //ID
+		"img/card/BT08-081.png", //SRC
+		"안아··· 줘.", //NAME
+		"スキル", //TYPE
+		"稲妻", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"자신의 트래시 존에서 0코스트인 아이템 카드를 3장까지 골라 패에 넣는다. 이 효과로 패에 넣은 카드가 1장이라면 이 스킬을 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-082", //ID
+		"img/card/BT08-082.png", //SRC
+		"잡아먹힐 거야아···!", //NAME
+		"スキル", //TYPE
+		"稲妻", //ELEMENT
+		"3", //COST
+		"R", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는 아이템을 장착한 자신 유닛을 1장 골라 그 유닛과 그 유닛이 장착한 아이템을 모두 트래시한다. 그러면 이 효과로 트래시한 아이템의 수에 따라 아래 효과를 모두 고른다.<br>・1장 이상: 상대에게 1대미지를 준다.<br>・2장 이상: 이 스킬을 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-083", //ID
+		"img/card/BT08-083.png", //SRC
+		"패턴 시리즈 : 31 건틀렛", //NAME
+		"アイテム", //TYPE
+		"稲妻", //ELEMENT
+		"0", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"アタッカー", //KEYWORD
+		"", //JP_TRIGGER
+		"【?암드를 가지지 않은 유닛】<br>【アタッカー】**약탈[1]**(이 유닛이 공격하여 상대 유닛을 전투로 트래시했다면 카드를 1장 드로우한다).", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-084", //ID
+		"img/card/BT08-084.png", //SRC
+		"패턴 시리즈 : 31 프로텍터", //NAME
+		"アイテム", //TYPE
+		"稲妻", //ELEMENT
+		"0", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"【装備条件：なし】<br><br>파워+500.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT08-085", //ID
+		"img/card/BT08-085.png", //SRC
+		"패턴 시리즈 : 31 헬멧", //NAME
+		"アイテム", //TYPE
+		"稲妻", //ELEMENT
+		"0", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【?암드를 가지지 않은 유닛】<br>【アクティブ：アタック】필드에 있는 다른 자신 유닛을 1장 고른다. 그 유닛이 장착한 〈패턴 시리즈 : 31 헬멧〉 이외의 0코스트인 아이템을 원하는 수만큼 골라 이 유닛에 장착한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"승리의 여신: 니케 니벨아레나 부스터 팩 BT08" //PRODUCT
+		],
+	[
+		"BT09-001", //ID
+		"img/card/BT09-001.png", //SRC
+		"키사키(수영복)", //NAME
+		"リーダー", //TYPE
+		"大地", //ELEMENT
+		"", //COST
+		"L", //RARE
+		"", //POWER
+		"", //HIT
+		"산해경", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"－ 기본면<br><br>【誓約】자신의 덱에大地카드만 넣을 수 있다.<br>【覚醒】자신의 리더 레벨이 6 이상이라면 이 카드를 뒤집는다.<br><br>－ 각성면<br><br>【パッシブ】필드에 있는【?ex】를 가진 모든 자신 유닛은 그 유닛이 장착한 《스페셜》을 가진 아이템의 코스트의 합만큼 모든【?ex】수치가 감소한다. 이 효과로 수치가 3 이상 감소한 모든 자신 유닛의 파워+2000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-002", //ID
+		"img/card/BT09-002.png", //SRC
+		"시즈코", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"이펙트 / 백귀야행 / 스페셜", //BELONG
+		"커넥트, 서포트", //KEYWORD
+		"", //JP_TRIGGER
+		"【?커넥트】**《스트라이커》** 이 카드를 아이템으로 취급하여 《스트라이커》를 가진 자신 유닛에 장착한다.<br>【?서포트】이 아이템을 장착한 유닛은「【アクティブ：メイン】이 유닛이 장착한 《스페셜》을 가진 아이템을 1장 골라 주인의 패로 되돌린다」를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-003", //ID
+		"img/card/BT09-003.png", //SRC
+		"노조미", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"3500", //POWER
+		"1", //HIT
+		"이펙트 / 하이랜더 / 스트라이커", //BELONG
+		"EX", //KEYWORD
+		"", //JP_TRIGGER
+		"【?ex2】자신의 어택 페이즈가 시작할 때 이 어택 페이즈 동안 발동한【?ex】수치의 합이 자신의 리더 레벨 이하이고 그 차이가 2 이상이라면 이 효과를 발동할 수 있다. 상대의 턴이 끝날 때까지 파워+2000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-004", //ID
+		"img/card/BT09-004.png", //SRC
+		"츠쿠요", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"이펙트 / 백귀야행 / 스트라이커", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】자신의 턴마다 1번씩, 필드에 있는 자신 유닛이 《스페셜》을 가진 아이템을 장착하면 자신의 리더 레벨+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-005", //ID
+		"img/card/BT09-005.png", //SRC
+		"나구사(수영복)", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"3", //COST
+		"R", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"이펙트 / 백귀야행 / 스트라이커", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】자신의 패를 1장 골라 트래시할 수 있다. 그러면 필드에 있는【?ex】를 가진 자신 유닛을 1장 고른다. 자신의 트래시 존에서【?커넥트】를 가지고【トリガー】를 가지지 않은 카드를 1장 골라 그 카드가 가진【?커넥트】효과를 발동하여 그 유닛에 장착한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-006", //ID
+		"img/card/BT09-006.png", //SRC
+		"아츠코(수영복)", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"2", //COST
+		"R", //RARE
+		"4000", //POWER
+		"1", //HIT
+		"이펙트 / 아리우스 / 스페셜", //BELONG
+		"커넥트, 서포트", //KEYWORD
+		"", //JP_TRIGGER
+		"【?커넥트】**《스트라이커》** 이 카드를 아이템으로 취급하여 《스트라이커》를 가진 자신 유닛에 장착한다.<br>【?서포트】이 아이템을 장착한 유닛은「【アクティブ：メイン】이 유닛이 장착한 《스페셜》을 가진 아이템을 1장 골라 주인의 패로 되돌린다. 그러면 카드를 1장 드로우한다」를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-007", //ID
+		"img/card/BT09-007.png", //SRC
+		"히카리", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"2", //COST
+		"R", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"이펙트 / 하이랜더 / 스트라이커", //BELONG
+		"EX", //KEYWORD
+		"", //JP_TRIGGER
+		"【?ex2】자신의 어택 페이즈가 시작할 때 이 어택 페이즈 동안 발동한【?ex】수치의 합이 자신의 리더 레벨 이하이고 그 차이가 2 이상이라면 이 효과를 발동할 수 있다. 필드에 있는 조우 유닛을 가진 다른 자신 유닛을 1장 골라, 이 턴이 끝날 때까지 히트+1. 이 유닛은 이 턴이 끝날 때까지 공격할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-008", //ID
+		"img/card/BT09-008.png", //SRC
+		"미나", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"4500", //POWER
+		"1", //HIT
+		"이펙트 / 산해경 / 스트라이커", //BELONG
+		"EX", //KEYWORD
+		"", //JP_TRIGGER
+		"【?ex2】자신의 어택 페이즈가 시작할 때 이 어택 페이즈 동안 발동한【?ex】수치의 합이 자신의 리더 레벨 이하이고 그 차이가 2 이상이라면 이 효과를 발동할 수 있다. 상대의 턴이 끝날 때까지 파워+2000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-009", //ID
+		"img/card/BT09-009.png", //SRC
+		"카에데", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"5000", //POWER
+		"1", //HIT
+		"이펙트 / 백귀야행 / 스페셜", //BELONG
+		"커넥트, 서포트", //KEYWORD
+		"", //JP_TRIGGER
+		"【?커넥트】**《스트라이커》** 이 카드를 아이템으로 취급하여 《스트라이커》를 가진 자신 유닛에 장착한다.<br>【?서포트】이 아이템을 장착한 유닛은 아래 효과를 모두 얻는다.<br>・파워+3000.<br>・【パッシブ】이 유닛이 가진 모든【?ex】수치-2.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-010", //ID
+		"img/card/BT09-010.png", //SRC
+		"이즈나(수영복)", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"3", //COST
+		"R", //RARE
+		"500", //POWER
+		"1", //HIT
+		"이펙트 / 백귀야행 / 스트라이커", //BELONG
+		"EX", //KEYWORD
+		"", //JP_TRIGGER
+		"【?ex3】자신의 어택 페이즈가 시작할 때 이 어택 페이즈 동안 발동한【?ex】수치의 합이 자신의 리더 레벨 이하이고 그 차이가 3 이상이라면 이 효과를 발동할 수 있다. 이 턴 동안【?ex】효과로 자신의 리더 레벨이 증가하지 않았다면 자신의 리더 레벨+1. 자신은 이 턴이 끝날 때까지【?ex】효과를 발동할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-011", //ID
+		"img/card/BT09-011.png", //SRC
+		"슌(수영복)", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"3", //COST
+		"SR", //RARE
+		"5000", //POWER
+		"1", //HIT
+		"이펙트 / 산해경 / 스트라이커", //BELONG
+		"パッシブ, EX", //KEYWORD
+		"【トリガー】／이 카드를 트래시한다. 자신의 리더 레벨+1.", //JP_TRIGGER
+		"【?ex4】자신의 어택 페이즈가 시작할 때 이 어택 페이즈 동안 발동한【?ex】수치의 합이 자신의 리더 레벨 이하이고 그 차이가 4 이상이라면 이 효과를 발동할 수 있다. 자신의 패에서【?커넥트】를 가진 카드를 1장 골라 그 카드가 가진【?커넥트】효과를 발동하여 이 유닛에 장착한다.<br>【パッシブ】이 유닛이 《스페셜》을 가진 아이템을 장착하고 있다면【アタッカー】**관통[1]**(이 유닛이 공격하여 상대 유닛을 전투로 트래시했다면 상대에게 1대미지를 준다)을 얻고 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-012", //ID
+		"img/card/BT09-012.png", //SRC
+		"레이죠", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"4", //COST
+		"C", //RARE
+		"5000", //POWER
+		"2", //HIT
+		"이펙트 / 산해경 / 스트라이커", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】자신의 덱 맨 위에서 카드를 3장 공개하고, 그중【?ex】를 가진 유닛 카드를 1장 골라 패에 넣는다. 나머지는 모두 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-013", //ID
+		"img/card/BT09-013.png", //SRC
+		"히요리(수영복)", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"4", //COST
+		"R", //RARE
+		"4000", //POWER
+		"2", //HIT
+		"이펙트 / 아리우스 / 스트라이커", //BELONG
+		"EX", //KEYWORD
+		"【トリガー】／이 카드를 트래시한다. 자신의 리더 레벨+1.", //JP_TRIGGER
+		"【?ex3】이 유닛의 히트에 따라 아래 효과를 모두 고른다.<br>・2 이상: 상대의 턴이 끝날 때까지 파워+4000.<br>・3 이상: 카드를 1장 드로우한다.<br>・4 이상: 필드에 있는 다른 자신 유닛을 1장 골라, 이 턴이 끝날 때까지 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-014", //ID
+		"img/card/BT09-014.png", //SRC
+		"사오리(수영복)", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"4", //COST
+		"SR", //RARE
+		"3500", //POWER
+		"2", //HIT
+		"이펙트 / 아리우스 / 스트라이커", //BELONG
+		"EX", //KEYWORD
+		"", //JP_TRIGGER
+		"【?ex3】자신의 어택 페이즈가 시작할 때 이 어택 페이즈 동안 발동한【?ex】수치의 합이 자신의 리더 레벨 이하이고 그 차이가 3 이상이라면 이 효과를 발동할 수 있다. 이 유닛의 히트만큼 자신의 덱 맨 위에서 카드를 공개하고, 그중【?ex】를 가진 유닛 카드를 1장 골라 패에 넣는다. 나머지는 모두 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-015", //ID
+		"img/card/BT09-015.png", //SRC
+		"스바루", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"5", //COST
+		"C", //RARE
+		"5500", //POWER
+		"2", //HIT
+		"이펙트 / 아리우스 / 스트라이커", //BELONG
+		"EX", //KEYWORD
+		"", //JP_TRIGGER
+		"【?ex3】자신의 어택 페이즈가 시작할 때 이 어택 페이즈 동안 발동한【?ex】수치의 합이 자신의 리더 레벨 이하이고 그 차이가 3 이상이라면 이 효과를 발동할 수 있다. 필드에 있는 조우 유닛을 가진 다른 자신 유닛을 1장 골라, 이 턴이 끝날 때까지 히트+2. 이 유닛은 이 턴이 끝날 때까지 공격할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-016", //ID
+		"img/card/BT09-016.png", //SRC
+		"유카리", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"5", //COST
+		"C", //RARE
+		"6000", //POWER
+		"2", //HIT
+		"이펙트 / 백귀야행 / 스트라이커", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】필드에 있는 원래 수치가 7 이상인【?ex】를 가진 모든 자신 유닛은【アタッカー】**관통[1]**(이 유닛이 공격하여 상대 유닛을 전투로 트래시했다면 상대에게 1대미지를 준다)을 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-017", //ID
+		"img/card/BT09-017.png", //SRC
+		"츠바키", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"5", //COST
+		"C", //RARE
+		"5000", //POWER
+		"2", //HIT
+		"이펙트 / 백귀야행 / 스트라이커", //BELONG
+		"EX", //KEYWORD
+		"", //JP_TRIGGER
+		"【?ex3】자신의 어택 페이즈가 시작할 때 이 어택 페이즈 동안 발동한【?ex】수치의 합이 자신의 리더 레벨 이하이고 그 차이가 3 이상이라면 이 효과를 발동할 수 있다. 필드에 있는【?ex】를 가진 자신 유닛이 2장 이상이라면 자신의 리더 레벨+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-018", //ID
+		"img/card/BT09-018.png", //SRC
+		"와카모(수영복)", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"5", //COST
+		"SR", //RARE
+		"6000", //POWER
+		"2", //HIT
+		"이펙트 / 백귀야행 / 스트라이커", //BELONG
+		"パッシブ, EX", //KEYWORD
+		"", //JP_TRIGGER
+		"【?ex8】자신의 어택 페이즈가 시작할 때 이 어택 페이즈 동안 발동한【?ex】수치의 합이 자신의 리더 레벨 이하이고 그 차이가 8 이상이라면 이 효과를 발동할 수 있다. 이 턴이 끝날 때까지【アタッカー】**돌파[4코스트 이하]**(4코스트 이하인 상대 유닛은 이 유닛의 공격을 방어할 수 없다)를 얻는다.<br>【パッシブ】이 유닛이 수치가 5 이하인【?ex】를 가지고 있다면 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-019", //ID
+		"img/card/BT09-019.png", //SRC
+		"키사키(수영복)", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"4", //COST
+		"UR", //RARE
+		"2000", //POWER
+		"2", //HIT
+		"이펙트 / 산해경 / 스트라이커", //BELONG
+		"パッシブ, EX", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【?ex9】자신의 어택 페이즈가 시작할 때 이 어택 페이즈 동안 발동한【?ex】수치의 합이 자신의 리더 레벨 이하이고 그 차이가 9 이상이라면 이 효과를 발동할 수 있다. 이 유닛보다 파워가 낮은 상대 유닛을 필드에서 1장 골라 트래시한다.<br>【パッシブ】이 유닛이 《스페셜》을 가진 아이템을 장착하고 있다면 파워+3000. 이 유닛이 수치가 6 이하인【?ex】를 가지고 있다면 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-020", //ID
+		"img/card/BT09-020.png", //SRC
+		"선언: 금일휴업", //NAME
+		"スキル", //TYPE
+		"大地", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"자신의 패에서 《스페셜》을 가진 카드를 1장 골라 비어 있는 자신의 유닛 존에 사이즈를 무시하고 배치한다. 자신의 필드에 있는 《스페셜》을 가진 카드가 3장 이상이라면 카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-021", //ID
+		"img/card/BT09-021.png", //SRC
+		"둘만의 비밀 신호", //NAME
+		"スキル", //TYPE
+		"大地", //ELEMENT
+		"1", //COST
+		"R", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"이 턴이 끝날 때까지 자신의 필드에 있는 《스페셜》을 가진 카드 1장마다 자신의 사이즈+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-022", //ID
+		"img/card/BT09-022.png", //SRC
+		"부스터 온!!!", //NAME
+		"スキル", //TYPE
+		"大地", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는 히트가 2 이하인 자신 유닛을 1장 골라, 이 턴이 끝날 때까지 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-023", //ID
+		"img/card/BT09-023.png", //SRC
+		"공연, 시작!", //NAME
+		"スキル", //TYPE
+		"大地", //ELEMENT
+		"1", //COST
+		"UR", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는 원래 수치가 4 이하인【?ex】와 조우 유닛을 가진 자신 유닛을 1장 골라, 이 턴이 끝날 때까지 파워+3000, 히트+1. 자신은 이 턴이 끝날 때까지 그 유닛으로만 공격할 수 있고 〈공연, 시작!〉을 발동할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-024", //ID
+		"img/card/BT09-024.png", //SRC
+		"함께 손을 잡고서", //NAME
+		"スキル", //TYPE
+		"大地", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"자신의 덱 맨 위에서 카드를 3장 공개하고, 그중 1장을 골라 패에 넣는다. 나머지는 모두 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-025", //ID
+		"img/card/BT09-025.png", //SRC
+		"소녀는 여기 있사와요", //NAME
+		"スキル", //TYPE
+		"大地", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는【?ex】를 가진 자신 유닛을 1장 고른다. 그 유닛의 히트만큼 카드를 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-026", //ID
+		"img/card/BT09-026.png", //SRC
+		"스포츠용 장갑", //NAME
+		"アイテム", //TYPE
+		"大地", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【?다른 스포츠용 장갑을 장착하지 않은 유닛】<br>【パッシブ】이 유닛의 히트 1마다 파워+1000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-027", //ID
+		"img/card/BT09-027.png", //SRC
+		"헤어 슈슈", //NAME
+		"アイテム", //TYPE
+		"大地", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【?스트라이커를 가진 유닛】<br>【アクティブ：メイン】자신의 패에서【?커넥트】를 가진 카드를 1장 골라 그 카드가 가진【?커넥트】효과를 발동하여 이 유닛에 장착한다. 그러면 카드를 1장 드로우한다. 이 유닛은 이 턴이 끝날 때까지 아이템을 장착할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-028", //ID
+		"img/card/BT09-028.png", //SRC
+		"아리스(무장)", //NAME
+		"リーダー", //TYPE
+		"波濤", //ELEMENT
+		"", //COST
+		"L", //RARE
+		"", //POWER
+		"", //HIT
+		"밀레니엄", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"－ 기본면<br><br>【誓約】자신의 덱에波濤카드만 넣을 수 있다.<br>【覚醒】자신의 리더 레벨이 5 이상이라면 이 카드를 뒤집는다.<br><br>－ 각성면<br><br>【パッシブ】자신과 상대의 턴마다 1번씩, 자신의 필드에 있는 《스페셜》을 가진 카드가 자신의 효과로 트래시되면 카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-029", //ID
+		"img/card/BT09-029.png", //SRC
+		"모모이", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"500", //POWER
+		"1", //HIT
+		"이펙트 / 밀레니엄 / 스트라이커", //BELONG
+		"エントリー, パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】이 유닛이 《스페셜》을 가진 아이템을 장착하고 있다면 파워+2000.<br>【エントリー】자신의 패에서【?커넥트】를 가진 카드를 1장 골라 그 카드가 가진【?커넥트】효과를 발동하여 이 유닛에 장착할 수 있다. 그러면 카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-030", //ID
+		"img/card/BT09-030.png", //SRC
+		"아카네", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"1000", //POWER
+		"1", //HIT
+		"이펙트 / 밀레니엄 / 스트라이커", //BELONG
+		"ディフェンダー, ガーディアン", //KEYWORD
+		"", //JP_TRIGGER
+		"【ガーディアン】**방벽[1]**(인접한 레인에 있는 상대 유닛이 공격할 때 자신의 패를 1장 트래시하면 그 유닛의 공격을 방어한다).<br>【ディフェンダー】이 방어가 끝날 때까지 파워+3000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-031", //ID
+		"img/card/BT09-031.png", //SRC
+		"코타마", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"이펙트 / 밀레니엄 / 스페셜", //BELONG
+		"커넥트, 서포트", //KEYWORD
+		"", //JP_TRIGGER
+		"【?커넥트】**《스트라이커》** 이 카드를 아이템으로 취급하여 《스트라이커》를 가진 자신 유닛에 장착한다.<br>【?서포트】이 아이템을 장착한 유닛은「【アクティブ：アタック】이 턴 동안 이 유닛이 장착한 아이템이 1장 이상 효과로 트래시됐다면 카드를 1장 드로우한다」를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-032", //ID
+		"img/card/BT09-032.png", //SRC
+		"히비키(응원단)", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"R", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"이펙트 / 밀레니엄 / 스트라이커", //BELONG
+		"EX", //KEYWORD
+		"", //JP_TRIGGER
+		"【?ex2】자신의 어택 페이즈가 시작할 때 이 어택 페이즈 동안 발동한【?ex】수치의 합이 자신의 리더 레벨 이하이고 그 차이가 2 이상이라면 이 효과를 발동할 수 있다. 카드를 1장 드로우한다. 필드에 있는【?ex】를 가진 자신 유닛이 2장 이하라면 자신의 패를 1장 골라 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-033", //ID
+		"img/card/BT09-033.png", //SRC
+		"마키", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"이펙트 / 밀레니엄 / 스트라이커", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】필드에 있는 《스트라이커》를 가진 자신 유닛을 1장 고른다. 자신의 패에서【?커넥트】를 가진 카드를 2종류까지 골라 그 카드가 가진【?커넥트】효과를 발동하여 그 유닛에 장착한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-034", //ID
+		"img/card/BT09-034.png", //SRC
+		"미도리", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"이펙트 / 밀레니엄 / 스트라이커", //BELONG
+		"EX", //KEYWORD
+		"", //JP_TRIGGER
+		"【?ex1】자신의 어택 페이즈가 시작할 때 이 어택 페이즈 동안 발동한【?ex】수치의 합이 자신의 리더 레벨 이하이고 그 차이가 1 이상이라면 이 효과를 발동할 수 있다. 자신의 필드에 《스페셜》을 가진 카드가 있다면 상대의 턴이 끝날 때까지 파워+2000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-035", //ID
+		"img/card/BT09-035.png", //SRC
+		"토키", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"이펙트 / 밀레니엄 / 스트라이커", //BELONG
+		"パッシブ, EX", //KEYWORD
+		"", //JP_TRIGGER
+		"【?ex1】자신의 어택 페이즈가 시작할 때 이 어택 페이즈 동안 발동한【?ex】수치의 합이 자신의 리더 레벨 이하이고 그 차이가 1 이상이라면 이 효과를 발동할 수 있다. 상대의 턴이 끝날 때까지【ガーディアン】**방벽[1]**(인접한 레인에 있는 상대 유닛이 공격할 때 자신의 패를 1장 트래시하면 그 유닛의 공격을 방어한다)을 얻는다.<br>【パッシブ】필드에 있는【アタッカー】를 가진 상대 유닛 1장마다 파워+1000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-036", //ID
+		"img/card/BT09-036.png", //SRC
+		"하레", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"이펙트 / 밀레니엄 / 스페셜", //BELONG
+		"커넥트, 서포트", //KEYWORD
+		"", //JP_TRIGGER
+		"【?커넥트】**《스트라이커》** 이 카드를 아이템으로 취급하여 《스트라이커》를 가진 자신 유닛에 장착한다.<br>【?서포트】이 아이템을 장착한 유닛은「【アクティブ：アタック】이 턴 동안 이 유닛이 장착한 아이템이 1장 이상 효과로 트래시됐다면 자신의 패에서【?커넥트】를 가진 카드를 1장 골라 그 카드가 가진【?커넥트】효과를 발동한다. 그러면 카드를 1장 드로우한다」를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-037", //ID
+		"img/card/BT09-037.png", //SRC
+		"케이", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"R", //RARE
+		"1500", //POWER
+		"1", //HIT
+		"이펙트 / 밀레니엄 / 스트라이커", //BELONG
+		"エントリー, パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】이 유닛이 《스페셜》을 가진 아이템을 장착하고 있다면 파워+2000.<br>【エントリー】자신의 패에서【?커넥트】를 가진 카드를 1장 골라 그 카드가 가진【?커넥트】효과를 발동하여 이 유닛에 장착할 수 있다. 그러면 카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-038", //ID
+		"img/card/BT09-038.png", //SRC
+		"유즈", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"이펙트 / 밀레니엄 / 스트라이커", //BELONG
+		"ガーディアン, EX", //KEYWORD
+		"", //JP_TRIGGER
+		"【?ex2】자신의 어택 페이즈가 시작할 때 이 어택 페이즈 동안 발동한【?ex】수치의 합이 자신의 리더 레벨 이하이고 그 차이가 2 이상이라면 이 효과를 발동할 수 있다. 필드에 있는 자신 유닛을 1장 골라, 상대의 턴이 끝날 때까지 파워+2000.<br>【ガーディアン】**방벽[1]**(인접한 레인에 있는 상대 유닛이 공격할 때 자신의 패를 1장 트래시하면 그 유닛의 공격을 방어한다).", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-039", //ID
+		"img/card/BT09-039.png", //SRC
+		"치히로", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"4000", //POWER
+		"1", //HIT
+		"이펙트 / 밀레니엄 / 스페셜", //BELONG
+		"커넥트, 서포트", //KEYWORD
+		"", //JP_TRIGGER
+		"【?커넥트】**《스트라이커》** 이 카드를 아이템으로 취급하여 《스트라이커》를 가진 자신 유닛에 장착한다.<br>【?서포트】이 아이템을 장착한 유닛은「【アクティブ：メイン】이 유닛이 장착한 《스페셜》을 가진 아이템을 1장 골라 트래시한다. 그러면 자신의 트래시 존에서 이 효과로 트래시한 카드와 카드명이 다르고 《스페셜》을 가진 카드를 1장 골라 패에 넣는다」를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-040", //ID
+		"img/card/BT09-040.png", //SRC
+		"에이미(무장)", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"3", //COST
+		"R", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"이펙트 / 밀레니엄 / 스트라이커", //BELONG
+		"エントリー, パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】이 유닛이 《스페셜》을 가진 아이템을 장착하고 있다면 파워+3000.<br>【エントリー】자신의 패에서【?커넥트】를 가진 카드를 1장 골라 그 카드가 가진【?커넥트】효과를 발동하여 이 유닛에 장착할 수 있다. 그러면 카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-041", //ID
+		"img/card/BT09-041.png", //SRC
+		"유우카(체육복)", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"SR", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"이펙트 / 밀레니엄 / 스트라이커", //BELONG
+		"アクティブ, EX", //KEYWORD
+		"", //JP_TRIGGER
+		"【?ex2】자신의 어택 페이즈가 시작할 때 이 어택 페이즈 동안 발동한【?ex】수치의 합이 자신의 리더 레벨 이하이고 그 차이가 2 이상이라면 이 효과를 발동할 수 있다. 자신의 패에서【?커넥트】를 가진 카드를 1장 골라 그 카드가 가진【?커넥트】효과를 발동한다.<br>【アクティブ：アタック】이 턴 동안 이 유닛이 공격하지 않았다면 이 유닛이 장착한 《스페셜》을 가진 아이템을 1장 골라 트래시한다. 그러면 상대에게 1대미지를 준다. 이 유닛은 이 턴이 끝날 때까지 공격할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-042", //ID
+		"img/card/BT09-042.png", //SRC
+		"히마리(무장)", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"3", //COST
+		"SR", //RARE
+		"4000", //POWER
+		"1", //HIT
+		"이펙트 / 밀레니엄 / 스페셜", //BELONG
+		"커넥트, 서포트", //KEYWORD
+		"【トリガー】／이 카드를 트래시한다. 자신의 덱 맨 위에서 카드를 1장 공개하고 패에 넣는다. 그 카드가 《스페셜》을 가지고 있다면 카드를 1장 드로우한다.", //JP_TRIGGER
+		"【?커넥트】**《스트라이커》** 이 카드를 아이템으로 취급하여 《스트라이커》를 가진 자신 유닛에 장착한다.<br>【?서포트】이 아이템을 장착한 유닛은「【アクティブ：アタック】이 턴 동안 이 유닛이 장착한 아이템이 1장 이상 효과로 트래시됐다면 자신의 패를 1장 골라 트래시한다. 그러면 상대에게 1대미지를 준다」를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-043", //ID
+		"img/card/BT09-043.png", //SRC
+		"카린(바니걸)", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"4", //COST
+		"R", //RARE
+		"3500", //POWER
+		"2", //HIT
+		"이펙트 / 밀레니엄 / 스트라이커", //BELONG
+		"EX", //KEYWORD
+		"", //JP_TRIGGER
+		"【?ex2】자신의 어택 페이즈가 시작할 때 이 어택 페이즈 동안 발동한【?ex】수치의 합이 자신의 리더 레벨 이하이고 그 차이가 2 이상이라면 이 효과를 발동할 수 있다. 필드에 있는 상대 유닛을 1장 고른다. 그 유닛은 상대의 턴이 끝날 때까지「【アタッカー】자신의 패를 1장 골라 트래시할 수 있다. 그러지 않으면 상대는 트래시 존에서【トリガー】를 가지지 않은 스킬 카드를 1장 골라 패에 넣는다」를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-044", //ID
+		"img/card/BT09-044.png", //SRC
+		"아스나(바니걸)", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"5", //COST
+		"SR", //RARE
+		"5500", //POWER
+		"2", //HIT
+		"이펙트 / 밀레니엄 / 스트라이커", //BELONG
+		"EX", //KEYWORD
+		"", //JP_TRIGGER
+		"【?ex2】자신의 어택 페이즈가 시작할 때 이 어택 페이즈 동안 발동한【?ex】수치의 합이 자신의 리더 레벨 이하이고 그 차이가 2 이상이라면 이 효과를 발동할 수 있다. 자신의 패를 1장 골라 트래시한다. 그러면 필드에 있는 상대 유닛을 1장 고른다. 그 유닛은 상대의 턴이 끝날 때까지「【アタッカー】자신은 1대미지를 받는다」를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-045", //ID
+		"img/card/BT09-045.png", //SRC
+		"아리스(무장)", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"5", //COST
+		"UR", //RARE
+		"5500", //POWER
+		"2", //HIT
+		"이펙트 / 밀레니엄 / 스트라이커", //BELONG
+		"アクティブ, EX", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【?ex4】자신의 필드에 있는【?커넥트】를 가진 카드를 1장 골라 그 카드가 가진【?커넥트】효과를 발동하여 이 유닛에 장착한다. 그러면 카드를 1장 드로우할 수 있다.<br>【アクティブ：アタック】이 턴 동안 이 유닛이 공격하지 않았다면 이 유닛이 장착한 《스페셜》을 가진 아이템을 1장에서 3장까지 골라 트래시한다. 그러면 트래시한 아이템의 수+1만큼 상대에게 대미지를 준다. 이 유닛은 이 턴이 끝날 때까지 공격할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-046", //ID
+		"img/card/BT09-046.png", //SRC
+		"리오(무장)", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"6", //COST
+		"R", //RARE
+		"6000", //POWER
+		"2", //HIT
+		"이펙트 / 밀레니엄 / 스트라이커", //BELONG
+		"アクティブ, EX", //KEYWORD
+		"【トリガー】／이 카드를 트래시한다. 자신의 덱 맨 위에서 카드를 1장 공개하고 패에 넣는다. 그 카드가 《스페셜》을 가지고 있다면 카드를 1장 드로우한다.", //JP_TRIGGER
+		"【?ex2】이 유닛이 장착한【?커넥트】를 가진 아이템을 1장 골라 그 아이템이 가진【?커넥트】효과를 발동한다.<br>【アクティブ：メイン】코스트의 합이 6 이하가 되도록 자신의 트래시 존에서【?커넥트】를 가진 카드를 3종류까지 골라 그 카드가 가진【?커넥트】효과를 발동하여 이 유닛에 장착한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-047", //ID
+		"img/card/BT09-047.png", //SRC
+		"메이드 중의 메이드", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"0", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"자신의 필드에 있는 《스페셜》을 가진 아이템을 1장이나 2장 골라 주인의 패로 되돌린다. 이 효과로 패로 되돌린 카드가 2장이라면 카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-048", //ID
+		"img/card/BT09-048.png", //SRC
+		"신비한 밤하늘이지?", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"자신의 패에서【?커넥트】를 가진 카드를 1장 골라 그 카드가 가진【?커넥트】효과를 발동한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-049", //ID
+		"img/card/BT09-049.png", //SRC
+		"어쩐지 부끄러워···", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"자신의 필드에 있는 《스페셜》을 가진 카드의 수만큼 카드를 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-050", //ID
+		"img/card/BT09-050.png", //SRC
+		"포기하지 않는 마음", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"코스트의 합이 자신의 리더 레벨 이하가 되도록 자신의 트래시 존에서 카드명이 다르고 《스페셜》을 가진 카드를 2장까지 골라 패에 넣는다. 자신은 이 턴이 끝날 때까지 〈포기하지 않는 마음〉을 발동할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-051", //ID
+		"img/card/BT09-051.png", //SRC
+		"저격 임무 중이고······!", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"3", //COST
+		"R", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"코스트가 자신의 필드에 있는 《스페셜》을 가진 카드의 수 이하인 상대 유닛을 1장 골라 그 유닛과 그 유닛이 장착한 아이템을 모두 주인의 패로 되돌린다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-052", //ID
+		"img/card/BT09-052.png", //SRC
+		"이거 좀 봐!", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"UR", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는【?ex】를 가진 자신 유닛이 3장 이상이라면 필드에 있는 상대 유닛을 1장 고른다. 그 유닛은 상대의 턴이 끝날 때까지「【アタッカー】필드에 있는 다른 자신 유닛을 1장 골라 주인의 패로 되돌린다」를 얻는다. 자신은 이 턴이 끝날 때까지 〈이거 좀 봐!〉를 발동할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-053", //ID
+		"img/card/BT09-053.png", //SRC
+		"무지 캡모자", //NAME
+		"アイテム", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"ディフェンダー", //KEYWORD
+		"", //JP_TRIGGER
+		"【装備条件：なし】<br><br>【ディフェンダー】이 방어가 끝날 때까지 파워+2000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-054", //ID
+		"img/card/BT09-054.png", //SRC
+		"서벌 금속 배지", //NAME
+		"アイテム", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"ガーディアン", //KEYWORD
+		"", //JP_TRIGGER
+		"【?EX를 가진 유닛】<br>【ガーディアン】**상쇄〈서벌 금속 배지〉**(인접한 레인에 있는 상대 유닛이 공격할 때 이 유닛이 장착한 〈서벌 금속 배지〉를 1장 골라 트래시하면 그 유닛의 공격을 방어한다).", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-055", //ID
+		"img/card/BT09-055.png", //SRC
+		"미카(수영복)", //NAME
+		"リーダー", //TYPE
+		"稲妻", //ELEMENT
+		"", //COST
+		"L", //RARE
+		"", //POWER
+		"", //HIT
+		"트리니티", //BELONG
+		"アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"－ 기본면<br><br>【誓約】자신의 덱에稲妻카드만 넣을 수 있다.<br>【覚醒】자신의 리더 레벨이 5 이상이라면 이 카드를 뒤집는다.<br><br>－ 각성면<br><br>【アクティブ：メイン】자신의 패를 1장 골라 트래시한다. 그러면 트래시 존에서 이 효과로 트래시한 카드와 카드명이 다르고【?커넥트】를 가진 카드를 1장 골라 그 카드가 가진【?커넥트】효과를 발동한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-056", //ID
+		"img/card/BT09-056.png", //SRC
+		"시미코", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"이펙트 / 트리니티 / 스페셜", //BELONG
+		"커넥트, 서포트", //KEYWORD
+		"", //JP_TRIGGER
+		"【?커넥트】**《스트라이커》** 이 카드를 아이템으로 취급하여 《스트라이커》를 가진 자신 유닛에 장착한다.<br>【?서포트】이 아이템을 장착한 유닛은「【パッシブ】이 유닛이 가진 모든【?ex】수치-1」을 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-057", //ID
+		"img/card/BT09-057.png", //SRC
+		"아이리", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"이펙트 / 트리니티 / 스페셜", //BELONG
+		"커넥트, 서포트", //KEYWORD
+		"", //JP_TRIGGER
+		"【?커넥트】**《스트라이커》** 이 카드를 아이템으로 취급하여 《스트라이커》를 가진 자신 유닛에 장착한다.<br>【?서포트】이 아이템을 장착한 유닛은「【アクティブ：アタック】자신의 트래시 존에서 코스트가 이 유닛이 장착한 아이템의 코스트의 합 이하이고【トリガー】를 가지지 않은 유닛 카드를 1장 골라 패에 넣는다. 그러면 이 유닛이 장착한 〈아이리〉를 1장 골라 트래시한다」를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-058", //ID
+		"img/card/BT09-058.png", //SRC
+		"코하루", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"이펙트 / 트리니티 / 스트라이커", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】자신의 트래시 존에서 《스페셜》을 가진 카드를 1장 골라 패에 넣는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-059", //ID
+		"img/card/BT09-059.png", //SRC
+		"하나에", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"이펙트 / 트리니티 / 스페셜", //BELONG
+		"커넥트, 서포트", //KEYWORD
+		"", //JP_TRIGGER
+		"【?커넥트】**《스트라이커》** 이 카드를 아이템으로 취급하여 《스트라이커》를 가진 자신 유닛에 장착한다.<br>【?서포트】이 아이템을 장착한 유닛은「【アクティブ：アタック】자신의 트래시 존에서 1코스트이고 〈하나에〉 이외의 《스페셜》을 가진 유닛 카드를 1장 골라 패에 넣는다」를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-060", //ID
+		"img/card/BT09-060.png", //SRC
+		"우이(수영복)", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"1", //COST
+		"R", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"이펙트 / 트리니티 / 스트라이커", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】자신의 패에서 아이템 카드를 1장 골라 대미지 존에 놓을 수 있다. 그러면 자신의 대미지 존에서 카드를 1장 골라 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-061", //ID
+		"img/card/BT09-061.png", //SRC
+		"마리", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"3500", //POWER
+		"1", //HIT
+		"이펙트 / 트리니티 / 스페셜", //BELONG
+		"커넥트, 서포트", //KEYWORD
+		"", //JP_TRIGGER
+		"【?커넥트】**《스트라이커》** 이 카드를 아이템으로 취급하여 《스트라이커》를 가진 자신 유닛에 장착한다.<br>【?서포트】이 아이템을 장착한 유닛은「【パッシブ】이 유닛이 상대의 효과로 트래시될 때 이 유닛이 장착한 〈마리〉를 1장 골라 트래시할 수 있다. 그러면 이 유닛은 트래시되지 않는다」를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-062", //ID
+		"img/card/BT09-062.png", //SRC
+		"요시미", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"3500", //POWER
+		"1", //HIT
+		"이펙트 / 트리니티 / 스페셜", //BELONG
+		"커넥트, 서포트", //KEYWORD
+		"", //JP_TRIGGER
+		"【?커넥트】**《스트라이커》** 이 카드를 아이템으로 취급하여 《스트라이커》를 가진 자신 유닛에 장착한다.<br>【?서포트】이 아이템을 장착한 유닛은「【アクティブ：アタック】자신의 덱 맨 위에서 카드를 3장 공개하고, 그중 유닛 카드를 1장 골라 패에 넣는다. 나머지는 모두 트래시한다」를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-063", //ID
+		"img/card/BT09-063.png", //SRC
+		"츠루기", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"이펙트 / 트리니티 / 스트라이커", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】자신의 턴 동안 자신의 대미지 존에 있는 아이템 카드 1장마다 파워+1000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-064", //ID
+		"img/card/BT09-064.png", //SRC
+		"세리나(크리스마스)", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"R", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"이펙트 / 트리니티 / 스트라이커", //BELONG
+		"EX", //KEYWORD
+		"", //JP_TRIGGER
+		"【?ex2】자신의 어택 페이즈가 시작할 때 이 어택 페이즈 동안 발동한【?ex】수치의 합이 자신의 리더 레벨 이하이고 그 차이가 2 이상이라면 이 효과를 발동할 수 있다. 필드에 있는 자신 유닛을 1장 골라, 이 턴이 끝날 때까지 자신의 대미지 존에 있는 아이템 카드 1장마다 파워+1000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-065", //ID
+		"img/card/BT09-065.png", //SRC
+		"세이아", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"R", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"이펙트 / 트리니티 / 스트라이커", //BELONG
+		"EX", //KEYWORD
+		"", //JP_TRIGGER
+		"【?ex2】자신의 어택 페이즈가 시작할 때 이 어택 페이즈 동안 발동한【?ex】수치의 합이 자신의 리더 레벨 이하이고 그 차이가 2 이상이라면 이 효과를 발동할 수 있다. 자신의 패에서 아이템 카드를 1장 골라 대미지 존에 놓는다. 그러면 자신의 덱 맨 위에서 카드를 3장 트래시하고 자신의 트래시 존에서【トリガー】를 가지지 않은 카드를 1장 골라 패에 넣는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-066", //ID
+		"img/card/BT09-066.png", //SRC
+		"이치카(수영복)", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"R", //RARE
+		"4500", //POWER
+		"1", //HIT
+		"이펙트 / 트리니티 / 스페셜", //BELONG
+		"커넥트, 서포트", //KEYWORD
+		"【トリガー】／이 카드를 트래시한다. 자신의 덱 맨 위에서 카드를 1장 공개하고 패에 넣는다. 그 카드가 《스페셜》을 가지고 있거나 아이템 카드라면 카드를 1장 드로우한다.", //JP_TRIGGER
+		"【?커넥트】**《스트라이커》** 이 카드를 아이템으로 취급하여 《스트라이커》를 가진 자신 유닛에 장착한다.<br>【?서포트】이 아이템을 장착한 유닛은「【アクティブ：アタック】이 유닛이 가진 다른【アクティブ：アタック】효과를 하나 골라 발동한다」를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-067", //ID
+		"img/card/BT09-067.png", //SRC
+		"하나코(수영복)", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"SR", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"이펙트 / 트리니티 / 스트라이커", //BELONG
+		"アクティブ, EX", //KEYWORD
+		"", //JP_TRIGGER
+		"【?ex3】자신의 어택 페이즈가 시작할 때 이 어택 페이즈 동안 발동한【?ex】수치의 합이 자신의 리더 레벨 이하이고 그 차이가 3 이상이라면 이 효과를 발동할 수 있다. 자신의 트래시 존에서 《스페셜》을 가진 카드를 1장 골라 패에 넣는다.<br>【アクティブ：アタック】이 유닛이 《스페셜》을 가진 아이템을 장착하고 있다면 카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-068", //ID
+		"img/card/BT09-068.png", //SRC
+		"히후미", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"3500", //POWER
+		"1", //HIT
+		"이펙트 / 트리니티 / 스트라이커", //BELONG
+		"EX", //KEYWORD
+		"", //JP_TRIGGER
+		"【?ex1】자신의 어택 페이즈가 시작할 때 이 어택 페이즈 동안 발동한【?ex】수치의 합이 자신의 리더 레벨 이하이고 그 차이가 1 이상이라면 이 효과를 발동할 수 있다. 자신의 대미지 존에 있는 아이템 카드가 4장 이상이라면 필드에 있는 모든 자신 유닛은 이 턴이 끝날 때까지 파워+2000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-069", //ID
+		"img/card/BT09-069.png", //SRC
+		"사쿠라코(아이돌)", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"3", //COST
+		"R", //RARE
+		"3500", //POWER
+		"1", //HIT
+		"이펙트 / 트리니티 / 스트라이커", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】자신의 턴 동안 자신의 대미지 존에 있는 아이템 카드 1장마다 파워+1000.<br>【パッシブ】자신의 턴 동안 자신의 대미지 존을 벗어난 아이템 카드가 1장 이상이라면 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-070", //ID
+		"img/card/BT09-070.png", //SRC
+		"미네(아이돌)", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"3", //COST
+		"SR", //RARE
+		"1000", //POWER
+		"1", //HIT
+		"이펙트 / 트리니티 / 스트라이커", //BELONG
+		"パッシブ, アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】자신과 상대의 턴마다 1번씩, 자신의 대미지 존에 있는 아이템 카드가【トリガー】이외의 효과로 대미지 존을 벗어나면 카드를 1장 드로우한다.<br>【アクティブ：メイン】자신의 대미지 존에 있는 아이템 카드가 4장 이상이라면 카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-071", //ID
+		"img/card/BT09-071.png", //SRC
+		"아즈사", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"4000", //POWER
+		"1", //HIT
+		"이펙트 / 트리니티 / 스트라이커", //BELONG
+		"アクティブ, EX", //KEYWORD
+		"【トリガー】／이 카드를 트래시한다. 자신의 덱 맨 위에서 카드를 1장 공개하고 패에 넣는다. 그 카드가 《스페셜》을 가지고 있거나 아이템 카드라면 카드를 1장 드로우한다.", //JP_TRIGGER
+		"【?ex4】이 턴이 끝날 때까지【アタッカー】**관통[X: 이 유닛이 장착한 《스페셜》을 가진 아이템의 수]**를 얻는다.<br>【アクティブ：アタック】이 유닛이 《스페셜》을 가진 아이템을 장착하고 있다면 이 턴이 끝날 때까지 파워+2000, 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-072", //ID
+		"img/card/BT09-072.png", //SRC
+		"미카(수영복)", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"4", //COST
+		"UR", //RARE
+		"5000", //POWER
+		"2", //HIT
+		"이펙트 / 트리니티 / 스트라이커", //BELONG
+		"アクティブ, EX", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【?ex4】자신의 트래시 존에서【?커넥트】를 가진 카드를 1장 골라 그 카드가 가진【?커넥트】효과를 발동하여 이 유닛에 장착한다.<br>【アクティブ：アタック】자신의 패를 1장 골라 트래시한다. 그러면 코스트가 이 유닛이 장착한 《스페셜》을 가진 아이템의 코스트의 합 이하인 상대 유닛을 필드에서 1장 고른다. 그 유닛은 이 턴이 끝날 때까지 공격을 방어할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-073", //ID
+		"img/card/BT09-073.png", //SRC
+		"하스미(수영복)", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"5", //COST
+		"SR", //RARE
+		"6500", //POWER
+		"2", //HIT
+		"이펙트 / 트리니티 / 스트라이커", //BELONG
+		"アクティブ, EX", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【?ex3】자신의 대미지 존에 있는 아이템 카드가 4장 이상이라면 그중 1장을 골라 사이즈를 무시하고 장착한다. 자신은 이 턴이 끝날 때까지【?ex】효과를 발동할 수 없다.【アクティブ：アタック】<br>이 턴 동안 이 유닛이 효과로 장착한 아이템 카드가 1장 이상이라면 이 유닛이 장착한 아이템 카드를 모두 트래시한다. 이 효과로 트래시한 카드가 2장 이상이라면 상대에게 1대미지를 준다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-074", //ID
+		"img/card/BT09-074.png", //SRC
+		"갭 모에 아이돌", //NAME
+		"スキル", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는 아이템을 장착한 자신 유닛을 1장 고른다. 그 유닛이 가진 수치가 2 이하인【?ex】효과를 하나 골라, 그 효과의【?ex】수치가 이 턴이 끝날 때까지 0이 된다. 자신의 대미지 존에 있는 아이템 카드가 4장 이상이라면 카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-075", //ID
+		"img/card/BT09-075.png", //SRC
+		"치료시간이에요~", //NAME
+		"スキル", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"자신의 트래시 존에서【?커넥트】를 가지고【トリガー】를 가지지 않은 2코스트 이하인 카드를 1장 골라 그 카드가 가진【?커넥트】효과를 발동한다. 자신은 이 턴이 끝날 때까지 〈치료시간이에요~〉를 발동할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-076", //ID
+		"img/card/BT09-076.png", //SRC
+		"한여름의 진실함", //NAME
+		"スキル", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"R", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는 《스페셜》을 가진 아이템을 장착한 자신 유닛을 1장 골라 트래시한다. 그러면 그 유닛이 장착한 아이템의 수만큼 카드를 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-077", //ID
+		"img/card/BT09-077.png", //SRC
+		"팬들의 성원", //NAME
+		"スキル", //TYPE
+		"稲妻", //ELEMENT
+		"1", //COST
+		"UR", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"자신의 트래시 존이나 패에서 아이템 카드를 2장까지 골라 대미지 존에 놓는다. 그러면 이 효과로 대미지 존에 놓은 카드의 수만큼 대미지 존에서 카드를 골라 트래시한다. 자신은 이 턴이 끝날 때까지 〈팬들의 성원〉을 발동할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-078", //ID
+		"img/card/BT09-078.png", //SRC
+		"발열팩", //NAME
+		"アイテム", //TYPE
+		"稲妻", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"【装備条件：なし】<br><br>파워+1500.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-079", //ID
+		"img/card/BT09-079.png", //SRC
+		"어그 부츠", //NAME
+		"アイテム", //TYPE
+		"稲妻", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【装備条件：なし】<br><br>【パッシブ】이 턴 동안【トリガー】이외의 효과로 자신의 대미지 존을 벗어난 카드가 1장 이상이라면【アタッカー】**관통[1]**(이 유닛이 공격하여 상대 유닛을 전투로 트래시했다면 상대에게 1대미지를 준다)을 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-080", //ID
+		"img/card/BT09-080.png", //SRC
+		"가죽 손목 시계", //NAME
+		"アイテム", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"アタッカー", //KEYWORD
+		"", //JP_TRIGGER
+		"【装備条件：なし】<br><br>【アタッカー】**듀얼리스트**(이 유닛의 조우 유닛은 가능하다면 반드시 방어해야 한다).", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"BT09-081", //ID
+		"img/card/BT09-081.png", //SRC
+		"방수 스포츠백", //NAME
+		"アイテム", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"エグジット", //KEYWORD
+		"", //JP_TRIGGER
+		"【装備条件：なし】<br><br>【エグジット】상대의 효과로 트래시됐다면 자신의 대미지 존에서 아이템 카드를 1장 골라 트래시할 수 있다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 부스터 팩 BT09" //PRODUCT
+		],
+	[
+		"SB02-001", //ID
+		"img/card/SB02-001.png", //SRC
+		"악역 영애 아드리아나", //NAME
+		"リーダー", //TYPE
+		"炎", //ELEMENT
+		"", //COST
+		"L", //RARE
+		"", //POWER
+		"", //HIT
+		"실험체", //BELONG
+		"アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"－ 기본면<br><br>【誓約】자신의 덱에炎카드를 넣어야 한다.炎이외의 카드는 모두 같은 속성이어야 한다.<br>【覚醒】자신의 리더 레벨이 5 이상이라면 이 카드를 뒤집는다. 자신의 필드에炎이외의 카드가 있다면 상대는 카드를 1장 드로우할 수 있다.<br><br>－ 각성면<br><br>【アクティブ：メイン】자신의 패를 1장에서 3장까지 골라 트래시한다. 자신의 패가 2장 이하라면 히트가 이 효과로 트래시한 카드의 수 이하이고【?크레딧】을 가지고【トリガー】를 가지지 않은 유닛 카드를 자신의 트래시 존에서 1장 골라 패에 넣을 수 있다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-002", //ID
+		"img/card/SB02-002.png", //SRC
+		"안전 교관 에스텔", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"1", //COST
+		"SR", //RARE
+		"1500", //POWER
+		"1", //HIT
+		"이펙트 / 아카데미", //BELONG
+		"エグジット, ミックス", //KEYWORD
+		"", //JP_TRIGGER
+		"【ミックス】【エグジット】자신의 필드에炎이외의 카드가 있다면 필드에 있는 상대 유닛을 1장 골라, 이 턴이 끝날 때까지 파워-2000. 이 효과로 그 유닛을 트래시했다면 카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-003", //ID
+		"img/card/SB02-003.png", //SRC
+		"파이널 랩 로지", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"3", //COST
+		"SR", //RARE
+		"8000", //POWER
+		"1", //HIT
+		"이펙트 / 실험체", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】자신의 패 1장마다 파워-1000. 이 유닛의 파워가 8000 이상이라면【アタッカー】**관통[1]**을 얻고 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-004", //ID
+		"img/card/SB02-004.png", //SRC
+		"포디엄 피니시 블레어", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"3", //COST
+		"UR", //RARE
+		"3500", //POWER
+		"1", //HIT
+		"이펙트 / 실험체", //BELONG
+		"アタッカー, 크레딧", //KEYWORD
+		"", //JP_TRIGGER
+		"【?크레딧: 1】이 유닛이 배치되면 카드를 1장 드로우한다. 이 유닛이 트래시되면 자신의 패를 1장 골라 트래시한다.<br>【アタッカー】자신의 패를 2장까지 골라 트래시할 수 있다. 자신의 패 장수에 따라 이 공격이 끝날 때까지 아래 효과를 모두 얻는다.<br>・2장 이하: 파워+3500.<br>・1장 이하: 히트+1.<br>・0장: **관통[1]**.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-005", //ID
+		"img/card/SB02-005.png", //SRC
+		"코렐라인", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"4", //COST
+		"UR", //RARE
+		"4000", //POWER
+		"2", //HIT
+		"이펙트 / 실험체", //BELONG
+		"アタッカー, 크레딧", //KEYWORD
+		"", //JP_TRIGGER
+		"【?크레딧: 1】이 유닛이 배치되면 카드를 1장 드로우한다. 이 유닛이 트래시되면 자신의 패를 1장 골라 트래시한다.<br>【アタッカー】자신의 패를 3장까지 골라 트래시할 수 있다. 그러면 트래시한 패 1장마다 아래 효과 중 1종류씩을 골라 이 공격이 끝날 때까지 얻는다.<br>・** 듀얼리스트**.<br>・ **관통[1]**.<br>・ 파워+4000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-006", //ID
+		"img/card/SB02-006.png", //SRC
+		"악역 영애 아드리아나", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"5", //COST
+		"UR", //RARE
+		"4000", //POWER
+		"2", //HIT
+		"이펙트 / 실험체", //BELONG
+		"アタッカー, パッシブ, ミックス", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【ミックス】【パッシブ】자신의 필드에炎이외의 카드가 있다면 자신의【?크레딧】효과로 패를 트래시할 때 그 장수를 1장 늘리거나 줄일 수 있다.<br>【アタッカー】자신의 패를 1장 골라 트래시할 수 있다. 자신과 상대의 패 장수가 다르다면 이 턴이 끝날 때까지 그 차이 1장마다 조우 유닛의 파워-1000. 이 효과는 자신의 패가 0장이라면 1번만 더 처리할 수 있다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-007", //ID
+		"img/card/SB02-007.png", //SRC
+		"아스트라 버스트!", //NAME
+		"スキル", //TYPE
+		"炎", //ELEMENT
+		"2", //COST
+		"SR", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"자신의 트래시 존에서【トリガー】를 가지지 않은 카드를 2장 골라 덱 맨 아래에 원하는 순서대로 놓는다. 그러면 필드에 있는 상대 유닛을 1장 골라, 이 턴이 끝날 때까지 파워-2000. 자신의 필드에炎이외의 카드가 있다면 추가로 카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-008", //ID
+		"img/card/SB02-008.png", //SRC
+		"위도우 메이커", //NAME
+		"アイテム", //TYPE
+		"炎", //ELEMENT
+		"1", //COST
+		"SR", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"アタッカー", //KEYWORD
+		"", //JP_TRIGGER
+		"【装備条件：なし】<br><br>【アタッカー】자신의 덱 맨 위에서 카드를 1장 공개하고 패에 넣거나 트래시할 수 있다. 이 효과로 스킬 카드 이외의 카드를 패에 넣었다면 이 유닛이 장착한 〈위도우 메이커〉를 1장 골라 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-009", //ID
+		"img/card/SB02-009.png", //SRC
+		"전학생 샬럿", //NAME
+		"リーダー", //TYPE
+		"大地", //ELEMENT
+		"", //COST
+		"L", //RARE
+		"", //POWER
+		"", //HIT
+		"학교", //BELONG
+		"アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"－ 기본면<br><br>【誓約】자신의 덱에大地카드를 넣어야 한다.大地이외의 카드는 모두 같은 속성이어야 한다.<br>【覚醒】자신의 리더 레벨이 6 이상이라면 이 카드를 뒤집는다. 자신의 필드에大地이외의 카드가 있다면 상대는 카드를 1장 드로우할 수 있다.<br><br>－ 각성면<br><br>【アクティブ：アタック】필드에 있는【トリガー】를 가지지 않고 3코스트 이하인 자신 유닛을 1장 골라, 상대의 턴이 끝날 때까지 히트+1. 필드에 있는 3코스트 이하인 자신 유닛이 3장 이상이라면 추가로 상대의 턴이 끝날 때까지 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-010", //ID
+		"img/card/SB02-010.png", //SRC
+		"선생님 캐시", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"1", //COST
+		"SR", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"이펙트 / 학교", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】이 유닛의 히트에 따라 아래 효과를 모두 얻는다.<br>・2 이상: 파워+3000.<br>・3 이상:【アタッカー】필드에 있는 다른 자신 유닛을 1장 골라, 상대의 턴이 끝날 때까지 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-011", //ID
+		"img/card/SB02-011.png", //SRC
+		"암향소영 츠바메", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"2", //COST
+		"UR", //RARE
+		"3500", //POWER
+		"1", //HIT
+		"이펙트 / 마츠리", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】이 유닛의 히트에 따라 아래 효과를 모두 얻는다.<br>・2 이상: 파워+3000.<br>・3 이상:【アタッカー】자신의 덱 맨 위에서 카드를 3장 공개하고, 그중 1장을 골라 패에 넣는다. 나머지는 모두 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-012", //ID
+		"img/card/SB02-012.png", //SRC
+		"현묵청화 슈린", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"3", //COST
+		"SR", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"이펙트 / 실험체", //BELONG
+		"エントリー, アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】이 유닛은 이 턴이 끝날 때까지 공격할 수 없다.<br>【アクティブ：アタック】필드에 있는 3코스트 이하인 다른 자신 유닛을 1장 골라, 이 턴이 끝날 때까지 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-013", //ID
+		"img/card/SB02-013.png", //SRC
+		"당신과 나의 네코마츠리 이렘", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"3", //COST
+		"UR", //RARE
+		"3500", //POWER
+		"1", //HIT
+		"이펙트 / 마츠리", //BELONG
+		"エントリー, ミックス", //KEYWORD
+		"【トリガー】／이 카드를 트래시할 수 있다. 그렇지 않으면 자신의 리더 레벨+1.", //JP_TRIGGER
+		"【ミックス】【エントリー】자신의 필드에大地이외의 카드가 있다면 자신의 덱 맨 위에서 카드를 4장 공개하고, 그중 1장을 골라 패에 넣는다. 나머지는 모두 트래시한다. 이 효과로 아이템 카드를 트래시했다면 자신의 리더 레벨+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-014", //ID
+		"img/card/SB02-014.png", //SRC
+		"전학생 샬럿", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"3", //COST
+		"UR", //RARE
+		"4500", //POWER
+		"1", //HIT
+		"이펙트 / 학교", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】이 유닛의 히트에 따라 아래 효과를 모두 얻는다.<br>・2 이상: 파워+3000.<br>・3 이상:【ミックス】【アタッカー】자신의 필드에大地이외의 카드가 있다면 조우 유닛의 히트-1만큼 자신의 패를 골라 트래시할 수 있다. 그러면 이 공격이 끝날 때까지 **관통[X: 조우 유닛의 히트]**를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-015", //ID
+		"img/card/SB02-015.png", //SRC
+		"이 몸의 시간이로구나.", //NAME
+		"スキル", //TYPE
+		"大地", //ELEMENT
+		"4", //COST
+		"SR", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"자신의 패에서 3코스트 이하인 유닛 카드를 2장까지 골라 비어 있는 자신의 유닛 존에 사이즈를 무시하고 배치한다. 자신의 필드에大地이외의 카드가 있고 이 효과로 배치한 유닛이 2장 이상이라면 카드를 1장 드로우하고, 상대의 턴이 끝날 때까지 이 효과로 배치한 모든 유닛의 파워+2000, 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-016", //ID
+		"img/card/SB02-016.png", //SRC
+		"피스브링어", //NAME
+		"アイテム", //TYPE
+		"大地", //ELEMENT
+		"2", //COST
+		"SR", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"アタッカー", //KEYWORD
+		"", //JP_TRIGGER
+		"【装備条件：なし】<br><br>파워+1000.<br>【アタッカー】이 유닛의 히트가 상대의 턴이 끝날 때까지 2가 된다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-017", //ID
+		"img/card/SB02-017.png", //SRC
+		"노블 에이스 바니 헤이즈", //NAME
+		"リーダー", //TYPE
+		"嵐", //ELEMENT
+		"", //COST
+		"L", //RARE
+		"", //POWER
+		"", //HIT
+		"로얄", //BELONG
+		"アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"－ 기본면<br><br>【誓約】자신의 덱에嵐카드를 넣어야 한다.嵐이외의 카드는 모두 같은 속성이어야 한다.<br>【覚醒】자신의 리더 레벨이 5 이상이라면 이 카드를 뒤집는다. 자신의 필드에嵐이외의 카드가 있다면 상대는 카드를 1장 드로우할 수 있다.<br><br>－ 각성면<br><br>【アクティブ：メイン】자신의 덱 맨 위에서 카드를 3장 트래시한다. 그러면 자신의 트래시 존에서【トリガー】를 가지지 않은 카드를 1장 골라 덱 맨 아래에 놓는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-018", //ID
+		"img/card/SB02-018.png", //SRC
+		"글루미 바니 키아라", //NAME
+		"ユニット", //TYPE
+		"嵐", //ELEMENT
+		"1", //COST
+		"SR", //RARE
+		"1500", //POWER
+		"1", //HIT
+		"이펙트 / 로얄", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】자신의 덱 맨 위에서 카드를 3장 트래시할 수 있다. 그러면 자신의 트래시 존에서【トリガー】를 가지지 않은 카드를 1장에서 3장까지 골라 덱 맨 아래에 원하는 순서대로 놓는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-019", //ID
+		"img/card/SB02-019.png", //SRC
+		"고스트헌터 히스이", //NAME
+		"ユニット", //TYPE
+		"嵐", //ELEMENT
+		"1", //COST
+		"UR", //RARE
+		"1500", //POWER
+		"1", //HIT
+		"이펙트 / 고스트헌터", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】코스트가 이 턴 동안 자신의 덱 맨 아래에 놓인 카드의 수 이하이고 〈고스트헌터 히스이〉 이외의【トリガー】를 가지지 않은 카드를 자신의 트래시 존에서 1장 골라 패에 넣는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-020", //ID
+		"img/card/SB02-020.png", //SRC
+		"아 라 모드 바니 마이", //NAME
+		"ユニット", //TYPE
+		"嵐", //ELEMENT
+		"2", //COST
+		"SR", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"이펙트 / 로얄", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】자신의 트래시 존에서【トリガー】를 가지지 않은 카드를 2장 골라 덱 맨 아래에 원하는 순서대로 놓는다. 그러면 카드를 1장 드로우한다. 이 턴 동안 자신의 덱 맨 아래에 놓인 카드가 3장 이상이라면 추가로 카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-021", //ID
+		"img/card/SB02-021.png", //SRC
+		"럭키 히어로 바니 유스티나", //NAME
+		"ユニット", //TYPE
+		"嵐", //ELEMENT
+		"4", //COST
+		"UR", //RARE
+		"4500", //POWER
+		"2", //HIT
+		"이펙트 / 로얄", //BELONG
+		"アクティブ, ミックス", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【ミックス】【アクティブ：アタック】자신의 필드에嵐이외의 카드가 있고 조우 유닛의 코스트가 이 턴 동안 자신의 덱 맨 아래에 놓인 카드의 수 이하라면 조우 유닛을 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-022", //ID
+		"img/card/SB02-022.png", //SRC
+		"노블 에이스 바니 헤이즈", //NAME
+		"ユニット", //TYPE
+		"嵐", //ELEMENT
+		"7", //COST
+		"UR", //RARE
+		"5500", //POWER
+		"3", //HIT
+		"이펙트 / 로얄", //BELONG
+		"エントリー, アクティブ, ミックス", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【エントリー】자신의 덱 맨 위에서 카드를 2장 트래시할 수 있다. 그러면 자신의 트래시 존에서【トリガー】를 가지지 않은 카드를 1장이나 2장 골라 덱 맨 아래에 원하는 순서대로 놓는다.<br>【ミックス】【アクティブ：アタック】자신의 필드에嵐이외의 카드가 있다면 코스트가 이 턴 동안 자신의 덱 맨 아래에 놓인 카드의 수 이하인 상대 유닛을 필드에서 1장 골라 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-023", //ID
+		"img/card/SB02-023.png", //SRC
+		"로얄 스트레이트 플러시", //NAME
+		"スキル", //TYPE
+		"嵐", //ELEMENT
+		"3", //COST
+		"SR", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"자신의 트래시 존에서【トリガー】를 가지지 않은 카드를 3장 골라 덱 맨 아래에 원하는 순서대로 놓는다. 그러면 카드를 3장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-024", //ID
+		"img/card/SB02-024.png", //SRC
+		"헬파이어", //NAME
+		"アイテム", //TYPE
+		"嵐", //ELEMENT
+		"1", //COST
+		"SR", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【装備条件：なし】<br><br>【アクティブ：メイン】자신의 덱 맨 위에서 카드를 2장 트래시한다. 그러면 자신의 트래시 존에서【トリガー】를 가지지 않은 카드를 2장 골라 덱 맨 아래에 원하는 순서대로 놓는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-025", //ID
+		"img/card/SB02-025.png", //SRC
+		"스파클링 트윈즈 데비&마를렌", //NAME
+		"リーダー", //TYPE
+		"波濤", //ELEMENT
+		"", //COST
+		"L", //RARE
+		"", //POWER
+		"", //HIT
+		"선셋", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"－ 기본면<br><br>【誓約】자신의 덱에波濤카드를 넣어야 한다.波濤이외의 카드는 모두 같은 속성이어야 한다.<br>【覚醒】자신의 리더 레벨이 4 이상이라면 이 카드를 뒤집는다. 자신의 필드에波濤이외의 카드가 있다면 상대는 카드를 1장 드로우할 수 있다.<br><br>－ 각성면<br><br>【パッシブ】자신의 패 제한 장수+3.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-026", //ID
+		"img/card/SB02-026.png", //SRC
+		"프라이빗 썸머 헤이즈", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"SR", //RARE
+		"1500", //POWER
+		"1", //HIT
+		"이펙트 / 바캉스", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】필드에 있는 다른 자신 유닛을 1장 고른다. 그 유닛은 상대의 턴이 끝날 때까지「【パッシブ】자신의 패 1장마다 파워+500. 패가 8장 이상이라면 추가로 히트+1」을 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-027", //ID
+		"img/card/SB02-027.png", //SRC
+		"썸머 파티 매지션 엠마", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"3", //COST
+		"SR", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"이펙트 / 바캉스", //BELONG
+		"エグジット, パッシブ, ミックス", //KEYWORD
+		"", //JP_TRIGGER
+		"【ミックス】【パッシブ】자신의 필드에波濤이외의 카드가 있다면 상대의 공격 선언 스텝이 끝날 때 이 유닛을 주인의 덱 맨 아래에 놓을 수 있다. 그러면 이번 공격을 종료한다.<br>【ミックス】【エグジット】자신의 필드에波濤이외의 카드가 있다면 코스트가 자신의 리더 레벨 이하이고【エスケープ】를 가진 유닛 카드를 자신의 트래시 존에서 1장 골라 비어 있는 자신의 유닛 존에 사이즈를 무시하고 배치할 수 있다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-028", //ID
+		"img/card/SB02-028.png", //SRC
+		"한여름의 추억 이바", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"4", //COST
+		"UR", //RARE
+		"2000", //POWER
+		"2", //HIT
+		"이펙트 / 선셋", //BELONG
+		"パッシブ, ミックス", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【パッシブ】자신의 패 1장마다 파워+1000. 패가 8장 이상이라면 추가로 히트+1.<br>【ミックス】【パッシブ】자신의 필드에波濤이외의 카드가 있고 자신의 어택 페이즈가 시작할 때 자신의 패가 7장 이하라면 카드를 1장 드로우한다.<br>【ミックス】【パッシブ】자신의 필드에波濤이외의 카드가 있고 자신의 패가 8장 이상이라면 전투나 효과로 트래시될 때 자신의 패를 2장 골라 트래시할 수 있다. 그러면 이 유닛을 주인의 패로 되돌린다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-029", //ID
+		"img/card/SB02-029.png", //SRC
+		"해변가 수아", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"4", //COST
+		"UR", //RARE
+		"5000", //POWER
+		"2", //HIT
+		"이펙트 / 썸머", //BELONG
+		"パッシブ, ミックス, エスケープ", //KEYWORD
+		"", //JP_TRIGGER
+		"【ミックス】【パッシブ】자신의 필드에波濤이외의 카드가 있다면 필드에 있는【エスケープ】를 가진 다른 모든 자신 유닛의 히트+1.<br>【エスケープ】자신의 메인 페이즈가 시작할 때 이 유닛을 주인의 덱 맨 아래에 놓는다. 자신의 트래시 존이나 패에서 코스트가 자신의 리더 레벨 이하이고【エスケープ】를 가진 유닛 카드를 1장 골라 비어 있는 자신의 유닛 존에 사이즈를 무시하고 배치한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-030", //ID
+		"img/card/SB02-030.png", //SRC
+		"스파클링 트윈즈 데비&마를렌", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"5", //COST
+		"UR", //RARE
+		"5000", //POWER
+		"2", //HIT
+		"이펙트 / 선셋", //BELONG
+		"アクティブ, ミックス", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【ミックス】【アクティブ：メイン】필드에 있는 〈스파클링 트윈즈 데비&amp;마를렌〉 이외의【エスケープ】를 가진 자신 유닛을 1장 고른다. 그 유닛이 가진【エスケープ】효과를 하나 골라 발동한다.<br>【アクティブ：メイン】이 턴 동안 필드에서 자신의 덱 맨 아래에 놓인 유닛이 2장 이상이라면 인접한 레인에 있는 4코스트 이상인 상대 유닛을 1장 골라 그 유닛과 그 유닛이 장착한 아이템을 모두 주인의 패로 되돌릴 수 있다. 추가로 코스트가 자신의 리더 레벨 이하이고 이 유닛과 카드명이 다른波濤유닛 카드를 패에서 1장 골라 비어 있는 자신의 유닛 존에 사이즈를 무시하고 배치할 수 있다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-031", //ID
+		"img/card/SB02-031.png", //SRC
+		"바다에 관한 이야기", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"SR", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는【エスケープ】를 가진 자신 유닛의 수만큼 카드를 드로우한다. 이 효과로 드로우한 카드가 2장 이상이라면 필드에 있는【エスケープ】를 가진 자신 유닛을 1장 골라, 그 유닛이 가진【エスケープ】효과를 하나 골라 발동할 수 있다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-032", //ID
+		"img/card/SB02-032.png", //SRC
+		"흑련비표", //NAME
+		"アイテム", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"SR", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"パッシブ, アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【装備条件：원래 히트가 2인 유닛】<br><br>【アクティブ：アタック】이 유닛은 이 턴이 끝날 때까지 0코스트가 된다.<br>【パッシブ】자신의 턴이 끝날 때, 이 턴 동안 이 유닛이 공격했고 조우 유닛이 이 유닛의 공격을 한번도 방어하지 않았다면 조우 유닛은 상대의 턴이 끝날 때까지 공격할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-033", //ID
+		"img/card/SB02-033.png", //SRC
+		"장난꾸러기 곰돌이 메이드 레니", //NAME
+		"リーダー", //TYPE
+		"稲妻", //ELEMENT
+		"", //COST
+		"L", //RARE
+		"", //POWER
+		"", //HIT
+		"메이드", //BELONG
+		"アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"－ 기본면<br><br>【誓約】자신의 덱에稲妻카드를 넣어야 한다.稲妻이외의 카드는 모두 같은 속성이어야 한다.<br>【覚醒】자신의 리더 레벨이 5 이상이라면 이 카드를 뒤집는다. 자신의 필드에稲妻이외의 카드가 있다면 상대는 카드를 1장 드로우할 수 있다.<br><br>－ 각성면<br><br>【アクティブ：メイン】필드에 아이템을 장착한 자신 유닛이 있다면 자신의 패에서【トリガー】를 가지지 않은 카드를 1장 골라 대미지 존에 놓는다. 그러면 자신의 대미지 존에서 이 효과로 대미지 존에 놓은 카드와 카드명이 다른 카드를 1장 골라 패에 넣는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-034", //ID
+		"img/card/SB02-034.png", //SRC
+		"살금살금 땨람쥐 메이드 띠아", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"1", //COST
+		"UR", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"이펙트 / 메이드", //BELONG
+		"エントリー, ミックス", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【ミックス】【エントリー】자신의 필드에稲妻이외의 카드가 있다면 자신의 대미지 존에서 아이템 카드를 2장까지 골라 필드에 있는 다른 자신 유닛 1장에 사이즈를 무시하고 장착한다. 그러면 이 효과로 장착한 아이템의 수만큼 자신의 트래시 존이나 패에서【トリガー】를 가지지 않은 카드를 골라 대미지 존에 놓는다. 이 효과로 아이템을 장착한 유닛은 이 턴이 끝날 때까지 아이템을 장착할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-035", //ID
+		"img/card/SB02-035.png", //SRC
+		"실수투성이 냥냥 메이드 혜진", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"SR", //RARE
+		"1000", //POWER
+		"1", //HIT
+		"이펙트 / 메이드", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】자신의 트래시 존에서 카드명이 다른 아이템 카드를 2장까지 골라 필드에 있는【アームド】를 가진 자신 유닛 1장에 사이즈를 무시하고 장착한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-036", //ID
+		"img/card/SB02-036.png", //SRC
+		"꾸벅꾸벅 아기 새 메이드 바냐", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"3", //COST
+		"SR", //RARE
+		"3500", //POWER
+		"1", //HIT
+		"이펙트 / 메이드", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】필드에 있는 3코스트 이상인 상대 유닛을 1장 고른다. 그 유닛의 코스트만큼 자신의 트래시 존에서 아이템 카드를 골라 자신의 덱 맨 아래에 원하는 순서대로 놓을 수 있다. 그러면 그 유닛을 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-037", //ID
+		"img/card/SB02-037.png", //SRC
+		"사관후보생 나딘", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"3", //COST
+		"UR", //RARE
+		"1000", //POWER
+		"1", //HIT
+		"이펙트 / 사관후보생", //BELONG
+		"エントリー, アームド, ミックス", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】자신의 패를 1장 골라 트래시할 수 있다. 그러면 자신의 트래시 존에서 이 효과로 트래시한 카드 이외의 1코스트 이하인 아이템 카드를 1장 골라 장착한다.<br>【ミックス】【アームド】자신의 필드에稲妻이외의 카드가 있다면 이 유닛이 장착한 아이템 1장마다 파워+2000. 필드에 있는【アームド】를 가지고 아이템을 장착한 모든 자신 유닛의 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-038", //ID
+		"img/card/SB02-038.png", //SRC
+		"장난꾸러기 곰돌이 메이드 레니", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"4", //COST
+		"UR", //RARE
+		"3000", //POWER
+		"2", //HIT
+		"이펙트 / 메이드", //BELONG
+		"アクティブ, アームド, ミックス", //KEYWORD
+		"", //JP_TRIGGER
+		"【ミックス】【アームド】【アクティブ：メイン】자신의 필드에稲妻이외의 카드가 있고 조우 유닛의 코스트가 자신의 대미지 존에 있는 아이템 카드의 코스트 합보다 낮다면 조우 유닛을 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-039", //ID
+		"img/card/SB02-039.png", //SRC
+		"준비됐어? 그럼 가자.", //NAME
+		"スキル", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"SR", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"자신의 대미지 존에서 아이템 카드를 원하는 수만큼 골라 트래시한다. 그러면 이 효과로 트래시한 카드의 수만큼 자신의 트래시 존에서【トリガー】를 가지지 않은 카드를 골라 대미지 존에 놓는다. 자신 필드에稲妻이외의 카드가 있다면 이 스킬을 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB02-040", //ID
+		"img/card/SB02-040.png", //SRC
+		"하이 눈", //NAME
+		"アイテム", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"SR", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【装備条件：なし】<br><br>【アクティブ：メイン】자신의 대미지 존에서 〈하이 눈〉 이외의 아이템 카드를 1장 골라 이 유닛에 사이즈를 무시하고 장착한다. 그러면 이 유닛이 장착한 〈하이 눈〉을 1장 골라 대미지 존에 놓는다. 이 유닛은 이 턴이 끝날 때까지 아이템을 장착할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"이터널 리턴 니벨아레나 스페셜 부스터 팩 2026 SB02" //PRODUCT
+		],
+	[
+		"SB03-001", //ID
+		"img/card/SB03-001.png", //SRC
+		"나른한 꿈결 블레이드", //NAME
+		"リーダー", //TYPE
+		"炎", //ELEMENT
+		"", //COST
+		"L", //RARE
+		"", //POWER
+		"", //HIT
+		"리안 공국", //BELONG
+		"アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"－ 기본면<br><br>【誓約】자신의 덱에炎카드만 넣을 수 있다.<br>【覚醒】자신의 리더 레벨이 4 이상이라면 이 카드를 뒤집는다.<br><br>－ 각성면<br><br>【アクティブ：メイン】자신의 패에서 4코스트인 카드를 1장 골라 트래시한다. 그러면 카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-002", //ID
+		"img/card/SB03-002.png", //SRC
+		"서투른 늑대 티르", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"1", //COST
+		"SR", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"이펙트 / 동화 세계", //BELONG
+		"アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【アクティブ：メイン】자신의 패에서 4코스트인 카드를 1장 골라 트래시한다. 그러면 카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-003", //ID
+		"img/card/SB03-003.png", //SRC
+		"영원한 마스코트 유리", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"1", //COST
+		"SR", //RARE
+		"1000", //POWER
+		"1", //HIT
+		"이펙트 / E.Fairy", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】자신의 덱 맨 위에서 카드를 3장 공개하고, 그중 4코스트인 카드를 1장 골라 패에 넣는다. 나머지는 모두 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-004", //ID
+		"img/card/SB03-004.png", //SRC
+		"오션 뱅가드 루벤시아", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"1", //COST
+		"SR", //RARE
+		"500", //POWER
+		"1", //HIT
+		"이펙트 / 용병단 R팀", //BELONG
+		"パッシブ, アクティブ, 버프", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】이 유닛은 자신과 상대의 턴마다 1번씩만 공격할 수 있다.<br>【?버프: 2】【アクティブ：アタック】자신의 스킬 존에 있는 스킬이 2장 이상이라면 이 턴이 끝날 때까지 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-005", //ID
+		"img/card/SB03-005.png", //SRC
+		"나이브 레이디 엘리제", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"2", //COST
+		"SR", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"이펙트 / 선상 카지노 이벤트", //BELONG
+		"アタッカー", //KEYWORD
+		"", //JP_TRIGGER
+		"【アタッカー】**약탈[1]**(이 유닛이 공격하여 상대 유닛을 전투로 트래시했다면 카드를 1장 드로우한다).", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-006", //ID
+		"img/card/SB03-006.png", //SRC
+		"컴백 아이돌 유리", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"2", //COST
+		"SR", //RARE
+		"5000", //POWER
+		"1", //HIT
+		"이펙트 / E.Fairy", //BELONG
+		"エントリー, アタッカー, パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】이 유닛이 공격하거나 방어한 전투가 끝날 때 이 유닛을 트래시한다.<br>【エントリー】조우 유닛이 있다면 이 유닛으로 공격한다.<br>【アタッカー】**듀얼리스트**(이 유닛의 조우 유닛은 가능하다면 반드시 방어해야 한다).", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-007", //ID
+		"img/card/SB03-007.png", //SRC
+		"럭키 비키니 네브리스", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"2", //COST
+		"UR", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"이펙트 / 선상 카지노 이벤트", //BELONG
+		"アタッカー", //KEYWORD
+		"", //JP_TRIGGER
+		"【アタッカー】자신의 패에서 4코스트인 카드를 1장 골라 트래시할 수 있다. 그러면 이 턴이 끝날 때까지 조우 유닛의 파워-3000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-008", //ID
+		"img/card/SB03-008.png", //SRC
+		"메이드 비키니 루비아", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"3", //COST
+		"SR", //RARE
+		"4000", //POWER
+		"1", //HIT
+		"이펙트 / M.A.I.D", //BELONG
+		"アタッカー, 체인", //KEYWORD
+		"", //JP_TRIGGER
+		"【?체인: 2】【アタッカー】이 턴 동안 자신 유닛이 공격한 횟수가 2번 이상이고 이 유닛이 공격하여 상대 유닛을 전투로 트래시했다면 자신의 트래시 존에서【トリガー】를 가지지 않고 2코스트 이하인 유닛 카드를 1장 골라 패에 넣는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-009", //ID
+		"img/card/SB03-009.png", //SRC
+		"쾌락 추구자 리베르타", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"3", //COST
+		"UR", //RARE
+		"3500", //POWER
+		"1", //HIT
+		"이펙트 / 온천 관리인", //BELONG
+		"アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【アクティブ：メイン】카드를 1장 드로우한다. 그러면 자신의 패를 1장 골라 트래시한다. 이 효과로 4코스트인 카드를 트래시했다면 필드에 있는 자신 유닛을 1장 골라, 이 턴이 끝날 때까지【アタッカー】**약탈[1]**(이 유닛이 공격하여 상대 유닛을 전투로 트래시했다면 카드를 1장 드로우한다)을 얻고 파워+2000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-010", //ID
+		"img/card/SB03-010.png", //SRC
+		"계몽의 전령 다리안", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"4", //COST
+		"SR", //RARE
+		"7000", //POWER
+		"2", //HIT
+		"이펙트 / 레베리스", //BELONG
+		"エントリー, アタッカー, パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】이 유닛이 공격하거나 방어한 전투가 끝날 때 이 유닛을 트래시한다.<br>【エントリー】조우 유닛이 있다면 이 유닛으로 공격한다.<br>【アタッカー】**듀얼리스트**(이 유닛의 조우 유닛은 가능하다면 반드시 방어해야 한다).", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-011", //ID
+		"img/card/SB03-011.png", //SRC
+		"물놀이 수호자 제니스", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"4", //COST
+		"UR", //RARE
+		"3000", //POWER
+		"2", //HIT
+		"이펙트 / 워터파크의 안전요원", //BELONG
+		"エントリー, パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】자신의 트래시 존에 있는 4코스트인 카드가 4종류 이상이라면 파워+2000.<br>【エントリー】카드를 1장 드로우한다. 그러면 자신의 패를 1장 골라 트래시한다. 이 효과로 4코스트인 카드를 트래시했다면 이 턴이 끝날 때까지 조우 유닛의 파워-4000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-012", //ID
+		"img/card/SB03-012.png", //SRC
+		"미라클 로즈 리베르타", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"4", //COST
+		"UR", //RARE
+		"4000", //POWER
+		"2", //HIT
+		"이펙트 / 미라클☆트윙클 컴퍼니", //BELONG
+		"アクティブ, 버프", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【?버프: 1】【アクティブ：メイン】자신의 스킬 존에 있는 스킬이 1장 이상이고 자신의 트래시 존에 있는 4코스트인 카드가 4종류 이상이라면 자신의 트래시 존에서【トリガー】를 가지지 않고 4코스트인 스킬 카드를 1장 골라 효과를 발동할 수 있다. 그러면 그 카드를 덱 맨 아래에 놓는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-013", //ID
+		"img/card/SB03-013.png", //SRC
+		"봉인된 욕망 아킬라", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"4", //COST
+		"UR", //RARE
+		"4500", //POWER
+		"2", //HIT
+		"이펙트 / 동화 세계", //BELONG
+		"エントリー, アクティブ, 버프", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【エントリー】이 턴이 끝날 때까지 상대는【ガーディアン】과【エグジット】효과를 발동할 수 없다.<br>【?버프: 1】【アクティブ：メイン】자신의 스킬 존에 있는 스킬이 1장 이상이라면 이 턴이 끝날 때까지【アタッカー】이 공격이 끝날 때까지 **돌파[X코스트 이하: 자신의 트래시 존에 있는 4코스트인 카드의 종류]**(X코스트 이하인 상대 유닛은 이 유닛의 공격을 방어할 수 없다)를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-014", //ID
+		"img/card/SB03-014.png", //SRC
+		"홍련 실비아", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"4", //COST
+		"UR", //RARE
+		"5000", //POWER
+		"2", //HIT
+		"이펙트 / 천하제일검", //BELONG
+		"アタッカー, アクティブ, 버프", //KEYWORD
+		"", //JP_TRIGGER
+		"【?버프: 1】【アクティブ：アタック】자신의 스킬 존에 있는 스킬이 1장 이상이라면 필드에 있는 자신 유닛을 1장 고른다. 그 유닛은 이 턴이 끝날 때까지 아래 효과 중 하나를 골라 얻는다.<br>・파워+2000.<br>・【アタッカー】카드를 1장 드로우한다.<br>【アタッカー】**듀얼리스트**(이 유닛의 조우 유닛은 가능하다면 반드시 방어해야 한다).", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-015", //ID
+		"img/card/SB03-015.png", //SRC
+		"워터파크의 여왕 빌헬미나", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"7", //COST
+		"UR", //RARE
+		"7500", //POWER
+		"3", //HIT
+		"이펙트 / 베이룬 초등학교", //BELONG
+		"アタッカー, 체인", //KEYWORD
+		"", //JP_TRIGGER
+		"【?체인: 3】【アタッカー】이 턴 동안 자신 유닛이 공격한 횟수가 3번 이상이고 조우 유닛이 4코스트 이하라면 조우 유닛을 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-016", //ID
+		"img/card/SB03-016.png", //SRC
+		"나른한 꿈결 블레이드", //NAME
+		"ユニット", //TYPE
+		"炎", //ELEMENT
+		"8", //COST
+		"UR", //RARE
+		"8000", //POWER
+		"3", //HIT
+		"이펙트 / 리안 공국", //BELONG
+		"エントリー, アクティブ, 버프", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【エントリー】필드에 있는 다른 자신 유닛을 1장 골라 트래시할 수 있다. 그러면 카드를 1장 드로우한다.<br>【?버프: 1】【アクティブ：メイン】자신의 스킬 존에 있는 스킬이 1장 이상이라면 이 턴이 끝날 때까지「【アタッカー】자신의 트래시 존에 있는 4코스트인 카드가 4종류 이상이라면 **관통[2]**를 얻는다. 6종류 이상이라면 추가로 **관통[3]**과 **듀얼리스트**를 얻는다」를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-017", //ID
+		"img/card/SB03-017.png", //SRC
+		"연화비검", //NAME
+		"スキル", //TYPE
+		"炎", //ELEMENT
+		"0", //COST
+		"SR", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"자신의 패에서【?버프】를 가진 유닛 카드를 1장 골라 트래시한다. 그러면 카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-018", //ID
+		"img/card/SB03-018.png", //SRC
+		"규정 위반입니다!", //NAME
+		"スキル", //TYPE
+		"炎", //ELEMENT
+		"4", //COST
+		"SR", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"【トリガー】／이 카드를 트래시한다. 자신의 트래시 존에서 코스트가 자신의 리더 레벨 이하인 스킬 카드를 1장 골라 패에 넣는다.", //JP_TRIGGER
+		"필드에 있는 자신 유닛을 1장 골라, 이 턴이 끝날 때까지【アタッカー】**관통[1]**,【アタッカー】**약탈[1]**,【アタッカー】**듀얼리스트**를 얻고 파워+2000. 자신의 트래시 존에 있는 4코스트인 카드가 4종류 이상이라면 대신【アタッカー】**관통[2]**,【アタッカー】**약탈[2]**,【アタッカー】**듀얼리스트**를 얻고 파워+2000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-019", //ID
+		"img/card/SB03-019.png", //SRC
+		"기꺼이 따르겠습니다", //NAME
+		"スキル", //TYPE
+		"炎", //ELEMENT
+		"4", //COST
+		"SR", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는 파워가 4000 이하인 상대 유닛을 1장 골라 트래시한다. 자신의 트래시 존에 있는 4코스트인 카드가 4종류 이상이라면 대신 파워가 6000 이하인 상대 유닛을 1장 골라 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-020", //ID
+		"img/card/SB03-020.png", //SRC
+		"파도 가르기", //NAME
+		"スキル", //TYPE
+		"炎", //ELEMENT
+		"4", //COST
+		"SR", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"자신의 패를 1장까지 고르고 나머지는 모두 트래시한다. 패가 3장이 될 때까지 카드를 드로우한다. 자신의 트래시 존에 있는 4코스트인 카드가 4종류 이상이라면 추가로 카드를 2장 드로우한다. 자신은 이 턴이 끝날 때까지 〈파도 가르기〉를 발동할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-021", //ID
+		"img/card/SB03-021.png", //SRC
+		"호접몽 달비", //NAME
+		"リーダー", //TYPE
+		"波濤", //ELEMENT
+		"", //COST
+		"L", //RARE
+		"", //POWER
+		"", //HIT
+		"금룡제", //BELONG
+		"アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"－ 기본면<br><br>【誓約】자신의 덱에波濤카드만 넣을 수 있다.<br>【覚醒】자신의 리더 레벨이 5 이상이라면 이 카드를 뒤집는다.<br><br>－ 각성면<br><br>【アクティブ：メイン】카드를 1장 드로우한다. 그러면 상대는 카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-022", //ID
+		"img/card/SB03-022.png", //SRC
+		"데드아이 네켄달리아", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"SR", //RARE
+		"500", //POWER
+		"1", //HIT
+		"이펙트 / 용병단 R팀", //BELONG
+		"パッシブ, ガーディアン", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】자신과 상대의 패 장수의 합이 12 이상이라면 파워+3000.<br>【ガーディアン】**방벽[1]**(인접한 레인에 있는 상대 유닛이 공격할 때 자신의 패를 1장 트래시하면 그 유닛의 공격을 방어한다).", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-023", //ID
+		"img/card/SB03-023.png", //SRC
+		"매지컬 이노베이터 디아나", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"SR", //RARE
+		"1000", //POWER
+		"1", //HIT
+		"이펙트 / 에다 컴퍼니", //BELONG
+		"アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【アクティブ：メイン】자신과 상대의 패 장수의 합이 12 이상이라면 필드에 있는 자신 유닛을 1장 골라, 이 턴이 끝날 때까지 파워+3000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-024", //ID
+		"img/card/SB03-024.png", //SRC
+		"미라클 바이올렛 팔레트", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"SR", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"이펙트 / 미라클☆트윙클 컴퍼니", //BELONG
+		"アタッカー, パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】자신의 효과로 상대의 패 장수를 참조할 때 상대의 패가 2장 더 있는 것으로 취급한다.<br>【アタッカー】필드에 있는 다른 자신 유닛을 1장 골라, 이 턴이 끝날 때까지 파워+2000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-025", //ID
+		"img/card/SB03-025.png", //SRC
+		"새하얀 축복 레피테아", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"SR", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"이펙트 / 피앙세", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】카드를 1장 드로우한다. 그러면 상대는 카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-026", //ID
+		"img/card/SB03-026.png", //SRC
+		"미라클 마린 마모니르", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"SR", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"이펙트 / 미라클☆트윙클 컴퍼니", //BELONG
+		"アタッカー, パッシブ, 체인", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】자신의 효과로 상대가 카드를 드로우할 때마다 필드에 있는 자신 유닛을 1장 골라, 상대의 턴이 끝날 때까지 파워+1000.<br>【?체인: 2】【アタッカー】이 턴 동안 자신 유닛이 공격한 횟수가 2번 이상이고 자신과 상대의 패 장수의 합이 12 이상이라면 이 공격이 끝날 때까지 **관통[1]**(이 유닛이 공격하여 상대 유닛을 전투로 트래시했다면 상대에게 1대미지를 준다)과 **침투[1]**(상대 유닛이 이 유닛의 공격을 방어하지 않았다면 카드를 1장 드로우한다)을 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-027", //ID
+		"img/card/SB03-027.png", //SRC
+		"트루 리버레이션 미카엘라", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"SR", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"이펙트 / 선상 카지노 이벤트", //BELONG
+		"アクティブ, 버프", //KEYWORD
+		"", //JP_TRIGGER
+		"【?버프: 1】【アクティブ：メイン】자신의 스킬 존에 있는 스킬이 1장 이상이라면 상대의 턴이 끝날 때까지「【パッシブ】필드에 있는 3코스트 이하인 모든 상대 유닛은 **광전사**(이 유닛은 가능하다면 반드시 공격해야 한다)를 얻는다」를 얻는다.<br>【アクティブ：メイン】필드에 있는 **광전사**와 조우 유닛을 가진 상대 유닛을 1장 고른다. 상대는 그 유닛으로 공격한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-028", //ID
+		"img/card/SB03-028.png", //SRC
+		"객잔의 햇살 헬레나", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"UR", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"이펙트 / 용머리 객잔", //BELONG
+		"アタッカー, 체인", //KEYWORD
+		"", //JP_TRIGGER
+		"【?체인: 2】【アタッカー】이 턴 동안 자신 유닛이 공격한 횟수가 2번 이상이고 자신과 상대의 패 장수의 합이 12 이상이고 조우 유닛이 3코스트 이하라면 그 유닛과 그 유닛이 장착한 아이템을 모두 주인의 패로 되돌린다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-029", //ID
+		"img/card/SB03-029.png", //SRC
+		"라이징 스타 헬레나", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"UR", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"이펙트 / A.Twist", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】필드에 있는 자신 유닛이【ガーディアン】효과를 발동할 때마다 카드를 1장 드로우한다.<br>【パッシブ】자신과 상대의 턴마다 1번씩, 필드에 있는【ガーディアン】을 가진 다른 자신 유닛이 효과로 트래시될 때 이 유닛을 트래시할 수 있다. 그러면 그 유닛은 트래시되지 않는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-030", //ID
+		"img/card/SB03-030.png", //SRC
+		"은퇴한 전설 올리비에", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"UR", //RARE
+		"1500", //POWER
+		"1", //HIT
+		"이펙트 / 가정주부", //BELONG
+		"アタッカー, パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】자신과 상대의 패 장수의 합이 12 이상이라면【アタッカー】**돌파[3코스트 이하]**(3코스트 이하인 상대 유닛은 이 유닛의 공격을 방어할 수 없다)를 얻는다.<br>【アタッカー】**침투[1]**(상대 유닛이 이 유닛의 공격을 방어하지 않았다면 카드를 1장 드로우한다).", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-031", //ID
+		"img/card/SB03-031.png", //SRC
+		"호접몽 달비", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"UR", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"이펙트 / 금룡제", //BELONG
+		"アタッカー, 체인", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【?체인: 2】【アタッカー】이 턴 동안 자신 유닛이 공격한 횟수가 2번 이상이고 자신과 상대의 패 장수의 합이 12 이상이라면 코스트의 합이 7 이하가 되도록 필드에 있는 상대 유닛을 원하는 수만큼 골라 주인의 패로 되돌린다. 이 효과로 되돌린 카드가 2장 이상이라면 이 유닛은 이 턴이 끝날 때까지 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-032", //ID
+		"img/card/SB03-032.png", //SRC
+		"마스커레이드 바니 셀리아", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"3", //COST
+		"SR", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"이펙트 / 레바테인", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】자신의 패에서 스킬 카드를 1장 골라 공개하고 덱 맨 위에 뒷면으로 놓을 수 있다. 그러면 자신의 메인 페이즈가 끝날 때 덱 맨 위에서 카드를 1장 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-033", //ID
+		"img/card/SB03-033.png", //SRC
+		"헐거운 미라 네켄달리아", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"3", //COST
+		"UR", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"이펙트 / 유령 저택", //BELONG
+		"アタッカー, 체인", //KEYWORD
+		"", //JP_TRIGGER
+		"【?체인: 2】【アタッカー】이 턴 동안 자신 유닛이 공격한 횟수가 2번 이상이라면 상대는 카드를 1장 드로우한다. 그러면 이 공격이 끝날 때까지 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-034", //ID
+		"img/card/SB03-034.png", //SRC
+		"딜리버레이트 에이스 세헤라자드", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"4", //COST
+		"UR", //RARE
+		"5000", //POWER
+		"2", //HIT
+		"이펙트 / 선상 카지노 이벤트", //BELONG
+		"アタッカー, 체인", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【?체인: 2】【アタッカー】이 턴 동안 자신 유닛이 공격한 횟수가 2번 이상이고 자신과 상대의 패 장수의 합이 12 이상이라면 이 공격이 끝날 때까지 **돌파[상대의 패 장수 이하의 코스트]**(코스트가 상대의 패 장수 이하인 상대 유닛은 이 유닛의 공격을 방어할 수 없다)를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-035", //ID
+		"img/card/SB03-035.png", //SRC
+		"비치 바캉스 이클립스", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"4", //COST
+		"UR", //RARE
+		"4000", //POWER
+		"2", //HIT
+		"이펙트 / 여배우", //BELONG
+		"エントリー, パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】자신의 트래시 존에 있는 스킬 카드 1종류마다 파워+500.<br>【エントリー】자신의 덱 맨 위에서 카드를 3장 트래시할 수 있다. 그러면 이 효과로 트래시한 카드 중 스킬 카드를 1장 골라 효과를 발동할 수 있다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-036", //ID
+		"img/card/SB03-036.png", //SRC
+		"비치 바캉스 모르페아", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"5", //COST
+		"UR", //RARE
+		"6000", //POWER
+		"2", //HIT
+		"이펙트 / 여배우", //BELONG
+		"アタッカー, パッシブ", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【パッシブ】자신의 효과로 상대가 카드를 드로우할 때마다 필드에 있는 자신 유닛을 1장 골라, 상대의 턴이 끝날 때까지 파워+1000.<br>【アタッカー】**관통[1]**(이 유닛이 공격하여 상대 유닛을 전투로 트래시했다면 상대에게 1대미지를 준다). 자신과 상대의 패 장수의 합이 12 이상이라면 대신 **관통[2]**(이 유닛이 공격하여 상대 유닛을 전투로 트래시했다면 상대에게 2대미지를 준다)를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-037", //ID
+		"img/card/SB03-037.png", //SRC
+		"따스하게 안아드릴게요!", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"0", //COST
+		"SR", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"카드를 1장 드로우한다. 그러면 상대는 카드를 1장 드로우한다. 자신은 이 턴이 끝날 때까지 〈따스하게 안아드릴게요!〉를 발동할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-038", //ID
+		"img/card/SB03-038.png", //SRC
+		"카지노 파티", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"SR", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는 **광전사**와 조우 유닛을 가진 상대 유닛을 1장 고른다. 상대는 그 유닛으로 공격한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-039", //ID
+		"img/card/SB03-039.png", //SRC
+		"자, 모두 모였나요?", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"SR", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"【トリガー】／이 카드를 트래시한다. 자신의 트래시 존에서 코스트가 자신의 리더 레벨 이하인 유닛 카드를 1장 골라 패에 넣는다.", //JP_TRIGGER
+		"자신과 상대의 패 장수의 합이 12 이상이라면 필드에 있는 코스트가 상대의 패 장수 이하인 상대 유닛을 1장 고른다. 그 유닛은 이 턴이 끝날 때까지 공격을 방어할 수 없다. 자신은 이 턴이 끝날 때까지 〈자, 모두 모였나요?〉를 발동할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"SB03-040", //ID
+		"img/card/SB03-040.png", //SRC
+		"페르소나 오브 빌런", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"4", //COST
+		"SR", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"자신의 패에서【ガーディアン】을 가진 유닛 카드를 1장 골라 트래시한다. 상대는 트래시한 카드와 코스트가 같은 카드를 패에서 1장 골라 트래시할 수 있다. 트래시하지 않았다면 상대는 트래시한 유닛 카드의 히트만큼 대미지를 받는다. 자신은 이 턴이 끝날 때까지 〈페르소나 오브 빌런〉을 발동할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"브라운더스트2 니벨아레나 스페셜 부스터 팩 2026 SB03" //PRODUCT
+		],
+	[
+		"ST12-001", //ID
+		"img/card/ST12-001.png", //SRC
+		"와카모", //NAME
+		"リーダー", //TYPE
+		"大地", //ELEMENT
+		"", //COST
+		"L", //RARE
+		"", //POWER
+		"", //HIT
+		"백귀야행", //BELONG
+		"アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"－ 기본면<br><br>【誓約】자신의 덱에大地카드만 넣을 수 있다.<br>【覚醒】자신의 리더 레벨이 7 이상이라면 이 카드를 뒤집는다.<br><br>－ 각성면<br><br>【アクティブ：アタック】필드에 있는 히트가 4 이상인 자신 유닛을 1장 고른다. 그 유닛은 이 턴이 끝날 때까지「【アタッカー】이 유닛이 공격하여 이 유닛보다 히트가 낮은 상대 유닛을 전투로 트래시했다면 그 차이만큼 상대에게 대미지를 준다」를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST12" //PRODUCT
+		],
+	[
+		"ST12-002", //ID
+		"img/card/ST12-002.png", //SRC
+		"치세", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"이펙트 / 백귀야행 / 스트라이커", //BELONG
+		"EX", //KEYWORD
+		"", //JP_TRIGGER
+		"【?ex2】자신의 어택 페이즈가 시작할 때 이 어택 페이즈 동안 발동한【?ex】수치의 합이 자신의 리더 레벨 이하이고 그 차이가 2 이상이라면 이 효과를 발동할 수 있다. 상대의 턴이 끝날 때까지 파워+2000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST12" //PRODUCT
+		],
+	[
+		"ST12-003", //ID
+		"img/card/ST12-003.png", //SRC
+		"히요리", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"이펙트 / 아리우스 / 스페셜", //BELONG
+		"커넥트, 서포트", //KEYWORD
+		"", //JP_TRIGGER
+		"【?커넥트】**《스트라이커》** 이 카드를 아이템으로 취급하여 《스트라이커》를 가진 자신 유닛에 장착한다.<br>【?서포트】이 아이템을 장착한 유닛은 아래 효과를 모두 얻는다.<br>・파워+1000.<br>・【パッシブ】이 유닛이 가진 모든【?ex】수치-1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST12" //PRODUCT
+		],
+	[
+		"ST12-004", //ID
+		"img/card/ST12-004.png", //SRC
+		"피나", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"이펙트 / 백귀야행 / 스트라이커", //BELONG
+		"エントリー, EX", //KEYWORD
+		"", //JP_TRIGGER
+		"【?ex1】원래 히트보다 히트가 높은 자신 유닛을 필드에서 1장 골라, 상대의 턴이 끝날 때까지 파워+2000.<br>【エントリー】필드에 있는 조우 유닛을 가진 다른 자신 유닛을 1장 고를 수 있다. 그러면 이 유닛은 이 턴이 끝날 때까지 공격할 수 없고 고른 유닛은 이 턴이 끝날 때까지 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST12" //PRODUCT
+		],
+	[
+		"ST12-005", //ID
+		"img/card/ST12-005.png", //SRC
+		"사야", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"4000", //POWER
+		"1", //HIT
+		"이펙트 / 산해경 / 스페셜", //BELONG
+		"커넥트, 서포트", //KEYWORD
+		"", //JP_TRIGGER
+		"【?커넥트】**《스트라이커》** 이 카드를 아이템으로 취급하여 《스트라이커》를 가진 자신 유닛에 장착한다.<br>【?서포트】이 아이템을 장착한 유닛의 파워+4000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST12" //PRODUCT
+		],
+	[
+		"ST12-006", //ID
+		"img/card/ST12-006.png", //SRC
+		"코코나", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"3", //COST
+		"R", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"이펙트 / 산해경 / 스트라이커", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】자신의 리더 레벨+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST12" //PRODUCT
+		],
+	[
+		"ST12-007", //ID
+		"img/card/ST12-007.png", //SRC
+		"아오바", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"4000", //POWER
+		"1", //HIT
+		"이펙트 / 하이랜더 / 스트라이커", //BELONG
+		"EX", //KEYWORD
+		"", //JP_TRIGGER
+		"【?ex2】자신의 어택 페이즈가 시작할 때 이 어택 페이즈 동안 발동한【?ex】수치의 합이 자신의 리더 레벨 이하이고 그 차이가 2 이상이라면 이 효과를 발동할 수 있다. 필드에 있는 조우 유닛을 가진 다른 자신 유닛을 1장 골라, 이 턴이 끝날 때까지 히트+1. 이 유닛은 이 턴이 끝날 때까지 공격할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST12" //PRODUCT
+		],
+	[
+		"ST12-008", //ID
+		"img/card/ST12-008.png", //SRC
+		"키사키", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"3", //COST
+		"SR", //RARE
+		"5000", //POWER
+		"1", //HIT
+		"이펙트 / 산해경 / 스페셜", //BELONG
+		"커넥트, 서포트", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【?커넥트】**《스트라이커》** 이 카드를 아이템으로 취급하여 《스트라이커》를 가진 자신 유닛에 장착한다.<br>【?서포트】이 아이템을 장착한 유닛은「【アクティブ：メイン】자신의 덱 맨 위에서 카드를 3장 공개한다. 그중 이 유닛이 장착한 《스페셜》을 가진 아이템의 수까지 카드를 골라 패에 넣고 나머지는 모두 트래시한다. 이 효과로 《스페셜》을 가진 카드를 패에 넣었다면 이 턴이 끝날 때까지 파워+3000」을 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST12" //PRODUCT
+		],
+	[
+		"ST12-009", //ID
+		"img/card/ST12-009.png", //SRC
+		"미사키", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"4", //COST
+		"C", //RARE
+		"4500", //POWER
+		"2", //HIT
+		"이펙트 / 아리우스 / 스트라이커", //BELONG
+		"EX", //KEYWORD
+		"", //JP_TRIGGER
+		"【?ex2】자신의 어택 페이즈가 시작할 때 이 어택 페이즈 동안 발동한【?ex】수치의 합이 자신의 리더 레벨 이하이고 그 차이가 2 이상이라면 이 효과를 발동할 수 있다. 상대의 턴이 끝날 때까지 파워+3000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST12" //PRODUCT
+		],
+	[
+		"ST12-010", //ID
+		"img/card/ST12-010.png", //SRC
+		"슌", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"6", //COST
+		"R", //RARE
+		"6000", //POWER
+		"2", //HIT
+		"이펙트 / 산해경 / 스트라이커", //BELONG
+		"EX", //KEYWORD
+		"【トリガー】／이 카드를 트래시한다. 자신의 덱 맨 위에서 카드를 1장 공개하고 패에 넣는다. 그 카드가【?ex】를 가지고 있다면 카드를 1장 드로우한다.", //JP_TRIGGER
+		"【?ex3】이 턴이 끝날 때까지【アタッカー】**돌파[히트 이하의 코스트]**(코스트가 이 유닛의 히트 이하인 상대 유닛은 이 유닛의 공격을 방어할 수 없다)를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST12" //PRODUCT
+		],
+	[
+		"ST12-011", //ID
+		"img/card/ST12-011.png", //SRC
+		"와카모", //NAME
+		"ユニット", //TYPE
+		"大地", //ELEMENT
+		"6", //COST
+		"SR", //RARE
+		"8500", //POWER
+		"2", //HIT
+		"이펙트 / 백귀야행 / 스트라이커", //BELONG
+		"EX", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【?ex4】자신의 어택 페이즈가 시작할 때 이 어택 페이즈 동안 발동한【?ex】수치의 합이 자신의 리더 레벨 이하이고 그 차이가 4 이상이라면 이 효과를 발동할 수 있다. 조우 유닛이 있다면 이 턴이 끝날 때까지 히트+2.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST12" //PRODUCT
+		],
+	[
+		"ST12-012", //ID
+		"img/card/ST12-012.png", //SRC
+		"달이, 아름답네", //NAME
+		"スキル", //TYPE
+		"大地", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는【?ex】를 가진 자신 유닛을 1장 고른다. 그 유닛이 가진【?ex】효과를 하나 골라, 이 턴이 끝날 때까지 그 효과의【?ex】수치-1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST12" //PRODUCT
+		],
+	[
+		"ST12-013", //ID
+		"img/card/ST12-013.png", //SRC
+		"기다려주세요······!", //NAME
+		"スキル", //TYPE
+		"大地", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는 자신 유닛을 1장 골라, 이 턴이 끝날 때까지 파워+3000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST12" //PRODUCT
+		],
+	[
+		"ST12-014", //ID
+		"img/card/ST12-014.png", //SRC
+		"다음에도 기대할게요", //NAME
+		"スキル", //TYPE
+		"大地", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"자신의 리더 레벨+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST12" //PRODUCT
+		],
+	[
+		"ST12-015", //ID
+		"img/card/ST12-015.png", //SRC
+		"조령: 격물치지", //NAME
+		"スキル", //TYPE
+		"大地", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는【?ex】를 가진 자신 유닛의 수만큼 카드를 드로우한다. 이 효과로 드로우한 카드가 3장 이상이라면 필드에 있는 조우 유닛을 가진 자신 유닛을 1장 골라, 이 턴이 끝날 때까지 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST12" //PRODUCT
+		],
+	[
+		"ST12-016", //ID
+		"img/card/ST12-016.png", //SRC
+		"어째서 인생은 이렇게······", //NAME
+		"スキル", //TYPE
+		"大地", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"【トリガー】／이 카드를 트래시한다. 자신의 리더 레벨+1.", //JP_TRIGGER
+		"조우 유닛을 가지고 수치가 자신의 리더 레벨 이하인【?ex】를 가진 자신 유닛을 필드에서 1장 고른다. 이 턴이 끝날 때까지 그 유닛의 히트가 조우 유닛의 히트만큼 증가한다. 자신은 이 턴이 끝날 때까지 〈어째서 인생은 이렇게······〉를 발동할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST12" //PRODUCT
+		],
+	[
+		"ST12-017", //ID
+		"img/card/ST12-017.png", //SRC
+		"방수 디지털 시계", //NAME
+		"アイテム", //TYPE
+		"大地", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【?다른 방수 디지털 시계를 장착하지 않은 유닛】<br>【アクティブ：メイン】조우 유닛이 있다면 이 턴이 끝날 때까지 히트+1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST12" //PRODUCT
+		],
+	[
+		"ST13-001", //ID
+		"img/card/ST13-001.png", //SRC
+		"유우카", //NAME
+		"リーダー", //TYPE
+		"波濤", //ELEMENT
+		"", //COST
+		"L", //RARE
+		"", //POWER
+		"", //HIT
+		"밀레니엄", //BELONG
+		"アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"－ 기본면<br><br>【誓約】자신의 덱에波濤카드만 넣을 수 있다.<br>【覚醒】자신의 리더 레벨이 5 이상이라면 이 카드를 뒤집는다.<br><br>－ 각성면<br><br>【アクティブ：メイン】필드에 있는 자신 유닛을 1장 고른다. 그 유닛은 이 턴이 끝날 때까지「【パッシブ】이 유닛은 전투로 트래시되지 않는다. 자신의 턴마다 1번씩, 조우 유닛이 공격하면 카드를 1장 드로우한다」를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST13" //PRODUCT
+		],
+	[
+		"ST13-002", //ID
+		"img/card/ST13-002.png", //SRC
+		"히마리", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"이펙트 / 밀레니엄 / 스페셜", //BELONG
+		"커넥트, 서포트", //KEYWORD
+		"", //JP_TRIGGER
+		"【?커넥트】**《스트라이커》** 이 카드를 아이템으로 취급하여 《스트라이커》를 가진 자신 유닛에 장착한다.<br>【?서포트】이 아이템을 장착한 유닛은「【アクティブ：メイン】이 유닛이 장착한 아이템을 1장 골라 트래시한다. 그러면 카드를 1장 드로우한다」를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST13" //PRODUCT
+		],
+	[
+		"ST13-003", //ID
+		"img/card/ST13-003.png", //SRC
+		"노아", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"1000", //POWER
+		"1", //HIT
+		"이펙트 / 밀레니엄 / 스트라이커", //BELONG
+		"ディフェンダー, EX", //KEYWORD
+		"", //JP_TRIGGER
+		"【?ex1】자신의 어택 페이즈가 시작할 때 이 어택 페이즈 동안 발동한【?ex】수치의 합이 자신의 리더 레벨 이하이고 그 차이가 1 이상이라면 이 효과를 발동할 수 있다. 필드에 있는 상대 유닛을 1장 고른다. 그 유닛은 상대의 턴이 끝날 때까지「【アタッカー】상대는 카드를 1장 드로우한다」를 얻는다.<br>【ディフェンダー】이 방어가 끝날 때까지 파워+2000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST13" //PRODUCT
+		],
+	[
+		"ST13-004", //ID
+		"img/card/ST13-004.png", //SRC
+		"카린", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"이펙트 / 밀레니엄 / 스페셜", //BELONG
+		"커넥트, 서포트", //KEYWORD
+		"", //JP_TRIGGER
+		"【?커넥트】**《스트라이커》** 이 카드를 아이템으로 취급하여 《스트라이커》를 가진 자신 유닛에 장착한다.<br>【?서포트】이 아이템을 장착한 유닛은【ガーディアン】**상쇄〈카린〉**(인접한 레인에 있는 상대 유닛이 공격할 때 이 유닛이 장착한 〈카린〉을 1장 골라 트래시하면 그 유닛의 공격을 방어한다)을 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST13" //PRODUCT
+		],
+	[
+		"ST13-005", //ID
+		"img/card/ST13-005.png", //SRC
+		"코유키", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"이펙트 / 밀레니엄 / 스트라이커", //BELONG
+		"EX", //KEYWORD
+		"", //JP_TRIGGER
+		"【?ex1】자신의 어택 페이즈가 시작할 때 이 어택 페이즈 동안 발동한【?ex】수치의 합이 자신의 리더 레벨 이하이고 그 차이가 1 이상이라면 이 효과를 발동할 수 있다. 필드에 있는 상대 유닛을 1장 고른다. 그 유닛은 상대의 턴이 끝날 때까지「【アタッカー】자신의 패를 1장 골라 트래시할 수 있다. 그러지 않으면 필드에 있는 다른 자신 유닛을 1장 골라 주인의 패로 되돌린다」를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST13" //PRODUCT
+		],
+	[
+		"ST13-006", //ID
+		"img/card/ST13-006.png", //SRC
+		"에이미", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"500", //POWER
+		"1", //HIT
+		"이펙트 / 밀레니엄 / 스트라이커", //BELONG
+		"EX", //KEYWORD
+		"", //JP_TRIGGER
+		"【?ex2】자신의 어택 페이즈가 시작할 때 이 어택 페이즈 동안 발동한【?ex】수치의 합이 자신의 리더 레벨 이하이고 그 차이가 2 이상이라면 이 효과를 발동할 수 있다. 카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST13" //PRODUCT
+		],
+	[
+		"ST13-007", //ID
+		"img/card/ST13-007.png", //SRC
+		"리오", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"R", //RARE
+		"3000", //POWER
+		"1", //HIT
+		"이펙트 / 밀레니엄 / 스페셜", //BELONG
+		"커넥트, 서포트", //KEYWORD
+		"", //JP_TRIGGER
+		"【?커넥트】**《스트라이커》 **이 카드를 아이템으로 취급하여 《스트라이커》를 가진 자신 유닛에 장착한다.<br>【?서포트】이 아이템을 장착한 유닛은「【アクティブ：メイン】이 유닛이 장착한 《스페셜》을 가진 아이템의 수만큼 카드를 드로우한다」를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST13" //PRODUCT
+		],
+	[
+		"ST13-008", //ID
+		"img/card/ST13-008.png", //SRC
+		"스미레", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"이펙트 / 밀레니엄 / 스트라이커", //BELONG
+		"エントリー, EX", //KEYWORD
+		"【トリガー】／이 카드를 트래시한다. 자신의 덱 맨 위에서 카드를 1장 공개하고 패에 넣는다. 그 카드가【?ex】를 가지고 있다면 카드를 1장 드로우한다.", //JP_TRIGGER
+		"【?ex2】필드에 있는【?ex】를 가진 자신 유닛이 3장 이상이라면 필드에 있는 상대 유닛을 1장 고른다. 그 유닛은 상대의 턴이 끝날 때까지「【アタッカー】상대는 카드를 1장 드로우한다」를 얻는다.<br>【エントリー】상대의 턴이 끝날 때까지 상대는 필드에 있는【アタッカー】를 가진 유닛을 코스트가 더 높은 유닛으로 업그레이드할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST13" //PRODUCT
+		],
+	[
+		"ST13-009", //ID
+		"img/card/ST13-009.png", //SRC
+		"네루", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"3", //COST
+		"R", //RARE
+		"4000", //POWER
+		"1", //HIT
+		"이펙트 / 밀레니엄 / 스트라이커", //BELONG
+		"EX", //KEYWORD
+		"", //JP_TRIGGER
+		"【?ex2】필드에 있는【?ex】를 가진 자신 유닛이 3장 이상이라면 필드에 있는 상대 유닛을 1장 고른다. 그 유닛은 상대의 턴이 끝날 때까지「【アタッカー】자신의 패를 1장 골라 트래시할 수 있다. 그러지 않으면 1대미지를 받는다」를 얻는다. 자신은 이 턴이 끝날 때까지【?ex】효과를 발동할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST13" //PRODUCT
+		],
+	[
+		"ST13-010", //ID
+		"img/card/ST13-010.png", //SRC
+		"아스나", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"4", //COST
+		"SR", //RARE
+		"3500", //POWER
+		"2", //HIT
+		"이펙트 / 밀레니엄 / 스트라이커", //BELONG
+		"ガーディアン, EX", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【?ex2】자신의 어택 페이즈가 시작할 때 이 어택 페이즈 동안 발동한【?ex】수치의 합이 자신의 리더 레벨 이하이고 그 차이가 2 이상이라면 이 효과를 발동할 수 있다. 상대의 턴이 끝날 때까지 필드에 있는【?ex】를 가진 자신 유닛 1장마다 파워+2000. 필드에 있는【?ex】를 가진 자신 유닛이 3장 이상이라면 추가로 카드를 1장 드로우할 수 있다.<br>【ガーディアン】**방벽[2]**(인접한 레인에 있는 상대 유닛이 공격할 때 자신의 패를 2장 트래시하면 그 유닛의 공격을 방어한다).", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST13" //PRODUCT
+		],
+	[
+		"ST13-011", //ID
+		"img/card/ST13-011.png", //SRC
+		"유우카", //NAME
+		"ユニット", //TYPE
+		"波濤", //ELEMENT
+		"5", //COST
+		"SR", //RARE
+		"5000", //POWER
+		"2", //HIT
+		"이펙트 / 밀레니엄 / 스트라이커", //BELONG
+		"アクティブ, EX", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【?ex2】상대의 턴이 끝날 때까지【ガーディアン】**방벽[2]**(인접한 레인에 있는 상대 유닛이 공격할 때 자신의 패를 2장 트래시하면 그 유닛의 공격을 방어한다)를 얻는다.<br>【アクティブ：アタック】필드에 있는【?ex】를 가진 자신 유닛이 3장 이상이라면 상대의 턴이 끝날 때까지 파워+2000. 추가로 필드에 있는【アタッカー】를 2개 이상 가진 상대 유닛을 1장 고를 수 있다. 그러면 상대는 그 유닛으로 공격한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST13" //PRODUCT
+		],
+	[
+		"ST13-012", //ID
+		"img/card/ST13-012.png", //SRC
+		"좀 더 힘껏······?", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"0", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"【トリガー】／이 카드를 트래시한다. 필드에 있는 상대 유닛을 1장 고른다. 그 유닛은 자신의 턴이 끝날 때까지「【アタッカー】상대는 카드를 1장 드로우한다」를 얻는다.", //JP_TRIGGER
+		"필드에 있는 상대 유닛을 1장 고른다. 그 유닛은 상대의 턴이 끝날 때까지「【アタッカー】자신의 패를 1장 골라 트래시할 수 있다. 그러지 않으면 자신은 1대미지를 받는다」를 얻는다. 자신은 이 턴이 끝날 때까지 〈좀 더 힘껏······?〉을 발동할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST13" //PRODUCT
+		],
+	[
+		"ST13-013", //ID
+		"img/card/ST13-013.png", //SRC
+		"잘 부탁해, 나의 주인님!", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"0", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는 자신 유닛을 1장 고른다. 그 유닛은 이 턴이 끝날 때까지 전투로 트래시되지 않는다. 필드에 있는【?ex】를 가진 자신 유닛이 3장 이상이라면 카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST13" //PRODUCT
+		],
+	[
+		"ST13-014", //ID
+		"img/card/ST13-014.png", //SRC
+		"스페셜리스트의 휴식", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는【?ex】를 가진 자신 유닛을 1장 고른다. 그 유닛이 가진【?ex】효과를 하나 골라, 이 턴이 끝날 때까지 그 효과의【?ex】수치-1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST13" //PRODUCT
+		],
+	[
+		"ST13-015", //ID
+		"img/card/ST13-015.png", //SRC
+		"아앙~? 죽인다?", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"필드에 있는 상대 유닛을 1장 고른다. 그 유닛은 상대의 턴이 끝날 때까지「【アタッカー】상대는 카드를 1장 드로우한다」를 얻는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST13" //PRODUCT
+		],
+	[
+		"ST13-016", //ID
+		"img/card/ST13-016.png", //SRC
+		"빅 시스터", //NAME
+		"スキル", //TYPE
+		"波濤", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"카드를 2장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST13" //PRODUCT
+		],
+	[
+		"ST13-017", //ID
+		"img/card/ST13-017.png", //SRC
+		"교통안전 부적", //NAME
+		"アイテム", //TYPE
+		"波濤", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【?다른 교통안전 부적을 장착하지 않은 유닛】<br>【アクティブ：アタック】필드에 있는【?ex】를 가진 자신 유닛이 3장 이상이라면 상대는 조우 유닛으로 공격한다. 이 유닛은 이 턴이 끝날 때까지 공격할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST13" //PRODUCT
+		],
+	[
+		"ST14-001", //ID
+		"img/card/ST14-001.png", //SRC
+		"마리(아이돌)", //NAME
+		"リーダー", //TYPE
+		"稲妻", //ELEMENT
+		"", //COST
+		"L", //RARE
+		"", //POWER
+		"", //HIT
+		"트리니티", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"－ 기본면<br><br>【誓約】자신의 덱에稲妻카드만 넣을 수 있다.<br>【覚醒】자신의 리더 레벨이 5 이상이라면 이 카드를 뒤집는다.<br><br>－ 각성면<br><br>【パッシブ】자신과 상대의 턴마다 1번씩, 자신의 대미지 존에 있는 카드가【トリガー】이외의 효과로 대미지 존을 벗어나면 카드를 1장 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST14" //PRODUCT
+		],
+	[
+		"ST14-002", //ID
+		"img/card/ST14-002.png", //SRC
+		"세리나", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"이펙트 / 트리니티 / 스페셜", //BELONG
+		"커넥트, 서포트", //KEYWORD
+		"", //JP_TRIGGER
+		"【?커넥트】**《스트라이커》** 이 카드를 아이템으로 취급하여 《스트라이커》를 가진 자신 유닛에 장착한다.<br>【?서포트】이 아이템을 장착한 유닛의 파워+3000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST14" //PRODUCT
+		],
+	[
+		"ST14-003", //ID
+		"img/card/ST14-003.png", //SRC
+		"미네", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"이펙트 / 트리니티 / 스트라이커", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】자신의 턴 동안 자신의 대미지 존에 있는 아이템 카드 1장마다 파워+1000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST14" //PRODUCT
+		],
+	[
+		"ST14-004", //ID
+		"img/card/ST14-004.png", //SRC
+		"사쿠라코", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"2500", //POWER
+		"1", //HIT
+		"이펙트 / 트리니티 / 스트라이커", //BELONG
+		"エントリー", //KEYWORD
+		"", //JP_TRIGGER
+		"【エントリー】카드를 1장 드로우한다. 그러면 자신의 패를 1장 골라 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST14" //PRODUCT
+		],
+	[
+		"ST14-005", //ID
+		"img/card/ST14-005.png", //SRC
+		"하스미", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"2000", //POWER
+		"1", //HIT
+		"이펙트 / 트리니티 / 스트라이커", //BELONG
+		"EX", //KEYWORD
+		"", //JP_TRIGGER
+		"【?ex2】자신의 어택 페이즈가 시작할 때 이 어택 페이즈 동안 발동한【?ex】수치의 합이 자신의 리더 레벨 이하이고 그 차이가 2 이상이라면 이 효과를 발동할 수 있다. 카드를 1장 드로우한다. 이 효과로 드로우한 카드가 아이템 카드라면 공개할 수 있다. 그러지 않으면 자신의 패를 1장 골라 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST14" //PRODUCT
+		],
+	[
+		"ST14-006", //ID
+		"img/card/ST14-006.png", //SRC
+		"하나코", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"C", //RARE
+		"3500", //POWER
+		"1", //HIT
+		"이펙트 / 트리니티 / 스페셜", //BELONG
+		"커넥트, 서포트", //KEYWORD
+		"", //JP_TRIGGER
+		"【?커넥트】**《스트라이커》** 이 카드를 아이템으로 취급하여 《스트라이커》를 가진 자신 유닛에 장착한다.<br>【?서포트】이 아이템을 장착한 유닛의 파워+4000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST14" //PRODUCT
+		],
+	[
+		"ST14-007", //ID
+		"img/card/ST14-007.png", //SRC
+		"마리(아이돌)", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"2", //COST
+		"SR", //RARE
+		"1000", //POWER
+		"1", //HIT
+		"이펙트 / 트리니티 / 스트라이커", //BELONG
+		"アクティブ, EX", //KEYWORD
+		"【トリガー】／이 카드를 자신의 패에 넣는다.", //JP_TRIGGER
+		"【?ex2】자신의 어택 페이즈가 시작할 때 이 어택 페이즈 동안 발동한【?ex】수치의 합이 자신의 리더 레벨 이하이고 그 차이가 2 이상이라면 이 효과를 발동할 수 있다. 자신의 대미지 존에 있는 아이템 카드가 4장 이상이라면 그중 1장을 골라 트래시한다.<br>【アクティブ：メイン】자신의 트래시 존에서 아이템 카드를 1장 골라 대미지 존에 놓는다. 그러면 자신의 대미지 존에서 아이템 카드 이외의 카드를 1장 골라 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST14" //PRODUCT
+		],
+	[
+		"ST14-008", //ID
+		"img/card/ST14-008.png", //SRC
+		"우이", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"3", //COST
+		"R", //RARE
+		"5000", //POWER
+		"1", //HIT
+		"이펙트 / 트리니티 / 스트라이커", //BELONG
+		"EX", //KEYWORD
+		"【トリガー】／이 카드를 트래시한다. 자신의 대미지 존에 있는 아이템 카드가 4장 이상이라면 그중 1장을 골라 트래시할 수 있다.", //JP_TRIGGER
+		"【?ex3】자신의 트래시 존에서 아이템 카드를 1장 골라 대미지 존에 놓는다. 그러면 자신의 대미지 존에서 다른 카드를 1장 골라 트래시한다. 자신의 대미지 존에 있는 아이템 카드가 4장 이상이라면 추가로 상대는 패를 1장 골라 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST14" //PRODUCT
+		],
+	[
+		"ST14-009", //ID
+		"img/card/ST14-009.png", //SRC
+		"나기사", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"3", //COST
+		"R", //RARE
+		"4500", //POWER
+		"1", //HIT
+		"이펙트 / 트리니티 / 스페셜", //BELONG
+		"커넥트, 서포트", //KEYWORD
+		"", //JP_TRIGGER
+		"【?커넥트】**《스트라이커》** 이 카드를 아이템으로 취급하여 《스트라이커》를 가진 자신 유닛에 장착한다.<br>【?서포트】이 아이템을 장착한 유닛의 파워+5000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST14" //PRODUCT
+		],
+	[
+		"ST14-010", //ID
+		"img/card/ST14-010.png", //SRC
+		"히나타", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"4", //COST
+		"C", //RARE
+		"4000", //POWER
+		"2", //HIT
+		"이펙트 / 트리니티 / 스트라이커", //BELONG
+		"パッシブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【パッシブ】자신과 상대의 턴마다 1번씩, 자신의 대미지 존에 있는 카드가【トリガー】이외의 효과로 대미지 존을 벗어나면 상대는 패를 1장 골라 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST14" //PRODUCT
+		],
+	[
+		"ST14-011", //ID
+		"img/card/ST14-011.png", //SRC
+		"미카", //NAME
+		"ユニット", //TYPE
+		"稲妻", //ELEMENT
+		"4", //COST
+		"SR", //RARE
+		"5000", //POWER
+		"2", //HIT
+		"이펙트 / 트리니티 / 스트라이커", //BELONG
+		"アクティブ, EX", //KEYWORD
+		"【トリガー】／이 카드를 트래시한다. 자신의 대미지 존에 있는 아이템 카드가 4장 이상이라면 그중 1장을 골라 트래시할 수 있다.", //JP_TRIGGER
+		"【?ex2】자신의 대미지 존에 있는 아이템 카드가 4장 이상이라면 이 턴이 끝날 때까지 필드에 있는 상대 유닛이 전투나 자신의 효과로 트래시될 때마다 상대는 패를 1장 골라 트래시한다.<br>【アクティブ：メイン】자신의 트래시 존에서 아이템 카드를 1장 골라 대미지 존에 놓는다. 그러면 필드에 있는 모든 자신 유닛은 이 턴이 끝날 때까지 파워+2000.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST14" //PRODUCT
+		],
+	[
+		"ST14-012", //ID
+		"img/card/ST14-012.png", //SRC
+		"엄청 편한가 봐?", //NAME
+		"スキル", //TYPE
+		"稲妻", //ELEMENT
+		"0", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"자신의 패에서 아이템 카드를 1장 이상 골라 트래시한다. 그러면 트래시한 수만큼 카드를 드로우한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST14" //PRODUCT
+		],
+	[
+		"ST14-013", //ID
+		"img/card/ST14-013.png", //SRC
+		"빛이 함께하시라", //NAME
+		"スキル", //TYPE
+		"稲妻", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"자신의 트래시 존에서 3코스트 이하인 아이템 카드를 1장 골라 필드에 있는 자신 유닛에 사이즈를 무시하고 장착한다. 자신은 이 턴이 끝날 때까지 〈빛이 함께하시라〉를 발동할 수 없다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST14" //PRODUCT
+		],
+	[
+		"ST14-014", //ID
+		"img/card/ST14-014.png", //SRC
+		"우선 대화를···!", //NAME
+		"スキル", //TYPE
+		"稲妻", //ELEMENT
+		"3", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"【トリガー】／이 카드를 트래시한다. 자신의 대미지 존에 있는 아이템 카드가 4장 이상이라면 그중 1장을 골라 트래시할 수 있다.", //JP_TRIGGER
+		"카드를 2장 드로우한다. 그러면 자신의 패를 2장 골라 트래시한다. 자신의 트래시 존에서 카드명이 다른 아이템 카드를 2장까지 골라 패에 넣는다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST14" //PRODUCT
+		],
+	[
+		"ST14-015", //ID
+		"img/card/ST14-015.png", //SRC
+		"테니스 헤어밴드", //NAME
+		"アイテム", //TYPE
+		"稲妻", //ELEMENT
+		"0", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"【?스트라이커를 가진 유닛】<br>파워+500.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST14" //PRODUCT
+		],
+	[
+		"ST14-016", //ID
+		"img/card/ST14-016.png", //SRC
+		"블루투스 목걸이", //NAME
+		"アイテム", //TYPE
+		"稲妻", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"", //KEYWORD
+		"", //JP_TRIGGER
+		"【?원래 수치가 2 이상인 EX를 가진 유닛】<br>이 유닛이 가진 모든【?ex】수치-1.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST14" //PRODUCT
+		],
+	[
+		"ST14-017", //ID
+		"img/card/ST14-017.png", //SRC
+		"핑크 스니커즈", //NAME
+		"アイテム", //TYPE
+		"稲妻", //ELEMENT
+		"1", //COST
+		"C", //RARE
+		"", //POWER
+		"", //HIT
+		"", //BELONG
+		"アクティブ", //KEYWORD
+		"", //JP_TRIGGER
+		"【装備条件：なし】<br><br>【アクティブ：メイン】카드를 1장 드로우한다. 그러면 자신의 패를 1장 골라 트래시한다.", //JP_TEXT
+		"", //TW_TRIGGER
+		"", //TW_TEXT
+		"블루 아카이브 니벨아레나 스타터 덱 ST14" //PRODUCT
 		]
 	]

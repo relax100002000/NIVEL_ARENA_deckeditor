@@ -301,8 +301,28 @@ function jp_eq_icon(cond)
 	return "";
 }
 
+// 韓版新彈數的圖示 (scraper 輸出為 【?韓文alt】)
+var KR_ALT_ICON = {
+	"ex": "ico_ex.png", "ex1": "ico_ex1.png", "ex2": "ico_ex2.png", "ex3": "ico_ex3.png", "ex4": "ico_ex4.png", "ex8": "ico_ex8.png", "ex9": "ico_ex9.png",
+	"커넥트": "ico_connect.png", "서포트": "ico_support.png", "스위치": "ico_switch.png", "룰 효과": "ico_star.png",
+	"포지션: 센터": "ico_position_center.png", "포지션: 사이드": "ico_position_side.png",
+	"버프": "ico_buff.png", "버프1": "ico_buff_1.png", "버프2": "ico_buff_2.png", "버프: 1": "ico_buff_1.png", "버프: 2": "ico_buff_2.png",
+	"체인": "ico_chain.png", "체인2": "ico_chain_2.png", "체인3": "ico_chain_3.png", "체인: 2": "ico_chain_2.png", "체인: 3": "ico_chain_3.png",
+	"레벨링크": "ico_lvlink.png", "크레딧": "ico_credit.png", "크레딧: 1": "ico_credit_1.png",
+	"스트라이커를 가진 유닛": "ico_eq_striker.png", "EX를 가진 유닛": "ico_eq_ex.png", "원래 수치가 2 이상인 EX를 가진 유닛": "ico_eq_ex_point2.png",
+	"광전사를 가진 유닛": "ico_eq_berserker.png", "어태커 관통을 가진 유닛": "ico_eq_att_pen.png", "디펜더 종결을 가진 유닛": "ico_eq_dfd_end.png",
+	"디펜더나 가디언을 가진 유닛": "ico_eq_dfd_gud.png", "암드를 가지지 않은 유닛": "ico_eq_amd_not.png",
+	"다른 스포츠용 장갑을 장착하지 않은 유닛": "ico_eq_not_glove.png", "다른 방수 디지털 시계를 장착하지 않은 유닛": "ico_eq_not_watch.png",
+	"다른 교통안전 부적을 장착하지 않은 유닛": "ico_eq_not_amulet.png"
+};
+
 function jp_str_to_img(x)
 {
+	x = x.replace(/【\?([^】]+)】(<br><br>)?/g, function(all, a, br){
+		var f = KR_ALT_ICON[a];
+		if(!f) return all;
+		return jp_icon_tag(f) + (/유닛$/.test(a) ? "<br><br>" : "");
+	});
 	x = x.replace(/【装備条件：([^】]*)】(<br><br>)?/g, function(all, cond, br){
 		var f = jp_eq_icon(cond);
 		return f ? jp_icon_tag(f) + "<br><br>" : all;
