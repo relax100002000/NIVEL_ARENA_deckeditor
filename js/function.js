@@ -303,17 +303,8 @@ function jp_eq_icon(cond)
 
 // 韓版新彈數的圖示 (scraper 輸出為 【?韓文alt】)
 var KR_ALT_ICON = {
-	"ex": "ico_ex.png", "ex1": "ico_ex1.png", "ex2": "ico_ex2.png", "ex3": "ico_ex3.png", "ex4": "ico_ex4.png", "ex8": "ico_ex8.png", "ex9": "ico_ex9.png",
-	"커넥트": "ico_connect.png", "서포트": "ico_support.png", "스위치": "ico_switch.png", "룰 효과": "ico_star.png",
-	"포지션: 센터": "ico_position_center.png", "포지션: 사이드": "ico_position_side.png",
 	"버프": "ico_buff.png", "버프1": "ico_buff_1.png", "버프2": "ico_buff_2.png", "버프: 1": "ico_buff_1.png", "버프: 2": "ico_buff_2.png",
-	"체인": "ico_chain.png", "체인2": "ico_chain_2.png", "체인3": "ico_chain_3.png", "체인: 2": "ico_chain_2.png", "체인: 3": "ico_chain_3.png",
-	"레벨링크": "ico_lvlink.png", "크레딧": "ico_credit.png", "크레딧: 1": "ico_credit_1.png",
-	"스트라이커를 가진 유닛": "ico_eq_striker.png", "EX를 가진 유닛": "ico_eq_ex.png", "원래 수치가 2 이상인 EX를 가진 유닛": "ico_eq_ex_point2.png",
-	"광전사를 가진 유닛": "ico_eq_berserker.png", "어태커 관통을 가진 유닛": "ico_eq_att_pen.png", "디펜더 종결을 가진 유닛": "ico_eq_dfd_end.png",
-	"디펜더나 가디언을 가진 유닛": "ico_eq_dfd_gud.png", "암드를 가지지 않은 유닛": "ico_eq_amd_not.png",
-	"다른 스포츠용 장갑을 장착하지 않은 유닛": "ico_eq_not_glove.png", "다른 방수 디지털 시계를 장착하지 않은 유닛": "ico_eq_not_watch.png",
-	"다른 교통안전 부적을 장착하지 않은 유닛": "ico_eq_not_amulet.png"
+	"체인": "ico_chain.png", "체인2": "ico_chain_2.png", "체인3": "ico_chain_3.png", "체인: 2": "ico_chain_2.png", "체인: 3": "ico_chain_3.png"
 };
 
 function jp_str_to_img(x)
@@ -800,7 +791,7 @@ function showInfotable(data)
 	if(data != "init" && data[ID])
 	{
 		var nArts = cardArts(data).length;
-		$("#bigPicArt").html("<b>" + artEsc(data[RARE] || "") + "</b>" + (data[PRODUCT] ? "　" + artEsc(data[PRODUCT]) : "") +
+		$("#bigPicArt").html((data[PRODUCT] ? artEsc(data[PRODUCT]) : "") +
 			(nArts > 1 ? "<br><span class='bigPicArtCount'>🖼 異圖 " + nArts + " 張（點卡圖切換）</span>" : ""));
 	}
 	else
@@ -2309,7 +2300,7 @@ function openArtPicker(card, replace)
 	arts.forEach(function(a) {
 		html += '<div class="artPickerItem" data-art="' + artEsc(a.key) + '" style="cursor:pointer;background:#222;border-radius:8px;padding:6px;text-align:center;' + (a.key == current ? 'outline:3px solid #f0c040;' : '') + '">' +
 			'<img loading="lazy" src="' + artEsc(a.src) + '" alt="" style="width:100%;border-radius:6px;display:block;" onerror="this.style.opacity=.3">' +
-			'<div style="color:#fff;font-size:13px;margin-top:4px;">' + artEsc(a.rarity || "") + (a.key == current ? '（目前）' : '') + '</div>' +
+			'<div style="color:#fff;font-size:13px;margin-top:4px;">' + (a.key == current ? '（目前）' : '') + '</div>' +
 			'<div style="color:#aaa;font-size:11px;">' + artEsc(a.obtain || "") + '</div></div>';
 	});
 	html += '</div><img id="artPickerZoom" alt="" style="position:fixed;display:none;pointer-events:none;z-index:10000;width:400px;max-width:45vw;max-height:90vh;object-fit:contain;border-radius:14px;box-shadow:0 6px 30px rgba(0,0,0,.8);background:#111;">';
@@ -2328,7 +2319,7 @@ function openArtPicker(card, replace)
 			copies.forEach(function(cp, n) {
 				var row = zoneArr(cp.zone)[cp.index];
 				h += '<span data-copy="' + n + '" style="cursor:pointer;display:inline-flex;flex-direction:column;align-items:center;font-size:11px;color:#fff;padding:2px;border-radius:6px;' + (n == target ? 'outline:3px solid #f0c040;' : 'outline:1px solid #555;') + '">' +
-					'<img src="' + artEsc(row[SRC]) + '" alt="" style="height:64px;border-radius:4px;">' + artEsc(row[RARE] || "") + '</span>';
+					'<img src="' + artEsc(row[SRC]) + '" alt="" style="height:64px;border-radius:4px;"></span>';
 			});
 		}
 		modeBar.innerHTML = h;
