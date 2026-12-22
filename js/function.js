@@ -491,6 +491,10 @@ function showInfotable(data)
 		str += data[BELONG];
 		str += "	</td>";
 		str += "</tr>";
+		if(typeof LIMIT_LIST !== "undefined" && LIMIT_LIST[data[ID]])
+		{
+			str += "<tr><td><span style='color:#c62828'>制限</span></td><td>制限カード(" + LIMIT_LIST[data[ID]] + ")：デッキに" + LIMIT_LIST[data[ID]] + "枚まで</td></tr>";
+		}
 
 		str += "<tr>";
 		str += "	<td colspan=\"2\">";
@@ -578,6 +582,10 @@ function showInfotable(data)
 		str += data[BELONG];
 		str += "	</td>";
 		str += "</tr>";
+		if(typeof LIMIT_LIST !== "undefined" && LIMIT_LIST[data[ID]])
+		{
+			str += "<tr><td><span style='color:#c62828'>制限</span></td><td>制限カード(" + LIMIT_LIST[data[ID]] + ")：デッキに" + LIMIT_LIST[data[ID]] + "枚まで</td></tr>";
+		}
 
 		if(data[JP_TEXT] != "")
 		{
@@ -915,7 +923,7 @@ function sortMdeck(x)
 			if(x[ID] == mdeckArr[i][ID])
 			{
 				same_card++;
-				if(same_card == 3)
+				if(same_card >= copyLimitOf(x))
 				{
 					return;
 				}

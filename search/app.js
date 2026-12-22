@@ -280,10 +280,11 @@ function renderActive(){
 	el('activeChips').innerHTML = html;
 	var b = el('filterBadge'); b.hidden = !n; b.textContent = n;
 }
+function banCls(c){ return LIMIT_LIST[c[ID]] ? ' banned2' : ''; }
 function cardTile(x, i){
 	var c = x.c;
 	var dn = deckCopies(c);
-	return '<button class="card" data-idx="' + i + '"><div class="imgwrap"><img loading="lazy" decoding="async" src="' + esc(img(c[SRC])) + '" alt="">' + (dn ? '<span class="inDeck">×' + dn + '</span>' : '') + '</div>' +
+	return '<button class="card" data-idx="' + i + '"><div class="imgwrap' + banCls(c) + '"><img loading="lazy" decoding="async" src="' + esc(img(c[SRC])) + '" alt="">' + (dn ? '<span class="inDeck">×' + dn + '</span>' : '') + '</div>' +
 		'<div class="cap"><div class="cid">' + esc(c[ID]) + '</div><div class="cname">' + esc(c[NAME]) + '</div></div></button>';
 }
 var RES = [];
@@ -507,6 +508,7 @@ function infoTable(d, art){
 	if(T == 'ユニット'){ r('コスト', esc(d[COST])); r('パワー', esc(d[POWER])); r('ヒット', esc(d[HIT])); }
 	else if(T == 'スキル' || T == 'アイテム') r('コスト', esc(d[COST]));
 	r('所属', esc(d[BELONG]));
+	if(LIMIT_LIST[d[ID]]) rows.push('<tr class="ban"><th>制限</th><td>制限カード(' + LIMIT_LIST[d[ID]] + ')：デッキに' + LIMIT_LIST[d[ID]] + '枚まで</td></tr>');
 	r('製品', esc(art.obtain));
 	var body = bodyOf(d, lg);
 	if(body) rows.push('<tr><td colspan="2">' + str_to_img(body) + '</td></tr>');
@@ -591,7 +593,7 @@ var GAME = {
 	zoneOf: function(c){ return typeGroup(c[TYPE]) == 'リーダー' ? 'l' : 'm'; },
 	check: function(c, z){
 		if(deck[z].length >= GAME.ZMAX[z]) return GAME.ZLABEL[z] + '已滿（' + GAME.ZMAX[z] + ' 張）';
-		if(z == 'm' && deck.m.filter(function(e){ return e.c[ID] == c[ID]; }).length >= 3) return '同一張卡最多 3 張';
+		if(z == 'm' && deck.m.filter(function(e){ return e.c[ID] == c[ID]; }).length >= copyLimitOf(c)) return copyLimitOf(c) == 3 ? '同一張卡最多 3 張' : '制限カード：同一張卡最多 ' + copyLimitOf(c) + ' 張';
 		return '';
 	},
 	add: function(c, art, z){ deck[z].push({c: c, art: art || null}); },
