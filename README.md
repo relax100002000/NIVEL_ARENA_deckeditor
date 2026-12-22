@@ -2,6 +2,10 @@
    
 Author: ZZZ  
 
+20261222 v1.06
+1.search/ 卡片搜尋頁：最上方新增「返回 Card Search」連結(連到 deckeditor_portal 的 search_index.html).
+2.search/ 卡片搜尋頁：「安裝 App」按鈕固定在右上角；瀏覽器支援時直接跳出安裝視窗，不支援時(如 iPhone Safari)顯示手動安裝步驟(iPhone／Android／電腦)；以 App 開啟時自動隱藏.
+
 20261221 v1.05
 1.改以日版為準：移除只有韓版才有的彈數與卡片資料(BT07~BT09、ST12~ST14、SB02、SB03，共385張)及其卡圖、韓版專用圖示、商品篩選選項.
 2.保留日版彈數(含BT06、ST10、ST11、PR01)；效果中的バフ/チェイン圖示(官網alt為韓文)仍可正常顯示.
