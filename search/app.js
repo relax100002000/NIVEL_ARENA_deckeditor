@@ -547,7 +547,6 @@ function infoTable(d, art){
 	else if(T == 'スキル' || T == 'アイテム') r('コスト', esc(d[COST]));
 	r('所属', esc(d[BELONG]));
 	if(LIMIT_LIST[d[ID]]) rows.push('<tr class="ban"><th>制限</th><td>制限カード(' + LIMIT_LIST[d[ID]] + ')：デッキに' + LIMIT_LIST[d[ID]] + '枚まで</td></tr>');
-	r('製品', esc(art.obtain));
 	var body = bodyOf(d, lg);
 	if(body) rows.push('<tr><td colspan="2">' + str_to_img(body) + '</td></tr>');
 	var trig = trigOf(d, lg);
